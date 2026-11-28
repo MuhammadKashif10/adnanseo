@@ -864,3 +864,11 @@
 | 469 | how to dispose of a rollaway bed in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-a-rollaway-bed-in-dubai`)                 |
 | 470 | how to dispose of a pressure washer in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-pressure-washer-in-dubai`)              |
 | 471 | how to dispose of office network switches in dubai        |   Q    | Blog Article (`/blog/how-to-dispose-of-office-network-switches-in-dubai`)        |
+
+### New question-intent blog targets (Batch 70)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 472 | how to dispose of a blanket box in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-a-blanket-box-in-dubai`)                  |
+| 473 | how to dispose of a robot vacuum in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-a-robot-vacuum-in-dubai`)                 |
+| 474 | how to dispose of office kiosks in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-kiosks-in-dubai`)                  |

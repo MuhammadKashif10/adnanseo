@@ -23214,6 +23214,287 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-a-blanket-box-in-dubai",
+    title: "How to Dispose of a Blanket Box in Dubai: Hinged Lids, Cedar Linings and Safe Carrying",
+    excerpt:
+      "Empty every compartment, tape or latch spring-loaded hinged lids, check cedar-lined trunks for mothball odour, and route solid-wood or rattan chests for donation or bulk furniture pickup.",
+    category: "Guides & Tips",
+    coverImage: furnitureImg,
+    coverImageAlt:
+      "Uniformed furniture removal crew carrying a solid-wood bedroom chest toward a waiting truck in Dubai",
+    publishedAt: "2026-11-28",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Blanket Box Disposal", "Bedroom Furniture", "Wooden Chest Removal", "Dubai Move-Out"],
+    seoTitle: "How to Dispose of a Blanket Box in Dubai — Guide",
+    seoDescription:
+      "How to dispose of a blanket box or wooden chest in Dubai: secure hinged lids, clear mothball residue, donate intact pieces or book furniture removal.",
+    keyTakeaways: [
+      "Empty the chest completely, check false bottoms or lift-out trays, and air out cedar-lined trunks that stored naphthalene mothballs before donation.",
+      "Tape or strap spring-loaded safety-stay lids shut so heavy solid-wood tops cannot swing open on stairs or inside a service lift.",
+      "Never leave a wooden blanket chest beside apartment waste chutes or skip rooms; book licensed furniture collection or a municipal bulky pickup.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a blanket box in Dubai?",
+        paragraphs: [
+          "To dispose of a blanket box in Dubai, empty the interior, remove loose cedar trays, and strap the hinged lid shut before moving it. Clean, odour-free wooden or rattan chests can be sold or donated, while swollen MDF or broken-hinge trunks should go through scheduled furniture collection.",
+          "Unlike a padded ottoman footstool, a traditional blanket chest is rigid, corner-heavy, and built from solid sheesham, mango wood, teak, or woven rattan over a timber frame. Moving one safely through tight villa landings or tower corridors comes down to lid control and end-handle grip.",
+        ],
+      },
+      {
+        heading: "Empty compartments and check cedar linings before deciding",
+        paragraphs: [
+          "Blanket boxes sit at the foot of the bed for years and collect forgotten seasonal duvets, winter coats, spare curtain hooks, and moisture-absorber tubs. Pull everything out, including any removable sliding tray near the rim, so no small keepsakes or silica gel packets stay inside.",
+          "If the chest is cedar-lined and previously held naphthalene mothballs or strong camphor blocks, wipe the interior with a dry cloth and air it out with the lid propped open for 24 hours. Local second-hand buyers and charity centres routinely refuse chests with heavy chemical odours, damp staining, or warped base panels caused by summer AC condensation.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Unscrew decorative brass hasps and protruding finials",
+          text: "Older carved trunks often have protruding brass padlocks, corner brackets, or tall feet that snag on lift door frames. Slip a small zip-bag of removed hardware inside and tape it to the inner rim.",
+        },
+      },
+      {
+        heading: "Secure hinged lids and protect doorways during the carry",
+        paragraphs: [
+          "Spring-loaded or torsion lid stays are designed to hold a heavy wooden lid upright, yet worn stays snap shut without warning—and unlatched lids swing wide if the chest tilts on a staircase. Wrap two loops of painter's tape or a soft ratchet strap around the body and lid before lifting.",
+          "Carry a heavy trunk from its side handles or under the base rails with two people rather than gripping the lid overhang. In high-rise towers, book the service lift slot with building security in advance so padded blankets can protect marble lobby corners.",
+        ],
+        image: blogB158Body,
+        imageAlt:
+          "Wrapped bedroom storage chest with detached feet and fittings staged beside a Dubai apartment service lift",
+        imageCaption:
+          "Securing the lid, padding sharp timber corners, and bagging removable feet prevents damage in narrow tower corridors.",
+      },
+      {
+        heading: "Choose between donation, resale and licensed removal",
+        paragraphs: [
+          "Intact solid-wood chests with working hinges and clean interiors sell quickly on Dubai community groups or qualify for charity pickup. Damaged particleboard boxes, split rattan frames, or water-swollen bases cannot be placed in building garbage rooms—doing so risks community fines.",
+          "Our [furniture removal service](https://dubaijunkcollection.com/services/furniture-removal) handles heavy bedroom trunks, villa clearances in [Arabian Ranches](https://dubaijunkcollection.com/service-areas/arabian-ranches), and same-day tower pickups across the city. You can also check our guides on [storage ottomans](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-storage-ottoman-in-dubai), [bedside tables](https://dubaijunkcollection.com/blog/how-to-dispose-of-bedside-tables-in-dubai) and [disposing of old furniture in Dubai](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-furniture-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I leave an old wooden blanket box next to my building's trash room?",
+        answer:
+          "No. Building waste rooms and municipal skips are for bagged household rubbish, not bulky timber furniture. Leaving a chest in a service corridor or bin bay can trigger strata penalties and Dubai Municipality fines.",
+      },
+      {
+        question: "Do Dubai charities accept cedar-lined blanket chests?",
+        answer:
+          "Yes, provided the wood is structurally sound, the hinges close safely, and there is no lingering mothball smell, mould, or termite damage. Always send photos on WhatsApp before scheduling a charity collection.",
+      },
+      {
+        question: "Should I remove the lid before moving a heavy blanket box?",
+        answer:
+          "Only if the hinges use simple exterior screws and the box is unusually awkward for a tight staircase turn. Otherwise, strapping the lid shut keeps the frame rigid and avoids stripping old screw holes.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-storage-ottoman-in-dubai",
+      "how-to-dispose-of-old-furniture-in-dubai",
+      "how-to-dispose-of-bedside-tables-in-dubai",
+    ],
+    serviceLink: { href: "/services/furniture-removal", label: "Book blanket box & furniture removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-robot-vacuum-in-dubai",
+    title: "How to Dispose of a Robot Vacuum in Dubai: Lithium Batteries, Docks and Sensor E-Waste",
+    excerpt:
+      "Unbind your home Wi-Fi and floor-map data, detach and tape the internal lithium-ion battery pack, clear self-emptying dust stations, and route the robot and dock to authorised e-waste recycling.",
+    category: "Eco & Recycling",
+    coverImage: applianceImg,
+    coverImageAlt:
+      "Small household cleaning appliances and electronic equipment prepared for responsible recycling in Dubai",
+    publishedAt: "2026-11-28",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Robot Vacuum Disposal", "Lithium Battery Safety", "Small Appliance E-Waste", "Dubai Recycling"],
+    seoTitle: "How to Dispose of a Robot Vacuum in Dubai | Guide",
+    seoDescription:
+      "How to dispose of a robot vacuum in Dubai: erase Wi-Fi mapping data, detach and tape lithium batteries, clear self-emptying docks and recycle e-waste.",
+    keyTakeaways: [
+      "Factory-reset the robot vacuum and delete it from your mobile app so saved Wi-Fi credentials, LiDAR floor plans, and camera clips are wiped.",
+      "Unscrew the bottom battery cover, unplug the lithium-ion pack, tape its terminals, and keep it separate from general household waste.",
+      "Empty the onboard dustbin, remove disposable bags from self-emptying tower docks, and recycle the unit through an e-waste drop-off or appliance collection crew.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a robot vacuum in Dubai?",
+        paragraphs: [
+          "To dispose of a robot vacuum in Dubai, factory-reset the unit to erase Wi-Fi credentials and floor maps, empty the dustbin and mop tank, and unscrew the lithium-ion battery pack. Tape the battery terminals and deliver the battery, robot, and charging dock to an authorised e-waste stream.",
+          "Unlike a standard upright cleaner, a robot vacuum combines smart-home radios, optical or LiDAR sensors, and a high-density battery pack inside a compact shell. Treating it as ordinary rubbish risks compactor fires in tower chutes and leaves personal home data on the board.",
+        ],
+      },
+      {
+        heading: "Erase Wi-Fi credentials, floor maps and app bindings",
+        paragraphs: [
+          "Modern robot vacuums store your home Wi-Fi password, room layouts, no-go zones, and—on camera-equipped models—obstacle photos. Before unplugging the dock for good, open the manufacturer app, delete the device from your account, and run a hardware factory reset on the unit itself.",
+          "If the robot no longer powers on because the battery is completely dead, change your home Wi-Fi password if you are donating or selling it for parts, or ensure the unit goes directly to a licensed e-waste recycler rather than an informal reseller.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not bin swollen or hot robot vacuum batteries",
+          text: "If the battery pack bulges, cracks its plastic sleeve, or smells sweet and chemical, do not leave it on the dock or drop it into a standard bin. Isolate it in a non-metallic container away from summer heat and hand it to a hazardous or battery collection point.",
+        },
+      },
+      {
+        heading: "Detach the lithium battery and clear the self-emptying dock",
+        paragraphs: [
+          "Flip the robot over and remove the two to four Phillips screws holding the battery door. Unclip the wiring harness gently without yanking the leads, then place a strip of electrical or masking tape over the connector pins so the pack cannot short-circuit against tools or metal scrap.",
+          "Empty the internal dustbin, rinse and dry any detachable mop water tank, and pull the disposable dust bag out of an auto-empty base station. Bagging loose HEPA filters, worn side brushes, and soiled mop pads separately keeps fine desert dust from spilling during transport.",
+        ],
+        image: blogB45Body,
+        imageAlt:
+          "Staffed Dubai electronics recycling drop-off with small appliances and detached batteries kept in separate collection streams",
+        imageCaption:
+          "Keeping detached lithium battery packs separate from the robot chassis and charging dock is essential for safe e-waste handling.",
+      },
+      {
+        heading: "Route working or broken units to the right Dubai channel",
+        paragraphs: [
+          "Working robot vacuums with a healthy battery and intact charging dock can be reset and passed on locally, while dead-board or worn-motor units belong in dedicated small-appliance e-waste. Never drop a robot vacuum or its base tower down an apartment rubbish chute.",
+          "When you are clearing multiple household gadgets at once, our [appliance removal team](https://dubaijunkcollection.com/services/appliance-removal) collects robot vacuums, docks, and small electronics across [Jumeirah Village Circle](https://dubaijunkcollection.com/service-areas/jumeirah-village-circle) and all Dubai communities. See also our guides on [old vacuum cleaners](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-old-vacuum-cleaner-in-dubai), [steam mops](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-steam-mop-in-dubai) and [where to recycle electronics in Dubai](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I throw a broken robot vacuum in my apartment garbage chute?",
+        answer:
+          "No. Robot vacuums are regulated electronic waste containing lithium-ion batteries and circuit boards. Dropping them into chutes or general bins violates UAE waste rules and creates a fire hazard in waste compactors.",
+      },
+      {
+        question: "Do I need to include the charging dock and power adapter?",
+        answer:
+          "Yes. Keep the charging dock, auto-empty tower, and power cable together with the robot—whether you are donating a working set or handing everything over for e-waste recycling.",
+      },
+      {
+        question: "What if the robot vacuum battery is sealed inside and cannot be unplugged?",
+        answer:
+          "Do not force or puncture a sealed battery housing. Leave the casing intact, discharge the unit completely if safe, and hand the whole machine directly to a staffed e-waste drop-off or licensed collection crew.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-old-vacuum-cleaner-in-dubai",
+      "how-to-dispose-of-a-steam-mop-in-dubai",
+      "where-to-recycle-electronics-in-dubai",
+    ],
+    serviceLink: { href: "/services/appliance-removal", label: "Book robot vacuum & appliance removal" },
+    sources: [
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management and e-waste overview",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-kiosks-in-dubai",
+    title: "How to Dispose of Office Kiosks in Dubai: Floor Anchors, Touchscreens and Commercial E-Waste",
+    excerpt:
+      "Wipe visitor logs and kiosk OS profiles, detach thermal receipt printers and card readers, unbolt weighted steel pedestals cleanly, and route commercial terminals to tracked e-waste.",
+    category: "Commercial & Office",
+    coverImage: officeImg,
+    coverImageAlt:
+      "Commercial office clearance crew preparing decommissioned lobby equipment and workstations for removal in Dubai",
+    publishedAt: "2026-11-28",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Office Kiosk Disposal", "Self-Service Terminals", "Commercial E-Waste", "Office Clearance"],
+    seoTitle: "How to Dispose of Office Kiosks in Dubai | Guide",
+    seoDescription:
+      "How to dispose of office kiosks in Dubai: wipe touchscreen data, remove card readers and printers, unbolt floor pedestals and recycle commercial e-waste.",
+    keyTakeaways: [
+      "Back up or purge visitor check-in logs, queue records, and kiosk browser caches—and unbind MDM or remote-management licences—before powering down.",
+      "Remove leased payment card terminals for bank return, clear thermal receipt paper rolls, and separate internal mini-PCs or tablets from the steel enclosure.",
+      "Unbolt floor-anchored base plates carefully and patch lobby tile holes so your unit passes commercial landlord handover inspections.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office kiosks in Dubai?",
+        paragraphs: [
+          "To dispose of office kiosks in Dubai, wipe visitor logs and kiosk-mode software, unbind remote-management licences, and return any bank-owned payment terminals. Unbolt the weighted steel pedestal from the floor, protect the touchscreen during trolley loading, and route the electronics to commercial e-waste.",
+          "Self-service check-in, queue-management, and reception kiosks are far heavier than wall-mounted signage because their steel bases are ballasted to prevent tipping in busy lobbies. Clearing them safely requires IT sign-off, floor reinstatement, and building-management lift permits.",
+        ],
+      },
+      {
+        heading: "Wipe visitor logs, kiosk OS profiles and payment peripherals",
+        paragraphs: [
+          "Lobby and clinic kiosks routinely cache Emirates ID scans, phone numbers, appointment slips, or Wi-Fi guest credentials inside an embedded Windows mini-PC, Android board, or mounted iPad. Have your IT team exit kiosk lockdown mode, wipe local storage, and release the device from any remote-management portal.",
+          "If the kiosk includes an integrated NFC or EMV payment terminal, check your acquiring bank agreement first—card machines almost always belong to the bank or payment processor and must be returned separately rather than scrapped.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Disconnect floor-box power before unbolting the pedestal",
+          text: "Freestanding kiosks are often fed through recessed floor grommets or hard-wired junction boxes beneath lobby tiles. Have building facilities isolate the circuit and cap live tails before tilting the steel base.",
+        },
+      },
+      {
+        heading: "Separate printers, scanners and steel pedestals for safe loading",
+        paragraphs: [
+          "Before wheeling a kiosk out, unlock the rear service door to remove remaining thermal paper rolls, loose power bricks, and fragile barcode or passport scanners. Lock or tape the service door shut so it cannot swing open when tilted onto a heavy-duty sack truck.",
+          "Many reception pedestals are bolted into porcelain lobby tiles with four expansion anchors. Unbolt the base plate, lift the kiosk vertically off the studs, and have your facilities contractor grind flush and grout the anchor holes so your company avoids dilapidation charges at lease end.",
+        ],
+        image: blogB226Body,
+        imageAlt:
+          "Decommissioned commercial touchscreen display strapped on a padded trolley in a Dubai office corridor beside coiled leads and labelled e-waste hardware",
+        imageCaption:
+          "Strapping the screen assembly on a padded trolley and boxing loose cables and peripherals prevents glass breakage in service lifts.",
+      },
+      {
+        heading: "Coordinate tower access and tracked commercial e-waste",
+        paragraphs: [
+          "Commercial towers require advance move-out NOCs, service-lift padding, and after-hours loading-bay slots for heavy steel kiosks. Record the asset tag and serial number of each display and embedded PC on your disposal manifest before handover.",
+          "Our [office junk removal crew](https://dubaijunkcollection.com/services/office-junk-removal) manages after-hours lobby clearances and commercial e-waste transport across [Business Bay](https://dubaijunkcollection.com/service-areas/business-bay) and Dubai business districts. Related guides cover [office digital signage](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-digital-signage-in-dubai), [POS systems and cash registers](https://dubaijunkcollection.com/blog/how-to-dispose-of-pos-systems-and-cash-registers-in-dubai) and [clearing an office in Dubai](https://dubaijunkcollection.com/blog/how-to-clear-an-office-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a standard office cleaner or building porter put an old kiosk in the commercial skip?",
+        answer:
+          "No. Self-service kiosks contain commercial touchscreen panels, embedded computers, and internal power supplies that count as regulated e-waste and must not be dumped in general building skips.",
+      },
+      {
+        question: "What if the touchscreen or embedded tablet inside the kiosk is still working?",
+        answer:
+          "Once data is wiped and remote-management locks are removed, working commercial touchscreens and modular steel stands can often be reused or resold, while obsolete hardware goes for metal and e-waste recovery.",
+      },
+      {
+        question: "Do we need a NOC to remove a lobby kiosk in a Dubai commercial tower?",
+        answer:
+          "Almost always yes. Building management typically requires a move-out permit, proof of insurance for the removal crew, and an evening or weekend service-lift booking to protect lobby finishes.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-office-digital-signage-in-dubai",
+      "how-to-dispose-of-pos-systems-and-cash-registers-in-dubai",
+      "how-to-clear-an-office-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office kiosk & commercial e-waste removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management and e-waste overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------

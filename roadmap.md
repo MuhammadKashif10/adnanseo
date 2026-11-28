@@ -872,6 +872,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B227 differs from B65 (bed frames), B125 (bunk beds), B128 (sofa beds), B182 (daybeds), B185 (futons) and B191 (Murphy beds) through a wheeled steel X-frame with fold-assist springs, side-latch strapping, jammed castor checks and thin folding-mattress hygiene triage. B228 differs from B113 (lawn mowers), B222 (steam mops) and B143 (power tools) through trigger-gun depressurisation, pump manifold and detergent-tank draining, petrol-versus-electric distinction and high-pressure hose/lance pairing. B229 differs from B133 (server racks as cabinets) and B136 (home ISP Wi-Fi routers/modems) through CLI startup-config and VLAN erasure, Meraki/UniFi/FortiCloud serial unbinding, firewall internal SSD/SD-card removal, SFP/SFP+ optical transceiver recovery and rack-ear unmounting.
 
+### Track 73: Bedroom Storage Chests, Autonomous Floor Care & Self-Service Kiosks (Clusters 3, 4, 5 & 6)
+*Continues the furniture–appliance–office sequence through three distinct controls: securing spring-loaded lids and checking cedar-lined blanket chests for mothball residue, factory-resetting LiDAR mapping and isolating lithium batteries on robot vacuums, and wiping payment/visitor terminals and unbolting weighted steel pedestals on office kiosks.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B230** | *How to Dispose of a Blanket Box in Dubai: Hinged Lids, Cedar Linings and Safe Carrying* | `how to dispose of a blanket box in dubai` | `blanket chest disposal dubai`, `wooden trunk removal dubai`, `bedroom furniture collection dubai` | Q | `/services/furniture-removal` |
+| **B231** | *How to Dispose of a Robot Vacuum in Dubai: Lithium Batteries, Docks and Sensor E-Waste* | `how to dispose of a robot vacuum in dubai` | `robot vacuum recycling dubai`, `cordless vacuum battery disposal dubai`, `small appliance e-waste dubai` | Q | `/services/appliance-removal` |
+| **B232** | *How to Dispose of Office Kiosks in Dubai: Floor Anchors, Touchscreens and Commercial E-Waste* | `how to dispose of office kiosks in dubai` | `self service kiosk disposal dubai`, `office kiosk removal dubai`, `commercial av e-waste dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B230 differs from B158 (storage ottomans), B122 (chests of drawers) and B170 (bedside tables) through solid-wood or rattan trunk construction, spring-loaded safety-stay lid hinges, cedar-lining and mothball odour checks, and two-person end-handle carrying through apartment corridors. B231 differs from B96 (upright and stick vacuum cleaners) and B222 (steam mops) through Wi-Fi/app unbinding and LiDAR/camera map erasure, internal lithium-ion battery pack removal and terminal taping, self-emptying dock bag/HEPA clearing, and mop-pad separation. B232 differs from B226 (digital signage) and B196 (POS systems) through freestanding weighted steel pedestals, floor-anchor bolt extraction and lobby tile reinstatement, integrated thermal printer/scanner modules, and kiosk OS/visitor-log wiping.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -943,3 +954,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 67. **Batch 67 (Articles B221–B223):** Mirrored Bedroom Storage, Heated Floor Care & Boardroom Projection Screens — **100% Completed (3/3 Live)**.
 68. **Batch 68 (Articles B224–B226):** Event Folding Tables, Seasonal Heating & Commercial Lobby Signage — **100% Completed (3/3 Live)**.
 69. **Batch 69 (Articles B227–B229):** Guest Room Folding Beds, Outdoor Pressure Washers & Enterprise Networking — **100% Completed (3/3 Live)**.
+70. **Batch 70 (Articles B230–B232):** Bedroom Storage Chests, Autonomous Floor Care & Self-Service Kiosks — **100% Completed (3/3 Live)**.
