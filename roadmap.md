@@ -883,6 +883,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B230 differs from B158 (storage ottomans), B122 (chests of drawers) and B170 (bedside tables) through solid-wood or rattan trunk construction, spring-loaded safety-stay lid hinges, cedar-lining and mothball odour checks, and two-person end-handle carrying through apartment corridors. B231 differs from B96 (upright and stick vacuum cleaners) and B222 (steam mops) through Wi-Fi/app unbinding and LiDAR/camera map erasure, internal lithium-ion battery pack removal and terminal taping, self-emptying dock bag/HEPA clearing, and mop-pad separation. B232 differs from B226 (digital signage) and B196 (POS systems) through freestanding weighted steel pedestals, floor-anchor bolt extraction and lobby tile reinstatement, integrated thermal printer/scanner modules, and kiosk OS/visitor-log wiping.
 
+### Track 74: Lift-Up Bedroom Storage, Under-Sink Kitchen Appliances & Wide-Format Office Printing (Clusters 3, 4, 5 & 6)
+*Continues the furniture–appliance–office sequence through three distinct controls: propping the platform and releasing pressurised gas-lift struts on ottoman storage beds, isolating power and releasing the sink mounting ring on food waste disposers, and wiping stored drawings and sealing waste-ink systems on wide-format office plotters.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B233** | *How to Dispose of an Ottoman Storage Bed in Dubai: Gas-Lift Struts, Flat Panels and One Lift Trip* | `how to dispose of an ottoman storage bed in dubai` | `ottoman bed removal dubai`, `gas lift bed disposal dubai`, `bedroom furniture collection dubai` | Q | `/services/furniture-removal` |
+| **B234** | *How to Dispose of a Garbage Disposal Unit in Dubai: Under-Sink Isolation, Mounting Rings and Motor E-Waste* | `how to dispose of a garbage disposal unit in dubai` | `food waste disposer removal dubai`, `kitchen sink disposer recycling dubai`, `small appliance e-waste dubai` | Q | `/services/appliance-removal` |
+| **B235** | *How to Dispose of an Office Plotter in Dubai: Stored Drawings, Ink Systems and Wide-Format Moves* | `how to dispose of an office plotter in dubai` | `wide format printer disposal dubai`, `office plotter removal dubai`, `commercial printer e-waste dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B233 differs from B65 (bed frames), B158 (storage ottomans as footstools), B191 (Murphy beds) and B230 (blanket boxes) through mattress-off platform rise, propping the platform before unclipping pressurised gas-lift struts, steel lift-arm folding and flat-packing the upholstered chipboard base for a single service-lift trip. B234 differs from the AC & water heater guide, B126 (cooker hoods) and the old dishwasher guide through landlord-fixture approval for an under-sink disposer, consumer-unit isolation of a fused spur or air switch, mounting-ring release, basket-strainer and dishwasher-drain reinstatement, and motor e-waste routing. B235 differs from the old printer guide (home printers), B163 (photocopiers) and B208 (label printers) through wide-format job-queue drive erasure of client drawings, waste-ink maintenance cartridge sealing, roll-spindle removal, level transport, and stand detachment for 44-inch widths through office doors and service lifts.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -955,3 +966,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 68. **Batch 68 (Articles B224–B226):** Event Folding Tables, Seasonal Heating & Commercial Lobby Signage — **100% Completed (3/3 Live)**.
 69. **Batch 69 (Articles B227–B229):** Guest Room Folding Beds, Outdoor Pressure Washers & Enterprise Networking — **100% Completed (3/3 Live)**.
 70. **Batch 70 (Articles B230–B232):** Bedroom Storage Chests, Autonomous Floor Care & Self-Service Kiosks — **100% Completed (3/3 Live)**.
+71. **Batch 71 (Articles B233–B235):** Lift-Up Bedroom Storage, Under-Sink Kitchen Appliances & Wide-Format Office Printing — **100% Completed (3/3 Live)**.

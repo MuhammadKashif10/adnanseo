@@ -872,3 +872,11 @@
 | 472 | how to dispose of a blanket box in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-a-blanket-box-in-dubai`)                  |
 | 473 | how to dispose of a robot vacuum in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-a-robot-vacuum-in-dubai`)                 |
 | 474 | how to dispose of office kiosks in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-kiosks-in-dubai`)                  |
+
+### New question-intent blog targets (Batch 71)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 475 | how to dispose of an ottoman storage bed in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-an-ottoman-storage-bed-in-dubai`)        |
+| 476 | how to dispose of a garbage disposal unit in dubai        |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garbage-disposal-unit-in-dubai`)       |
+| 477 | how to dispose of an office plotter in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-an-office-plotter-in-dubai`)             |

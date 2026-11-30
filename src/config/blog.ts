@@ -23495,6 +23495,298 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-an-ottoman-storage-bed-in-dubai",
+    title: "How to Dispose of an Ottoman Storage Bed in Dubai: Gas-Lift Struts, Flat Panels and One Lift Trip",
+    excerpt:
+      "Empty the storage well, prop the platform open before unclipping the gas-lift struts, flat-pack the upholstered base, and send each part to resale, metal recycling or furniture collection.",
+    category: "Guides & Tips",
+    coverImage: furnitureImg,
+    coverImageAlt:
+      "Furniture removal crew carrying a large upholstered bed base out of a Dubai home toward a waiting truck",
+    publishedAt: "2026-11-30",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Ottoman Bed Disposal", "Gas-Lift Storage Bed", "Bedroom Furniture", "Dubai Move-Out"],
+    seoTitle: "How to Dispose of an Ottoman Storage Bed in Dubai | Guide",
+    seoDescription:
+      "How to dispose of an ottoman storage bed in Dubai: release gas-lift struts safely, flat-pack the base for the service lift and recycle or donate each part.",
+    keyTakeaways: [
+      "Take the mattress off first and expect the platform to rise on its own, then prop it fully open before you unclip a single gas strut.",
+      "Never cut, drill or crush a gas-lift strut; it is a sealed pressurised cylinder that goes to metal recycling in one piece.",
+      "A flat-packed ottoman base fits most service lifts in a single trip, while an assembled double or king base usually will not turn a tower corridor.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an ottoman storage bed in Dubai?",
+        paragraphs: [
+          "To dispose of an ottoman storage bed in Dubai, empty the storage well, raise the platform fully and prop it, then unclip the two gas-lift struts before lowering and dismantling the frame. Keep the struts intact for metal recycling, donate sound frames, and book furniture collection for damaged ones.",
+          "An ottoman bed looks like an ordinary upholstered divan until someone tries to move it. The mattress platform sits on a hinged lift mechanism powered by pressurised struts, and the storage box underneath is usually fabric-wrapped chipboard held together with cam fittings and corner blocks. Both halves dictate how it should come apart.",
+        ],
+      },
+      {
+        heading: "Empty the storage well and check what it has been hiding",
+        paragraphs: [
+          "The well under an ottoman bed is the deepest storage in most Dubai bedrooms, and it fills up quietly: spare duvets, suitcases inside suitcases, old paperwork, winter clothes from the last trip home. Pull everything out before the crew arrives, because a loaded base is too heavy to lift safely and tends to split at the corner joints.",
+          "Then look at the base boards and the fabric lining underneath. Beds pushed against an outside wall in ground-floor villas, or beside an AC unit that drips condensation, often show black mould spots or swollen chipboard along the bottom edge. A frame in that state will not be accepted by a buyer or a charity, so it is worth knowing before you list it.",
+        ],
+      },
+      {
+        heading: "Release the gas-lift struts with the platform propped open",
+        paragraphs: [
+          "Lift the mattress off first. The struts are sized to balance the platform plus the mattress, so once the weight is gone the platform will push up firmly to its fully open position. Let it rise, then wedge a sturdy length of timber or a broom handle between the base and the platform so it cannot drop while you work.",
+          "Each strut is held at both ends by a ball-socket clip or a small bolt through the lift arm. With a second person holding the platform, prise the clips off with a flat screwdriver or undo the bolts, lift out both struts, and only then lower the platform gently. Unbolt the steel lift arms from the side rails, fold them together and tape them so they cannot spring open in the van.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Treat every gas strut as a pressurised cylinder",
+          text: "Do not cut, drill, crush or heat a gas-lift strut, even one that has lost most of its lift. Keep it whole, tape the two ends together if it is loose, and hand it over for metal recycling rather than dropping it in household waste.",
+        },
+        image: blogB125Body,
+        imageAlt:
+          "Dismantled bed frame panels and slatted platforms wrapped in grey moving blankets on a trolley in a Dubai tower corridor, with fixings in a clear bag",
+        imageCaption:
+          "Breaking a storage bed into flat panels, a bagged set of fixings and a taped lift mechanism turns it into a single service-lift trip.",
+      },
+      {
+        heading: "Flat-pack the base, then decide where each part goes",
+        paragraphs: [
+          "Most ottoman bases unscrew into a headboard, a footboard panel, two long side rails and a slatted or solid platform. Undo the cam locks and corner bolts, bag every fixing with the Allen key, and stack the panels flat. Assembled, a double or king base is too wide and deep to turn most tower corridors; flat, it usually goes down in one service-lift booking.",
+          "A clean frame with working struts and an unstained headboard can be sold or given away through community groups, though buyers will want to see the lift mechanism working before collection. Mouldy, torn or swollen bases are bulky furniture waste, the struts and steel arms go to metal recycling, and the mattress follows its own route. Our [furniture removal team](https://dubaijunkcollection.com/services/furniture-removal) collects all three in one visit across [Dubai Hills Estate](https://dubaijunkcollection.com/service-areas/dubai-hills-estate) and the rest of the city. For the pieces that come with it, see our guides to [getting rid of a bed frame](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-bed-frame-in-dubai), [footstool-style storage ottomans](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-storage-ottoman-in-dubai) and [mattress disposal in Dubai](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-mattress-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Why did the platform jump up when I took the mattress off?",
+        answer:
+          "The struts are rated for the platform plus a mattress, so with the mattress removed they push harder than you expect. That is normal and is the reason to stand clear, let the platform reach full height, and prop it open before touching the strut clips.",
+      },
+      {
+        question: "My ottoman bed no longer stays open. Is it worth replacing the struts instead?",
+        answer:
+          "Often yes, if the frame is otherwise sound. Weak struts are a common fault and replacements are sold by their force rating, printed on the cylinder. If the base is mouldy, split or swollen, new struts will not save it and disposal makes more sense.",
+      },
+      {
+        question: "Can I leave the dismantled panels in my building's bin room?",
+        answer:
+          "No. Building bin rooms and chutes are for bagged household rubbish. Furniture panels and steel lift parts left there are usually reported by facilities management and can lead to a charge from the building or the community, so book a bulky collection instead.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-bed-frame-in-dubai",
+      "how-to-dispose-of-a-storage-ottoman-in-dubai",
+      "how-to-dispose-of-a-mattress-in-dubai",
+    ],
+    serviceLink: { href: "/services/furniture-removal", label: "Book ottoman bed & furniture removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-garbage-disposal-unit-in-dubai",
+    title: "How to Dispose of a Garbage Disposal Unit in Dubai: Under-Sink Isolation, Mounting Rings and Motor E-Waste",
+    excerpt:
+      "Get landlord approval, isolate the circuit, disconnect the dishwasher hose and waste pipe, twist the disposer off its mounting ring, leave the sink draining properly, and send the motor to e-waste.",
+    category: "Eco & Recycling",
+    coverImage: applianceImg,
+    coverImageAlt:
+      "Old household kitchen appliances gathered for collection and responsible recycling in Dubai",
+    publishedAt: "2026-11-30",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Garbage Disposal Unit", "Food Waste Disposer", "Kitchen Appliance E-Waste", "Dubai Recycling"],
+    seoTitle: "How to Dispose of a Garbage Disposal Unit in Dubai | Guide",
+    seoDescription:
+      "How to dispose of a garbage disposal unit in Dubai: isolate power, unhook the dishwasher hose, release the mounting ring and recycle the motor as e-waste.",
+    keyTakeaways: [
+      "In most rentals the disposer is a landlord fixture, so get written approval before anyone removes it from the sink.",
+      "Switch off the circuit at the consumer unit, not just the sink-side switch, and never put a hand into the grinding chamber even with the power off.",
+      "Removing the disposer leaves an open sink hole and sometimes an orphaned dishwasher drain, so plan the replacement waste fitting before the old unit comes out.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a garbage disposal unit in Dubai?",
+        paragraphs: [
+          "To dispose of a garbage disposal unit in Dubai, switch off its circuit at the consumer unit, disconnect the dishwasher hose and waste pipe, and twist the unit off its sink mounting ring while supporting its weight. Fit a standard basket strainer so the sink still drains, then send the motor to e-waste.",
+          "A food waste disposer is a small appliance bolted into the plumbing. That combination is why it cannot simply be unplugged and binned: there is a motor and wiring that count as electrical waste, a sink connection that has to be made good, and in many homes a dishwasher that drains through it.",
+        ],
+      },
+      {
+        heading: "Check whether the disposer is yours to remove",
+        paragraphs: [
+          "Disposers are fitted as standard in some Dubai villa communities and newer apartments, which makes them part of the kitchen the landlord handed over. Taking one out without approval can show up at the move-out inspection as a missing fixture or as a sink that no longer matches the original fit-out. Send the landlord or agent a photo and get a yes in writing first.",
+          "If you installed the unit yourself and the tenancy contract lets you restore the original sink waste, removal is straightforward. If the disposer is the landlord's and has failed, report it instead; replacing it is normally their maintenance call rather than a disposal job for you.",
+        ],
+      },
+      {
+        heading: "Isolate power and empty the sink before working underneath",
+        paragraphs: [
+          "Disposers in Dubai kitchens are usually fed from a switched fused spur, a socket inside the sink cabinet, or a countertop air switch. Unplug it if there is a plug; otherwise switch off the matching circuit at the consumer unit and confirm the unit stays silent when the wall or air switch is pressed.",
+          "Run hot water with dish soap through the sink for a minute before the power goes off, then leave it to drain. In summer, food residue left in the chamber and trap starts to smell within hours once the unit is out, so clearing it first makes the next steps far more pleasant. Put a bucket and an old towel under the trap before loosening anything.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Keep hands out of the grinding chamber",
+          text: "Even with the power off, the impellers and grind ring have edges that cut. Use tongs or pliers to lift out cutlery, bottle caps or bones, and never test whether the unit is dead by reaching into it.",
+        },
+      },
+      {
+        heading: "Lower the unit and leave the sink usable",
+        paragraphs: [
+          "Loosen the slip nut on the discharge pipe and the hose clamp on the dishwasher inlet, then hold the disposer from below. Turn the lower mounting ring anticlockwise with the hex key or a screwdriver in one of its lugs; the unit releases suddenly and is heavier than it looks, so keep a hand underneath it.",
+          "What remains is the sink flange sitting in plumber's putty. Most households have a plumber swap it for a standard basket strainer and trap, and reroute the dishwasher drain to a waste fitting with a spigot, so the sink and dishwasher both work at handover.",
+        ],
+        image: blogB98Body,
+        imageAlt:
+          "Technician at an Al Quoz e-waste recycling bench separating copper tubing, brass fittings and an electric motor from a dismantled appliance",
+        imageCaption:
+          "At a licensed recycling bench, a disposer's motor windings, steel parts and brass fittings are separated for recovery instead of ending up in a compactor.",
+      },
+      {
+        heading: "Where the old disposer should go",
+        paragraphs: [
+          "Inside the plastic or steel housing is an induction motor with copper windings, a stainless grinding plate and a small amount of wiring. That makes it electrical waste, not kitchen rubbish, and it should never go down a building chute or into a household bin bag. Used disposers are rarely resold for hygiene reasons, so recycling is the realistic route.",
+          "If the disposer is coming out as part of a wider kitchen refresh, our [appliance removal service](https://dubaijunkcollection.com/services/appliance-removal) takes it together with old units, hoods and appliances across [The Springs](https://dubaijunkcollection.com/service-areas/the-springs) and other communities. Related reading: [disposing of an old dishwasher](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-dishwasher-dubai), [clearing out old kitchen cabinets](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-kitchen-cabinets-dubai) and [responsible appliance disposal in Dubai](https://dubaijunkcollection.com/blog/responsible-appliance-disposal-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "My disposer only hums when I switch it on. Is it broken?",
+        answer:
+          "Often it is just jammed. With the power off, insert the hex key into the socket at the centre of the base and work it back and forth to free the flywheel, then press the red reset button. If it still only hums, the motor may have failed.",
+      },
+      {
+        question: "The unit is leaking from its body rather than the pipe joints. Can it be fixed?",
+        answer:
+          "Leaks from the joints can usually be tightened or resealed, but water coming from the body or the bottom of the housing generally means an internal seal has failed. That is rarely worth repairing, so replacement or removal is the usual answer.",
+      },
+      {
+        question: "Can I wrap the old disposer in a bag and put it in the bin?",
+        answer:
+          "No. A disposer contains an electric motor and wiring, so it belongs in an electronics or appliance recycling stream. Bagging it with kitchen rubbish sends recoverable metal to landfill and is the kind of mixed disposal Dubai's waste rules are designed to stop.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-dishwasher-dubai",
+      "how-to-dispose-of-old-kitchen-cabinets-dubai",
+      "responsible-appliance-disposal-dubai",
+    ],
+    serviceLink: { href: "/services/appliance-removal", label: "Book garbage disposal & appliance removal" },
+    sources: [
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management and e-waste overview",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-an-office-plotter-in-dubai",
+    title: "How to Dispose of an Office Plotter in Dubai: Stored Drawings, Ink Systems and Wide-Format Moves",
+    excerpt:
+      "Check the lease, wipe stored drawings from the plotter's drive, remove inks, printheads and the waste-ink cartridge, detach the stand and keep the printer level on its way to tracked e-waste.",
+    category: "Commercial & Office",
+    coverImage: officeImg,
+    coverImageAlt:
+      "Office clearance crew preparing decommissioned workplace equipment and furniture for removal in Dubai",
+    publishedAt: "2026-11-30",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Office Plotter Disposal", "Wide-Format Printer", "Commercial E-Waste", "Office Clearance"],
+    seoTitle: "How to Dispose of an Office Plotter in Dubai | Guide",
+    seoDescription:
+      "How to dispose of an office plotter in Dubai: wipe stored drawings, remove inks and the waste-ink cartridge, detach the stand and recycle it as e-waste.",
+    keyTakeaways: [
+      "A plotter's job queue and internal drive can hold full sets of client drawings, so wipe or remove the drive before it leaves the office.",
+      "Take out ink cartridges, printheads, the maintenance cartridge and the roll spindle, and keep the printer level so residual ink stays inside.",
+      "A wide-format plotter on its stand rarely fits through an office door square-on; detach the stand and plan the route, lift and loading bay in advance.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an office plotter in Dubai?",
+        paragraphs: [
+          "To dispose of an office plotter in Dubai, check whether it is leased, erase or remove its internal hard drive, take out ink cartridges, printheads and the maintenance cartridge, and lift off the roll spindle. Detach the stand, keep the printer level on a trolley, and route it to tracked commercial e-waste.",
+          "Wide-format plotters are the workhorses of architecture, engineering, interior fit-out and signage offices, printing drawings and posters from 24-, 36- or 44-inch rolls. They are long, top-heavy on their stands, full of liquid ink, and often hold more confidential material than any other printer in the building.",
+        ],
+      },
+      {
+        heading: "Clear stored drawings and settle the lease first",
+        paragraphs: [
+          "Many plotters keep recent jobs on an internal hard drive or flash storage so drawings can be reprinted from the front panel. In a design office that queue can include tender sets, villa floor plans and site layouts belonging to clients. Where the admin menu offers a secure disk erase, run it and note the date; where it does not, or nobody can confirm it worked, have IT remove the drive for destruction with a certificate.",
+          "Then remove the plotter from print servers, CAD workstations and any email-to-print or cloud service, and check the paperwork. Plotters on a managed print or lease agreement usually go back to the supplier, who handles collection, while owned units are your company's e-waste to document. Either way, add the serial number and asset tag to your disposal manifest.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Print a configuration page before you wipe anything",
+          text: "The configuration or usage report lists the serial number, firmware and usage counters. Finance and the lease company often ask for those figures later, and they are much harder to get once the drive is erased and the machine is gone.",
+        },
+      },
+      {
+        heading: "Remove inks, the waste-ink cartridge and media before moving",
+        paragraphs: [
+          "Pull out the ink cartridges and printheads, bag them, and check whether the manufacturer or your supplier runs a cartridge take-back scheme in the UAE. The maintenance cartridge, which collects purged waste ink, is the part most likely to leak, so seal it in its own bag rather than leaving it in the machine.",
+          "Unload the media roll and the spindle, unclip the fabric output basket, and remove the power and network cables. If the front-panel menu offers a transport or moving preparation, run it before switching off for the last time. From then on, keep the printer level; tipping it on end is how ink finds its way onto lift floors and carpet.",
+        ],
+        image: blogB163Body,
+        imageAlt:
+          "Two crew members in high-visibility vests strapping a large office printer onto a wheeled dolly beside wooden transport crates near a service lift",
+        imageCaption:
+          "Large office print equipment travels strapped and level on a dolly, with cables and loose consumables crated separately.",
+      },
+      {
+        heading: "Getting a wide-format printer out of the building",
+        paragraphs: [
+          "A 44-inch plotter on its stand is typically well over a metre and a half wide, which means it will not pass through a standard office door square-on. Detach the printer from the stand with the bolts underneath, carry the printer level with two people, and move the stand separately. Measure the service lift's internal depth before booking it; long plotters sometimes only fit diagonally.",
+          "Commercial towers will expect a move-out permit, padding in the service lift and a loading-bay slot, usually outside office hours. Our [office junk removal crew](https://dubaijunkcollection.com/services/office-junk-removal) handles the permit-side logistics and tracked e-waste for design studios in [Dubai Design District](https://dubaijunkcollection.com/service-areas/dubai-design-district) and across the city's business districts. If the plotter is going as part of a wider print-room clear-out, see our guides to [office photocopier disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-office-photocopier-in-dubai), [data-safe electronics disposal](https://dubaijunkcollection.com/blog/data-safe-electronics-disposal-dubai) and [clearing an office in Dubai](https://dubaijunkcollection.com/blog/how-to-clear-an-office-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is an older plotter worth reselling in Dubai?",
+        answer:
+          "Sometimes. A working plotter whose inks and printheads are still sold can find a buyer among print shops and smaller studios. If the model is discontinued, consumables are hard to source, or the printheads have failed, resale value is usually close to nothing and recycling is the honest route.",
+      },
+      {
+        question: "Can the plotter's stand and bin basket be scrapped as metal?",
+        answer:
+          "Yes. Once the printer is lifted off, the stand is plain steel or aluminium and goes to metal recycling. The fabric output basket and plastic trims are general waste, so they can travel with the rest of the office clearance rather than the e-waste load.",
+      },
+      {
+        question: "Should the plotter go on the same e-waste manifest as our other printers?",
+        answer:
+          "It can travel in the same commercial e-waste collection, but list it on its own line with its serial number, asset tag and a note on how the drive was handled. Auditors and lease companies ask about individual devices, not printers in general.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-office-photocopier-in-dubai",
+      "data-safe-electronics-disposal-dubai",
+      "how-to-clear-an-office-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office plotter & e-waste removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management and e-waste overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
