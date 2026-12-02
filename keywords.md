@@ -888,3 +888,19 @@
 | 478 | how to dispose of a four-poster bed in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-four-poster-bed-in-dubai`)             |
 | 479 | how to dispose of an electric fireplace in dubai          |   Q    | Blog Article (`/blog/how-to-dispose-of-an-electric-fireplace-in-dubai`)         |
 | 480 | how to dispose of office mobile shelving in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-office-mobile-shelving-in-dubai`)        |
+
+### New question-intent blog targets (Batch 73)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 481 | how to dispose of a kitchen island in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-kitchen-island-in-dubai`)              |
+| 482 | how to dispose of a hair dryer in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-hair-dryer-and-styling-tools-in-dubai`) |
+| 483 | how to dispose of office glass partitions in dubai        |   Q    | Blog Article (`/blog/how-to-dispose-of-office-glass-partitions-in-dubai`)       |
+
+### New question-intent blog targets (Batch 74)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 484 | how to dispose of a table tennis table in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-a-table-tennis-table-in-dubai`)          |
+| 485 | how to dispose of an evaporative air cooler in dubai      |   Q    | Blog Article (`/blog/how-to-dispose-of-an-evaporative-air-cooler-in-dubai`)     |
+| 486 | how to dispose of office phone booths in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-office-phone-booths-and-meeting-pods-in-dubai`) |

@@ -24072,6 +24072,575 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-a-kitchen-island-in-dubai",
+    title: "How to Dispose of a Kitchen Island in Dubai: Stone Worktops, Castor Carts and Hidden Sockets",
+    excerpt:
+      "Check whether the island is freestanding or fixed, isolate any sockets or plumbing, lift the stone or butcher-block top off separately, and send the base, top and fittings to resale, recycling or bulky collection.",
+    category: "Guides & Tips",
+    coverImage: blogB82Cover,
+    coverImageAlt:
+      "Crew sorting timber lengths, flattened cardboard and aluminium profiles on protected flooring beside a kitchen in a Dubai apartment",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Kitchen Island Disposal", "Stone Worktop", "Kitchen Furniture", "Dubai Renovation"],
+    seoTitle: "How to Dispose of a Kitchen Island in Dubai | Guide",
+    seoDescription:
+      "How to dispose of a kitchen island in Dubai: isolate sockets, lift off the stone or butcher-block top, move the base safely and recycle or resell each part.",
+    keyTakeaways: [
+      "A freestanding island or cart is furniture you can sell or donate; an island fixed to the floor with sockets or a sink is part of the fit-out and needs landlord approval.",
+      "Always lift a quartz, granite or marble top off the base and carry it on edge, never flat, or it can crack under its own weight.",
+      "Isolate the circuit before disconnecting any island sockets and have a plumber cap the water and waste if the island holds a sink.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a kitchen island in Dubai?",
+        paragraphs: [
+          "To dispose of a kitchen island in Dubai, empty the drawers, isolate any sockets or plumbing, and lift the stone or butcher-block top off the base before moving anything. Carry stone tops on edge, offer sound freestanding islands for resale, and book bulky collection for swollen carcasses and cracked worktops.",
+          "Kitchen islands in Dubai range from light butcher-block carts on castors to heavy built-in units with a quartz top, pop-up sockets and sometimes a prep sink. The first job is working out which you have, because the second kind is closer to a small kitchen renovation than a furniture collection.",
+        ],
+      },
+      {
+        heading: "Freestanding or fixed: check before you plan",
+        paragraphs: [
+          "Look underneath and at the floor line. Castors, adjustable feet or a cart frame mean a freestanding island that simply rolls or lifts out. Plinth boards screwed to the floor, a cable running up through the tiles, or a water and waste connection mean the island was built into the kitchen, often by the developer or a previous fit-out contractor.",
+          "In a rented villa or apartment, a fixed island belongs to the landlord. Removing it without written approval leaves capped cables and holes in the floor that will be raised at the move-out inspection and taken from the deposit. If you own the property, check whether the building or community needs a minor-works permit before the floor or electrics are touched.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Isolate island sockets at the consumer unit",
+          text: "Pop-up and side-mounted island sockets are usually on a kitchen ring circuit. Switch off that circuit at the consumer unit and let an electrician disconnect and terminate the cable in a blanking box at floor level before the base is moved.",
+        },
+      },
+      {
+        heading: "Lift the top off before moving the base",
+        paragraphs: [
+          "Quartz, granite and marble island tops are heavy and brittle across their length. Cut any silicone along the joint, check for brackets or screws from inside the cabinets, then lift the top with at least three people and turn it onto its long edge. Carry it on edge on an A-frame or a padded dolly; carried flat, a long top can snap at the sink or hob cut-out.",
+          "Butcher-block and laminate tops are lighter but still worth separating, since a top-heavy island tips easily on a trolley. With the top off, the base is a set of ordinary cabinets: remove the doors and drawers, unscrew the units from each other, and stack the carcasses so they fit the service lift in one booking.",
+        ],
+        image: blogB149Body,
+        imageAlt:
+          "Wrapped sideboard drawers, glass shelves and stone top beside a padded cabinet at a Dubai service lift",
+        imageCaption:
+          "Separating the stone top, drawers and carcass and wrapping each part makes a heavy kitchen unit safe to move through a building.",
+      },
+      {
+        heading: "Where each part of the island should go",
+        paragraphs: [
+          "Solid-wood carts and islands in good condition sell quickly on community marketplaces, especially to families who have just moved into villas with larger kitchens. Stone tops in one piece can sometimes go to fabricators or DIY buyers for vanity or outdoor bar projects. Swollen chipboard carcasses, often damaged near a sink or dishwasher, are bulky furniture waste.",
+          "Broken stone goes with construction and renovation waste rather than household bins, and handles, hinges and castors go to metal recycling. Our [furniture removal team](https://dubaijunkcollection.com/services/furniture-removal) lifts tops, dismantles bases and collects everything in one visit across [Arabian Ranches 2](https://dubaijunkcollection.com/service-areas/arabian-ranches-2) and the rest of Dubai. Related guides cover [old kitchen cabinet disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-kitchen-cabinets-dubai), [getting rid of bar stools](https://dubaijunkcollection.com/blog/how-to-dispose-of-bar-stools-in-dubai) and [disposing of an old dining table](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-dining-table-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a quartz island top be reused somewhere else?",
+        answer:
+          "Often, if it comes off in one piece. Fabricators can recut a quartz or granite top into vanity tops, shelves or an outdoor bar counter. Tops that are already cracked, stained or have large cut-outs are usually only worth disposing of as renovation waste.",
+      },
+      {
+        question: "My island has a sink in it. Who disconnects the water?",
+        answer:
+          "Use a plumber. They will close the isolation valves, cap the hot and cold supplies, and seal the waste pipe properly so nothing leaks or smells under the floor. Do this before the crew arrives so the base can be lifted without water on the floor.",
+      },
+      {
+        question: "Can I leave the island base by the bins for collection?",
+        answer:
+          "No. Building bin rooms and community kerbsides are for household rubbish, not furniture and renovation waste. Units left there are usually reported to facilities management, so book a bulky collection or a removal crew instead.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-kitchen-cabinets-dubai",
+      "how-to-dispose-of-bar-stools-in-dubai",
+      "how-to-dispose-of-old-dining-table-dubai",
+    ],
+    serviceLink: { href: "/services/furniture-removal", label: "Book kitchen island & furniture removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-hair-dryer-and-styling-tools-in-dubai",
+    title: "How to Dispose of a Hair Dryer and Styling Tools in Dubai: Hot Plates, Cordless Batteries and E-Waste",
+    excerpt:
+      "Let heated tools cool fully, check cords and plugs for damage, separate cordless batteries, keep working sets together for donation, and take broken dryers, straighteners and curlers to electronics recycling.",
+    category: "Eco & Recycling",
+    coverImage: blogB45Cover,
+    coverImageAlt:
+      "Dubai resident sorting phones, a laptop, router, cables, and batteries for electronics recycling",
+    publishedAt: "2026-12-02",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Hair Dryer Disposal", "Hair Straightener Recycling", "Small Appliance E-Waste", "Dubai Recycling"],
+    seoTitle: "How to Dispose of a Hair Dryer & Styling Tools in Dubai",
+    seoDescription:
+      "How to dispose of a hair dryer and styling tools in Dubai: cool and check them, remove cordless batteries, donate working sets and recycle the rest as e-waste.",
+    keyTakeaways: [
+      "Hair dryers, straighteners, curling wands and hot brushes all contain heating elements and wiring, so they are e-waste rather than bathroom rubbish.",
+      "Cordless styling tools hide a lithium-ion battery; tape the terminals or hand the whole tool in intact, and never put it in a household bin bag.",
+      "A tool with a frayed cord, scorched plug or a burning smell should be recycled, not donated, because the next owner inherits the fault.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a hair dryer and styling tools in Dubai?",
+        paragraphs: [
+          "To dispose of a hair dryer and styling tools in Dubai, unplug them and let the plates or barrels cool, then check cords and plugs for damage. Remove or tape any cordless battery, donate complete working sets, and take broken dryers, straighteners and curlers to an electronics recycling point instead of the bin.",
+          "Most Dubai households end up with a drawer of styling tools: an old dryer from home with a different plug, a straightener with one plate that no longer heats, a travel set bought at the airport. They are small, so they are easy to throw away without thinking, but every one of them is an electrical appliance.",
+        ],
+      },
+      {
+        heading: "Cool, unplug and check each tool",
+        paragraphs: [
+          "Straighteners and curling wands stay hot for longer than people expect, and a hot tool dropped into a bag with paper or plastic can scorch or melt it. Leave each one unplugged on a heat-proof surface for at least twenty minutes before you sort.",
+          "Then look closely at the cord where it enters the handle and at the plug. Twisted, cracked or taped cords are the most common fault on styling tools, especially dryers that have been wound tightly around their handle for years. Tools with that kind of damage, scorch marks or a burning smell are for recycling only. Imported tools with a two-pin plug on a home-country adaptor are fine to donate if they work, but say so in the listing.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Cordless tools carry a lithium-ion battery",
+          text: "Cordless straighteners, mini travel irons and some hot brushes have a built-in lithium-ion battery. Do not puncture or crush them. Tape over any charging contacts and hand the tool in whole at an e-waste or battery collection point, where the cell can be removed safely.",
+        },
+      },
+      {
+        heading: "Donate, resell or recycle",
+        paragraphs: [
+          "Working dryers and straighteners from well-known brands sell or swap easily in community groups, particularly professional-grade dryers and multi-stylers with all their attachments. Clean them, gather the nozzles, diffusers and brush heads into one bag, and include the storage pouch if you have it. Charities accept working small appliances, but call ahead, as some only take sealed or nearly new items.",
+          "Everything else belongs in an electronics recycling stream. Hair dryers contain a small motor, a heating coil and copper wiring; straighteners have ceramic or titanium plates, a thermostat and a control board. Recyclers recover those metals and boards, which is why Dubai's rules keep electrical items out of household waste and building chutes.",
+        ],
+        image: blogB137Body,
+        imageAlt:
+          "Worker in a high-visibility vest handing electronic equipment to a Dubai recycling drop-off point",
+        imageCaption:
+          "Small electricals such as dryers and straighteners are handed over whole at a recycling point, where motors, plates and boards are separated.",
+      },
+      {
+        heading: "Clearing a whole bathroom or salon at once",
+        paragraphs: [
+          "If the styling tools are part of a bigger move-out or a home salon closing down, it makes sense to collect them with everything else rather than doing a separate drop-off. Our [appliance removal service](https://dubaijunkcollection.com/services/appliance-removal) takes small and large appliances together and routes the electricals to licensed recycling, across [Dubai Marina](https://dubaijunkcollection.com/service-areas/dubai-marina) and other communities.",
+          "For other small electricals in the same clear-out, see our guides to [disposing of a steam iron](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-steam-iron-in-dubai), [where to recycle electronics in Dubai](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai) and [whether it is illegal to throw electronics in the bin](https://dubaijunkcollection.com/blog/is-it-illegal-to-throw-electronics-in-the-bin-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "My hair dryer keeps cutting out mid-use. Is it broken?",
+        answer:
+          "Often it is overheating because the rear filter is blocked with lint and hair. Unplug it, clean the filter, and try again. If it still cuts out, smells of burning or the cord is damaged, stop using it and recycle it.",
+      },
+      {
+        question: "Can I throw old straighteners in the bathroom bin?",
+        answer:
+          "No. Straighteners contain heating plates, wiring and a circuit board, so they count as electrical waste. Bag them separately and take them to an electronics recycling point or include them in an appliance collection.",
+      },
+      {
+        question: "What about loose attachments like diffusers and brush heads?",
+        answer:
+          "Plastic nozzles, diffusers and combs without any electrics can go with plastic recycling if clean, or general waste if mixed materials. If you are donating the tool, keep all its attachments with it, as complete sets are much easier to pass on.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-steam-iron-in-dubai",
+      "where-to-recycle-electronics-in-dubai",
+      "is-it-illegal-to-throw-electronics-in-the-bin-dubai",
+    ],
+    serviceLink: { href: "/services/appliance-removal", label: "Book small appliance & e-waste collection" },
+    sources: [
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management and e-waste overview",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-glass-partitions-in-dubai",
+    title: "How to Dispose of Office Glass Partitions in Dubai: Tempered Panels, Track Heads and Fit-Out Reinstatement",
+    excerpt:
+      "Check the lease reinstatement clause, remove doors and manifestation film, release the tempered panels from their head and floor channels, carry them upright on A-frames, and send glass and aluminium to separate recycling.",
+    category: "Commercial & Office",
+    coverImage: blogB124Cover,
+    coverImageAlt: "Uniformed crew moving office chairs and boxed equipment during a Dubai office clearance",
+    publishedAt: "2026-12-02",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Glass Partition Removal", "Office Strip-Out", "Office Fit-Out Reinstatement", "Commercial Recycling"],
+    seoTitle: "How to Dispose of Office Glass Partitions in Dubai | Guide",
+    seoDescription:
+      "How to dispose of office glass partitions in Dubai: release tempered panels from their tracks, move them safely and recycle the glass and aluminium.",
+    keyTakeaways: [
+      "Glass partitions are usually part of the office fit-out, so the lease reinstatement clause and the landlord's fit-out rules decide whether and how they come out.",
+      "Tempered glass cannot be cut and shatters completely if its edge is struck, so panels are released whole and carried upright on padded A-frames.",
+      "Aluminium head and floor channels, door rails and handles are a valuable separate recycling stream from the glass itself.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office glass partitions in Dubai?",
+        paragraphs: [
+          "To dispose of office glass partitions in Dubai, check your lease reinstatement terms, remove doors and manifestation film, and release each tempered panel from its head and floor channels. Carry panels upright on padded A-frames, unscrew the aluminium tracks, then send glass and metal to separate recycling or reuse.",
+          "Frameless and framed glass partitions define meeting rooms and private offices in most modern Dubai fit-outs, from Business Bay towers to free-zone business centres. When a company downsizes, relocates or hands a floor back to the landlord, they are often the largest single item in the strip-out.",
+        ],
+      },
+      {
+        heading: "Check the lease and the building's fit-out rules",
+        paragraphs: [
+          "Most commercial leases in Dubai require the tenant to return the space to shell and core or to the condition shown in the original handover drawings. If the partitions were installed by your fit-out contractor, they usually have to come out; if they were there when you moved in, they may need to stay. Read the reinstatement clause and confirm with the landlord in writing.",
+          "Building management will also expect a work permit or NOC for the strip-out, approved method statements, and work outside office hours on occupied floors. Removing partitions that hold sensors, access-control readers or fire-alarm devices means coordinating with the building's MEP and fire contractors before anything is disconnected.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Ask whether the system can be reused",
+          text: "Demountable partition systems from major manufacturers are designed to be taken down and rebuilt. If your new office has a similar layout, or the landlord's next tenant wants meeting rooms, reuse can be cheaper and cleaner than disposal.",
+        },
+      },
+      {
+        heading: "Release the panels and keep them whole",
+        paragraphs: [
+          "Start with the doors: lift sliding doors off their top rail and unbolt pivot or hinged doors from their patch fittings. Peel off frosted or branded manifestation film while the panels are still standing. Then remove the cover caps and glazing gaskets along the head and floor channels, and with suction lifters on each panel, ease it out of the track and tilt it down onto an A-frame.",
+          "Tempered glass is strong across its face but fragile at the edges, and once it breaks it shatters into thousands of small pieces. It cannot be cut down to size, so every panel leaves whole. Pad the A-frames, strap panels upright, and keep the floor clear of tools. Once the glass is out, unscrew the aluminium channels, door rails and transoms from the ceiling and floor.",
+        ],
+        image: blogB141Body,
+        imageAlt:
+          "Tempered shower-glass panels stored upright in a padded rack beside sorted metal channels and hinges",
+        imageCaption:
+          "Tempered panels travel upright in a padded rack, while aluminium channels, hinges and handles are kept as a separate metal stream.",
+      },
+      {
+        heading: "Recycle the glass and metal, then make good",
+        paragraphs: [
+          "Clean, whole panels can go to glazing contractors or second-hand fit-out dealers. Broken or laminated glass goes to licensed construction waste recycling, while aluminium profiles are sold as scrap and recovered. Gaskets, film and seals are general waste. With the partitions gone, the ceiling and floor will show fixing holes and track lines that the landlord's reinstatement list will usually require to be filled and finished.",
+          "Our [office junk removal crew](https://dubaijunkcollection.com/services/office-junk-removal) handles out-of-hours strip-outs, A-frame transport and separated glass and metal recycling for offices in [Business Bay](https://dubaijunkcollection.com/service-areas/business-bay) and across Dubai. For the rest of the floor, see our guides to [office cubicle disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-cubicles-in-dubai), [removing office acoustic panels](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-acoustic-panels-in-dubai) and [office relocation junk removal](https://dubaijunkcollection.com/blog/office-relocation-junk-removal-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can office glass partitions go in a normal skip?",
+        answer:
+          "Broken tempered glass can go to a construction waste skip, but whole panels are worth more reused, and mixing glass with other office waste reduces recycling. Keep glass, aluminium and general waste in separate loads where possible.",
+      },
+      {
+        question: "How long does it take to remove glass partitions from an office floor?",
+        answer:
+          "A few meeting rooms can usually be removed in one evening shift. A full floor of partitions, doors and tracks may take two or three nights, depending on lift access, loading-bay slots and how much reinstatement work follows.",
+      },
+      {
+        question: "Do we need to remove the frosted film before disposal?",
+        answer:
+          "It is best to. Branded or frosted manifestation film is easier to peel while the panel is upright, and clean glass is more likely to be accepted for reuse or recycling. It also removes your company branding before the panels leave the building.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-office-cubicles-in-dubai",
+      "how-to-dispose-of-office-acoustic-panels-in-dubai",
+      "office-relocation-junk-removal-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office glass partition removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-table-tennis-table-in-dubai",
+    title: "How to Dispose of a Table Tennis Table in Dubai: Folding Halves, Safety Latches and Outdoor Tops",
+    excerpt:
+      "Remove the net set, fold and latch the two halves, wheel the table out on its castors, and sell, donate or split it into board and steel for bulky collection depending on the condition of the top.",
+    category: "Guides & Tips",
+    coverImage: blogB224Cover,
+    coverImageAlt:
+      "Two uniformed crew members carrying a long white folding table frame across a villa driveway towards a removal truck in Dubai",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Table Tennis Table Disposal", "Ping Pong Table", "Games Room Clearance", "Villa Furniture"],
+    seoTitle: "How to Dispose of a Table Tennis Table in Dubai | Guide",
+    seoDescription:
+      "How to dispose of a table tennis table in Dubai: fold and latch the halves safely, move it through villas and lifts, and sell, donate or recycle each part.",
+    keyTakeaways: [
+      "A folded table tennis table is held shut by a spring-loaded safety latch; never move one with the latch open or the halves can swing down without warning.",
+      "Indoor tables have thick chipboard or MDF tops that swell if they were kept in a garage or on a terrace; outdoor tables use weatherproof resin or aluminium tops that last far longer.",
+      "Tables that still fold, roll and lock sell or donate easily, while warped tops and broken frames are split into board and steel for disposal.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a table tennis table in Dubai?",
+        paragraphs: [
+          "To dispose of a table tennis table in Dubai, take off the net and post set, fold the two halves into storage position and lock the safety latch, then wheel it out on its castors. Sound tables sell or donate easily; warped indoor tops and broken frames go to bulky collection.",
+          "Most table tennis tables in Dubai homes live in villa garages, games rooms, covered terraces or a corner of a large apartment. They tend to come out when the children have grown up, the garage is being cleared, or a family is moving to a smaller place. Before deciding what to do with yours, check two things: whether it still folds and locks properly, and what the playing surface is made of.",
+        ],
+      },
+      {
+        heading: "Indoor or outdoor: what the top tells you",
+        paragraphs: [
+          "Indoor tables have a thick chipboard or MDF top with a painted playing surface. They are heavy and play well, but they do not like humidity. A table that has spent a few Dubai summers in a garage or on a terrace often has swollen edges, a dipped centre or a peeling surface, and at that point it is no longer worth reselling.",
+          "Outdoor tables use thinner melamine resin, aluminium-composite or steel tops on a galvanised or powder-coated frame. They survive sun and dust much better, so a ten-year-old outdoor table in a villa garden can still be in good enough condition to sell. Concrete or stone tables found in some community parks and schools are a different case entirely and need lifting equipment, not a furniture crew.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Check the safety latch before anyone moves it",
+          text: "Folding tables are held upright by a spring-loaded latch or locking bar. If the latch is broken or the halves will not lock, tie them together with a strap before moving the table. A half that drops while the table is being tilted can trap fingers or strike someone's legs.",
+        },
+      },
+      {
+        heading: "Moving it out of a villa or apartment",
+        paragraphs: [
+          "Folded and latched, most single-piece tables roll on four castors and fit through a standard villa door and into a service lift standing up. Lock the brakes on two castors when tilting the table over a threshold or step, and carry it rather than roll it on stairs or gravel. Remove the net posts first, because their clamps tend to catch on door frames.",
+          "Two-piece tables, where each half stands on its own legs, are easier: separate the halves, fold the legs into the frames and carry each half as a flat panel. If a folding frame has seized, unbolting the top halves from the undercarriage turns one awkward object into two boards and a steel frame that stack flat in a van.",
+        ],
+        image: blogB224Body,
+        imageAlt:
+          "Underside of a folded white table showing its steel folding frame, with the loose bolts taped in a bag to the frame and moving blankets beside it",
+        imageCaption:
+          "Taping loose bolts and brackets to the frame keeps a folding table complete for the next owner or for clean metal recycling.",
+      },
+      {
+        heading: "Sell, donate or break it down",
+        paragraphs: [
+          "Tables that fold, roll and lock sell steadily on community marketplaces, especially before school holidays and Ramadan, when families look for indoor activities. Schools, community sports clubs and staff accommodation recreation rooms often accept working tables as donations if you can deliver or arrange the pickup. Bats, balls and nets are worth passing on together.",
+          "A warped indoor top has little value, but its parts still separate cleanly: the chipboard halves go with bulky furniture waste, while the steel frame, castors and latch hardware go to metal recycling. Our [furniture removal team](https://dubaijunkcollection.com/services/furniture-removal) collects tables whole or dismantles them on site in [The Meadows](https://dubaijunkcollection.com/service-areas/the-meadows) and across Dubai. If the games room is being cleared too, see our guides to [disposing of a pool table](https://dubaijunkcollection.com/blog/how-to-dispose-of-pool-table-dubai), [getting rid of gym equipment](https://dubaijunkcollection.com/blog/how-to-dispose-of-gym-equipment-in-dubai) and [folding table disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-folding-table-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can an indoor table tennis table be used outside?",
+        answer:
+          "Not for long in Dubai. Chipboard and MDF tops absorb humidity and warp within a season or two outdoors, even under a covered terrace. If you want to keep playing outside, an outdoor table with a resin or aluminium top is the better buy, and the old indoor one can be sold to someone with an indoor games room.",
+      },
+      {
+        question: "How many people does it take to move a table tennis table?",
+        answer:
+          "A folded single-piece table with working castors can be rolled by one person on a flat floor, but two people are needed for steps, ramps, thresholds and loading it into a vehicle. Two-piece tables are best carried by two people per half.",
+      },
+      {
+        question: "Is a broken table tennis table worth anything for recycling?",
+        answer:
+          "Only the metal. The steel undercarriage, castors and fittings are recycled as scrap, but the chipboard top has no scrap value and is treated as bulky furniture waste. Separating them on site keeps the recyclable metal out of the general load.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-pool-table-dubai",
+      "how-to-dispose-of-gym-equipment-in-dubai",
+      "how-to-dispose-of-a-folding-table-in-dubai",
+    ],
+    serviceLink: { href: "/services/furniture-removal", label: "Book table tennis table & games room removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-an-evaporative-air-cooler-in-dubai",
+    title: "How to Dispose of an Evaporative Air Cooler in Dubai: Water Tanks, Cooling Pads and Pump Motors",
+    excerpt:
+      "Drain the tank, dry or remove the cooling pads, close any water feed, and sell working coolers before summer or send broken ones to appliance recycling for the pump, fan motor and plastic body.",
+    category: "Eco & Recycling",
+    coverImage: blogB225Cover,
+    coverImageAlt:
+      "Crew member wheeling a strapped portable room appliance on a hand truck along a protected villa hallway in Dubai",
+    publishedAt: "2026-12-02",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Air Cooler Disposal", "Evaporative Cooler", "Appliance Recycling", "Dubai E-Waste"],
+    seoTitle: "How to Dispose of an Evaporative Air Cooler in Dubai",
+    seoDescription:
+      "How to dispose of an evaporative air cooler in Dubai: drain the tank, deal with mouldy pads, disconnect water feeds and recycle the pump, motor and body.",
+    keyTakeaways: [
+      "An evaporative cooler has no refrigerant, but it does hold standing water, so the tank must be drained and the pads dried before it is moved or stored.",
+      "Cooling pads that are scaled, slimy or smell musty are general waste; the plastic body, pump, fan motor and wiring go to appliance and e-waste recycling.",
+      "Large outdoor coolers on a mains water feed need the supply closed and capped before they are disconnected.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an evaporative air cooler in Dubai?",
+        paragraphs: [
+          "To dispose of an evaporative air cooler in Dubai, drain the water tank completely, let the cooling pads dry, unplug it and close any mains water feed. Working coolers resell well before summer; broken ones go to appliance recycling, where the pump, fan motor and plastic body are recovered.",
+          "Evaporative coolers, often sold as air coolers or desert coolers, are common in Dubai on villa terraces, in outdoor majlis areas, garages, workshops and warehouses where air conditioning is impractical. They range from small tower units on castors to large outdoor coolers with tanks big enough to need a hose connection. All of them work the same way: a pump wets a pad, and a fan pulls air through it.",
+        ],
+      },
+      {
+        heading: "Deal with the water before anything else",
+        paragraphs: [
+          "Standing water is the main problem with an old cooler. Most have a drain plug at the bottom of the tank; open it outdoors or over a floor drain and tip the unit gently to empty the corners. A cooler moved with water still inside will slosh, leak in the lift and soak the van floor, and some buildings will stop a dripping appliance at the service lift.",
+          "Then look at the pads. In Dubai's hard water, cooling pads build up white mineral scale, and a cooler left half full in the off-season can grow slime and mould in the tank and pads. Leave the pads to dry in the sun, or pull them out and bag them separately. Do not run a smelly cooler one last time to dry it, as it simply blows the smell through the room.",
+        ],
+        callout: {
+          type: "info",
+          title: "Not the same as a portable air conditioner",
+          text: "An evaporative cooler has a water tank and no compressor. A portable air conditioner has an exhaust hose and a sealed refrigerant circuit. Check the rating plate or manual if you are unsure, because a portable AC needs its refrigerant handled by an appliance recycler.",
+        },
+      },
+      {
+        heading: "Disconnecting large outdoor and workshop coolers",
+        paragraphs: [
+          "Big outdoor coolers used for terraces, majlis tents and warehouses often have a float valve fed from a garden tap or a dedicated water line. Close the isolation valve, disconnect the hose or pipe, and cap the line so it does not drip onto the paving. If the cooler is hardwired to an outdoor isolator rather than plugged in, have an electrician isolate and terminate the cable.",
+          "These units are bulky rather than heavy once drained, but their castors are often seized with dust and scale. Move them on a hand truck, strap the body, and carry them upright so the pump and float valve are not knocked loose. Wall-mounted or window-mounted coolers need their brackets removed and the opening sealed, which matters at move-out if the property is rented.",
+        ],
+        image: blogB98Cover,
+        imageAlt:
+          "Recycling workers moving used household appliances on pallets inside a Dubai appliance recycling facility",
+        imageCaption:
+          "At an appliance recycling facility, the plastic casing, pump, fan motor and wiring of a cooler are separated and recovered.",
+      },
+      {
+        heading: "Resale, recycling and where the parts go",
+        paragraphs: [
+          "Working coolers sell quickly in spring, when people prepare terraces, garages and labour accommodation for the hot months, and replacement pads are cheap enough that a buyer will not mind fitting new ones. Clean the tank, fit or include fresh pads, and photograph the cooler running to sell it faster.",
+          "Broken coolers are electrical equipment and should not go in household bins. The plastic body, pump, fan motor and wiring are recovered through appliance and e-waste recycling, while used pads go to general waste. Our [appliance removal service](https://dubaijunkcollection.com/services/appliance-removal) collects single units or a full set of workshop coolers in [Dubai Investment Park](https://dubaijunkcollection.com/service-areas/dubai-investment-park) and across Dubai. For other cooling equipment, see our guides to [portable air conditioner disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-portable-air-conditioner-in-dubai), [getting rid of a pedestal fan](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-pedestal-fan-in-dubai) and [disposing of a dehumidifier](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-dehumidifier-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I just replace the pads instead of disposing of the cooler?",
+        answer:
+          "Often, yes. If the fan and pump still run and the tank is not cracked, new pads and a thorough tank clean with a mild descaler can bring an old cooler back to good performance. Disposal makes sense when the pump has failed, the motor hums without turning, or the body is cracked and leaking.",
+      },
+      {
+        question: "Are evaporative coolers worth using in Dubai summer?",
+        answer:
+          "They work best in dry heat and lose effect when humidity is high, which is why many Dubai residents find them weaker in July and August. They remain popular for open terraces, garages and warehouses, where air conditioning cannot be sealed in, rather than as a replacement for AC indoors.",
+      },
+      {
+        question: "Can ice packs from my cooler go in the bin?",
+        answer:
+          "Most cooler ice packs contain a non-toxic gel or water solution in a sealed plastic shell and can go in general waste once their contents are checked on the label. If a pack is split, let the gel set and bag it rather than pouring it down a drain.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-portable-air-conditioner-in-dubai",
+      "how-to-dispose-of-a-pedestal-fan-in-dubai",
+      "how-to-dispose-of-a-dehumidifier-in-dubai",
+    ],
+    serviceLink: { href: "/services/appliance-removal", label: "Book air cooler & appliance removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/dubai-municipality-boosts-e-waste-recycling-through-new-partnership/",
+        label: "Dubai Municipality - E-waste recycling partnership",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-phone-booths-and-meeting-pods-in-dubai",
+    title: "How to Dispose of Office Phone Booths and Meeting Pods in Dubai: Acoustic Panels, Glass Doors and Fans",
+    excerpt:
+      "Ask the manufacturer or a used-furniture dealer about buy-back, disconnect power and any fire-alarm link, then dismantle the glass door, roof, walls and floor in reverse order so every panel fits the service lift.",
+    category: "Commercial & Office",
+    coverImage: blogB160Cover,
+    coverImageAlt:
+      "Technician inspecting grey felt acoustic wall panels beside a conference table in a high-rise Dubai office",
+    publishedAt: "2026-12-02",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Office Phone Booth Disposal", "Meeting Pods", "Office Furniture Reuse", "Commercial Recycling"],
+    seoTitle: "How to Dispose of Office Phone Booths in Dubai | Guide",
+    seoDescription:
+      "How to dispose of office phone booths and meeting pods in Dubai: buy-back options, power and fire-alarm checks, panel-by-panel dismantling and recycling.",
+    keyTakeaways: [
+      "Office phone booths and meeting pods are freestanding furniture, not fit-out, so they can usually be dismantled, resold or moved to another office rather than scrapped.",
+      "Check whether the pod is tied into the building's fire-alarm or sprinkler system, and have the building's contractor disconnect it before dismantling.",
+      "Pods come apart in the reverse order they were built: door, roof, wall panels, then floor. Assembled pods do not fit through office doors or service lifts.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office phone booths and meeting pods in Dubai?",
+        paragraphs: [
+          "To dispose of office phone booths and meeting pods in Dubai, first check whether the manufacturer or a used-furniture dealer will take them back. Then disconnect power and any fire-alarm link, remove the glass door, and unbolt the roof, wall and floor panels in reverse order so each part fits the service lift.",
+          "Soundproof booths and meeting pods became standard in open-plan Dubai offices over the last few years, from single-person phone booths to four- and six-person meeting pods. When a company moves, shrinks its floor or switches to hybrid working, they are often among the most expensive pieces of furniture left behind, and among the easiest to reuse.",
+        ],
+      },
+      {
+        heading: "Reuse and buy-back come first",
+        paragraphs: [
+          "Most pods are designed to be taken apart and rebuilt, and many brands or their regional dealers run relocation, refurbishment or buy-back services. Look for the brand and serial plate inside the door frame and contact the dealer before booking any disposal. A pod in good condition is worth far more as a working booth than as felt, glass and steel.",
+          "If the brand will not take it back, used office furniture dealers, co-working operators and companies fitting out new offices often buy pods second-hand. Moving pods to your own new office is also common. Either way, keep the assembly instructions, fixings and keys together, because a pod missing its corner brackets or door hinges is hard to rebuild.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Check for fire-alarm and sprinkler connections",
+          text: "Enclosed pods with roofs sometimes had a smoke detector or a sprinkler arrangement added when they were installed, to satisfy the building's fire strategy. If yours is linked to the building system, the building's fire contractor must disconnect it under a permit before the roof comes off, or the alarm may trigger.",
+        },
+      },
+      {
+        heading: "Dismantling a pod for the service lift",
+        paragraphs: [
+          "Unplug the pod from its floor box and switch off any separate supply. Inside, remove the desk or bench, the booking-panel tablet or occupancy sensor, the lighting and the ventilation fan wiring. Then lift the glass door off its hinges: it is tempered glass and should travel upright on a padded A-frame, never laid flat on a trolley.",
+          "Next, the roof comes off, usually with the fan unit attached, followed by the wall panels and finally the floor plates, which are often the heaviest parts. Bag and label the fixings for each panel. Book the service lift and loading bay for the evening, because a meeting pod can fill several trolley loads and the panels are long enough to need the lift in its full-height setting.",
+        ],
+        image: blogB160Body,
+        imageAlt:
+          "Felt acoustic panels stacked upright on a blue A-frame trolley with bagged fixings, next to an open service lift in a Dubai office building",
+        imageCaption:
+          "Pod wall and roof panels move upright on an A-frame trolley, with each panel's fixings bagged and labelled for reassembly.",
+      },
+      {
+        heading: "When the pod cannot be reused",
+        paragraphs: [
+          "Damaged or very old pods are separated into material streams. Tempered glass doors go to glass recycling or construction waste, steel and aluminium frames go to metal recycling, and the fans, lights, sensors and cabling go to e-waste. Felt and foam acoustic panels are the hardest part to recycle and are usually treated as bulky waste unless a reuse buyer wants them for another room.",
+          "Our [office junk removal crew](https://dubaijunkcollection.com/services/office-junk-removal) dismantles pods out of hours, protects the floor and lifts, and separates reuse, recycling and waste in one visit in [Dubai Design District](https://dubaijunkcollection.com/service-areas/dubai-design-district) and across Dubai. If the wider floor is being cleared, see our guides to [office acoustic panel disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-acoustic-panels-in-dubai), [removing office glass partitions](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-glass-partitions-in-dubai) and [getting rid of office cubicles](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-cubicles-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does it take to dismantle a meeting pod?",
+        answer:
+          "A single-person phone booth usually takes a two-person crew under an hour to take apart. A four- or six-person meeting pod with a roof fan, lighting and a large glass front can take a few hours, plus time for loading-bay and lift bookings.",
+      },
+      {
+        question: "Do we need building management approval to remove office pods?",
+        answer:
+          "Usually yes for the move itself. Most Dubai office towers ask for a work or move permit, lift and loading-bay bookings and a crew list. If the pod is connected to the fire-alarm system, a separate permit for the fire contractor is normally needed too.",
+      },
+      {
+        question: "Should we wipe the booking tablet before the pod leaves?",
+        answer:
+          "Yes. Booking panels and some pod control units store meeting-room calendars, network settings and Wi-Fi credentials. Remove the device from your management system and reset it to factory settings before the pod is sold, donated or recycled.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-office-acoustic-panels-in-dubai",
+      "how-to-dispose-of-office-glass-partitions-in-dubai",
+      "how-to-dispose-of-office-cubicles-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office pod & phone booth removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
