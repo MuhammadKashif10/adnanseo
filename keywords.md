@@ -880,3 +880,11 @@
 | 475 | how to dispose of an ottoman storage bed in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-an-ottoman-storage-bed-in-dubai`)        |
 | 476 | how to dispose of a garbage disposal unit in dubai        |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garbage-disposal-unit-in-dubai`)       |
 | 477 | how to dispose of an office plotter in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-an-office-plotter-in-dubai`)             |
+
+### New question-intent blog targets (Batch 72)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 478 | how to dispose of a four-poster bed in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-four-poster-bed-in-dubai`)             |
+| 479 | how to dispose of an electric fireplace in dubai          |   Q    | Blog Article (`/blog/how-to-dispose-of-an-electric-fireplace-in-dubai`)         |
+| 480 | how to dispose of office mobile shelving in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-office-mobile-shelving-in-dubai`)        |
