@@ -904,3 +904,10 @@
 | 484 | how to dispose of a table tennis table in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-a-table-tennis-table-in-dubai`)          |
 | 485 | how to dispose of an evaporative air cooler in dubai      |   Q    | Blog Article (`/blog/how-to-dispose-of-an-evaporative-air-cooler-in-dubai`)     |
 | 486 | how to dispose of office phone booths in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-office-phone-booths-and-meeting-pods-in-dubai`) |
+
+### New question-intent blog targets (Batch 75)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 487 | how to dispose of a hot tub in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-a-hot-tub-in-dubai`)                     |
+| 488 | how to dispose of a games console in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-a-games-console-in-dubai`)               |

@@ -927,6 +927,16 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B242 differs from B63 (pool tables: slate beds and rail dismantling), the gym equipment guide and B224 (folding tables) through spring-loaded safety-latch checks on folding halves, humidity-swollen indoor chipboard tops versus weatherproof outdoor resin tops, castor-brake handling over thresholds, and splitting tops from steel undercarriages. B243 differs from B135 (portable air conditioners: refrigerant circuit and exhaust hose), B189 (pedestal and misting fans) and B115 (dehumidifiers) through tank draining, hard-water scale and mould on cooling pads, float-valve water-feed isolation on large outdoor coolers, and pre-summer resale. B244 differs from B160 (wall-mounted acoustic panels), B241 (fit-out glass partitions) and the office cubicles guide through freestanding-pod manufacturer buy-back, fire-alarm and sprinkler disconnection under permit, booking-tablet resets, and reverse-order door, roof, wall and floor dismantling for the service lift.
 
+### Track 78: Villa Spa Equipment & Home Gaming Electronics (Clusters 5 & 10)
+*Continues the bulky-item and e-waste sequence through two distinct controls: draining to a foul drain, hardwired-circuit isolation and side-gate measurement on hot tubs, and account deregistration, factory resets and lithium-ion controller batteries on games consoles.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B245** | *How to Dispose of a Hot Tub in Dubai: Draining, Hardwired Supplies and Side-Gate Access* | `how to dispose of a hot tub in dubai` | `hot tub removal dubai`, `jacuzzi disposal dubai`, `spa pool removal dubai` | Q | `/services/mattress-bulky-item-removal` |
+| **B246** | *How to Dispose of a Games Console in Dubai: Account Resets, Controller Batteries and Trade-Ins* | `how to dispose of a games console in dubai` | `games console recycling dubai`, `console trade-in dubai`, `controller battery disposal dubai` | Q | `/services/appliance-removal` |
+
+**Overlap check (content-rules section 16):** B245 differs from the inflatable pool guide (drained vinyl), the pool chemicals guide (hazardous chemical storage) and the garden furniture guide through portable-spa versus built-in jacuzzi ownership checks, sanitiser run-down and foul-drain discharge, hardwired dedicated-circuit isolation, and side-gate or roof-terrace measurement deciding whole removal versus on-site cutting of acrylic shells and foam. B246 differs from the old TV guide, the audio speakers and soundbars guide and the data-safe electronics guide through primary/home-console deregistration, saved-card and streaming-app removal, disc, cartridge and microSD checks, swollen lithium-ion controller batteries, and trade-in and collector resale of older generations.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1003,3 +1013,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 72. **Batch 72 (Articles B236–B238):** Canopy Bedroom Furniture, Decorative Heating & Archive Storage Systems — **100% Completed (3/3 Live)**.
 73. **Batch 73 (Articles B239–B241):** Kitchen Islands, Personal Styling Electricals & Glazed Office Partitions — **100% Completed (3/3 Live)**.
 74. **Batch 74 (Articles B242–B244):** Games Room Tables, Evaporative Cooling & Office Acoustic Pods — **100% Completed (3/3 Live)**.
+75. **Batch 75 (Articles B245–B246):** Villa Spa Equipment & Home Gaming Electronics — **100% Completed (2/2 Live)**.
