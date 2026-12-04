@@ -937,6 +937,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B245 differs from the inflatable pool guide (drained vinyl), the pool chemicals guide (hazardous chemical storage) and the garden furniture guide through portable-spa versus built-in jacuzzi ownership checks, sanitiser run-down and foul-drain discharge, hardwired dedicated-circuit isolation, and side-gate or roof-terrace measurement deciding whole removal versus on-site cutting of acrylic shells and foam. B246 differs from the old TV guide, the audio speakers and soundbars guide and the data-safe electronics guide through primary/home-console deregistration, saved-card and streaming-app removal, disc, cartridge and microSD checks, swollen lithium-ion controller batteries, and trade-in and collector resale of older generations.
 
+### Track 79: Villa Water Features, Mobility Equipment & Office Floor Systems (Clusters 7, 2 & 6)
+*Continues the villa, household and office sequence through three distinct controls: standing-water drainage and tier-by-tier lifting on garden fountains, rental and loan returns plus battery separation on wheelchairs and mobility scooters, and landlord base-build ownership, works permits and panel weight on office raised access floors.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B247** | *How to Dispose of a Garden Fountain in Dubai: Pumps, Concrete Tiers and Standing Water* | `how to dispose of a garden fountain in dubai` | `water feature removal dubai`, `fountain pump disposal dubai`, `concrete fountain removal dubai` | Q | `/services/garden-waste-removal` |
+| **B248** | *How to Dispose of a Wheelchair in Dubai: Returns, Donation and Mobility Scooter Batteries* | `how to dispose of a wheelchair in dubai` | `donate wheelchair dubai`, `mobility aid disposal dubai`, `mobility scooter battery disposal dubai` | Q | `/services/household-junk-removal` |
+| **B249** | *How to Dispose of Office Raised Access Flooring in Dubai: Ownership, Panel Weight and Reuse* | `how to dispose of office raised access flooring in dubai` | `raised floor removal dubai`, `access floor panels recycling dubai`, `office reinstatement raised floor dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B247 differs from the garden waste, old plant pots and garden shed guides and B245 (hot tubs) through mosquito breeding in switched-off basins, submersible-pump wiring checks, resin versus cast-stone identification, top-down tier lifting off the central pipe, and inert-waste routing for concrete and stone. B248 differs from the adjustable bed guide, the electric scooter guide and the junk-removal-after-death guide through asset-tag checks on rented or insurer-loaned equipment, donation of walkers and crutches, hygiene limits on commodes and pressure cushions, and power-chair battery pack removal. B249 differs from B133 (server racks), B241 (office glass partitions) and the old carpet guide through landlord base-build versus tenant fit-out ownership, reinstatement clauses, floor-box isolation, works permits and method statements, and pallet stacking of steel-encased panels within service-lift loads.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1014,3 +1025,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 73. **Batch 73 (Articles B239–B241):** Kitchen Islands, Personal Styling Electricals & Glazed Office Partitions — **100% Completed (3/3 Live)**.
 74. **Batch 74 (Articles B242–B244):** Games Room Tables, Evaporative Cooling & Office Acoustic Pods — **100% Completed (3/3 Live)**.
 75. **Batch 75 (Articles B245–B246):** Villa Spa Equipment & Home Gaming Electronics — **100% Completed (2/2 Live)**.
+76. **Batch 76 (Articles B247–B249):** Villa Water Features, Mobility Equipment & Office Floor Systems — **100% Completed (3/3 Live)**.

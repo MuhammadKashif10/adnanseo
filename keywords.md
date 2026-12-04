@@ -911,3 +911,11 @@
 | :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
 | 487 | how to dispose of a hot tub in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-a-hot-tub-in-dubai`)                     |
 | 488 | how to dispose of a games console in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-a-games-console-in-dubai`)               |
+
+### New question-intent blog targets (Batch 76)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 489 | how to dispose of a garden fountain in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garden-fountain-in-dubai`)            |
+| 490 | how to dispose of a wheelchair in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-wheelchair-in-dubai`)                 |
+| 491 | how to dispose of office raised access flooring in dubai  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-raised-access-flooring-in-dubai`) |

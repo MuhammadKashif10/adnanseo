@@ -24843,6 +24843,304 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-a-garden-fountain-in-dubai",
+    title: "How to Dispose of a Garden Fountain in Dubai: Pumps, Concrete Tiers and Standing Water",
+    excerpt:
+      "Switch off and drain the fountain, take the pump out for e-waste, then lift a concrete or stone fountain apart tier by tier and send each material to its own route.",
+    category: "Villa & Garden",
+    coverImage: blogB30Cover,
+    coverImageAlt:
+      "Two workers in hard hats carrying a bulk bag of broken stone and tile out through the gate of a Dubai villa",
+    publishedAt: "2026-12-04",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Garden Fountain Disposal", "Water Feature Removal", "Villa Garden Clearance", "Inert Waste"],
+    seoTitle: "How to Dispose of a Garden Fountain in Dubai | Safe Removal",
+    seoDescription:
+      "How to dispose of a garden fountain in Dubai: drain it before it breeds mosquitoes, recycle the pump, and take heavy concrete tiers apart safely.",
+    keyTakeaways: [
+      "A fountain that has been switched off but not drained turns into a mosquito breeding pool within days in Dubai heat, so drain it as soon as you decide it is going.",
+      "Tiered concrete and stone fountains are stacked sections on a central pipe; they come apart from the top down and each tier is lifted separately, never tipped as one piece.",
+      "The pump, lights and cable are e-waste, a resin bowl is bulky waste, and concrete or stone is inert construction waste that needs a licensed route.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a garden fountain in Dubai?",
+        paragraphs: [
+          "To dispose of a garden fountain in Dubai, switch off its power, drain the basin and take out the pump. Sell or give away a fountain in good condition. Otherwise lift it apart tier by tier and send the pump to e-waste, resin to bulky waste and concrete or stone to an inert-waste route.",
+          "Fountains are common in villa gardens and courtyards, from small resin bowls on a patio to three-tier cast-stone pieces set on a plinth in the middle of a lawn. Many were installed by a previous owner, and the question usually comes up when the pump has failed, a landscaping redesign leaves no room for one, or a new tenant does not want to maintain it through the summer.",
+        ],
+      },
+      {
+        heading: "Drain it now: a stopped fountain breeds mosquitoes",
+        paragraphs: [
+          "The most common mistake is switching the pump off and leaving the water for weeks while deciding what to do. Still water in a warm basin is exactly where mosquitoes breed, and Dubai Municipality's pest-control advice is to remove standing water around the home. A fountain that has been off since spring is often green, smells and has larvae in it by the time anyone looks.",
+          "Turn off the outdoor circuit at the consumer unit and unplug the pump. Bail or pump the water onto planting beds if it is only algae and rainwater, or to a gully connected to the sewer if chemicals or algaecide were used. Scoop out leaves and sludge into a bag, and if the basin held fish, rehome them before draining rather than leaving them for the crew to find.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Check the wiring before anyone touches the pump",
+          text: "Fountain pumps run under water, so a damaged cable or a missing outdoor socket cover is a real shock risk. If the pump is wired into a garden junction box rather than plugged in, have an electrician isolate and disconnect it and make the cable end safe.",
+        },
+      },
+      {
+        heading: "Resin, concrete or stone: what you are dealing with",
+        paragraphs: [
+          "Knock on the bowl. Resin and fibreglass fountains sound hollow, are light enough for two people to carry once empty and usually sit loose on the ground. Cast concrete and reconstituted stone sound dull, are much heavier than they look, and are built as separate stacked sections: a base basin, a pedestal, one or more bowls and a finial, threaded over a central water pipe and sometimes bedded on mortar.",
+          "Wall fountains are a third type. They are fixed to a boundary or courtyard wall with bolts or adhesive, with a hidden reservoir and pump below. Removing one leaves holes, a cable route and a stained patch of render, so in a rented villa check with the landlord first, and agree who makes good the wall before the fountain comes down.",
+        ],
+        image: gardenImg,
+        imageAlt:
+          "Gardener stacking bundled branches beside rows of filled garden waste sacks in a Dubai villa garden",
+        imageCaption:
+          "Clearing the garden around a fountain first gives the crew a clear, level path for carrying heavy tiers to the truck.",
+      },
+      {
+        heading: "Taking a tiered fountain apart safely",
+        paragraphs: [
+          "Work from the top. Lift off the finial and top bowl, then each bowl and pedestal in turn, cutting any mortar bead with a scraper rather than levering against the stone. Pull out the central pipe as the sections come free. A large concrete bowl can weigh more than one person should lift, so each piece is carried by two people or moved on a sack truck over boards, with the lawn and paving protected from chips and scraping.",
+          "Never try to tip or roll a tiered fountain as one piece. The sections are only held together by their own weight, and they slide apart as soon as the stack leans. Plan the route to the gate before you start, and on summer jobs do the lifting early in the morning, because concrete and stone left in the afternoon sun become too hot to handle bare-handed.",
+        ],
+      },
+      {
+        heading: "Sell, reuse or dispose: where each part goes",
+        paragraphs: [
+          "Intact stone and cast-concrete fountains do sell, especially to villa owners and landscapers who will collect, and a buyer who brings their own team solves the weight problem for you. Photograph the fountain running if you can, measure each tier, and say honestly if a bowl is chipped or the pump needs replacing.",
+          "If nobody wants it, the pump, any lights and the cable go to electronics recycling, resin and fibreglass bowls go as bulky waste, and concrete or stone goes as inert construction waste through a licensed transporter, not into community bins. Our [garden clearance team](https://dubaijunkcollection.com/services/garden-waste-removal) takes fountains apart and removes them along with the green waste around them, including in [Al Barari](https://dubaijunkcollection.com/service-areas/al-barari). For the rest of the garden, see our guides to [old plant pots](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-plant-pots-dubai), [garden waste](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-waste-in-dubai) and [construction rubble](https://dubaijunkcollection.com/blog/how-to-dispose-of-construction-waste-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I leave a garden fountain behind when I hand back a rented villa?",
+        answer:
+          "Only if it was there when you moved in or the landlord agrees in writing to keep it. A fountain you added yourself is usually expected to go, with the ground or paving made good. If you leave one, drain it and switch it off so the next tenant does not inherit a mosquito problem.",
+      },
+      {
+        question: "Is a broken fountain pump worth repairing?",
+        answer:
+          "Small submersible pumps are inexpensive and rarely worth repairing; replacing the pump is often the cheapest way to sell a working fountain. A failed pump goes to e-waste recycling. Larger external pumps on built-in water features may be worth servicing before you decide to remove the whole feature.",
+      },
+      {
+        question: "What about a fountain built into a pond or the ground?",
+        answer:
+          "A sunken basin or pond with a lined or concrete base is a landscaping job rather than a removal. It involves breaking out the base, filling and levelling the ground, and making safe any buried cable. In owners association communities, check whether hard-landscaping changes need notice or approval first.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-plant-pots-dubai",
+      "how-to-dispose-of-garden-waste-in-dubai",
+      "how-to-dispose-of-construction-waste-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book fountain & garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-wheelchair-in-dubai",
+    title: "How to Dispose of a Wheelchair in Dubai: Returns, Donation and Mobility Scooter Batteries",
+    excerpt:
+      "Check whether the chair was rented or supplied through insurance first, then donate clean working mobility aids, separate batteries from powered chairs and scooters, and dispose of hygiene items properly.",
+    category: "Guides & Tips",
+    coverImage: blogB121Body,
+    coverImageAlt:
+      "Two crew members wheeling a heavy motorised chair on a padded dolly into a protected Dubai apartment service lift",
+    publishedAt: "2026-12-04",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Wheelchair Disposal", "Mobility Aids", "Mobility Scooter Batteries", "Medical Equipment Donation"],
+    seoTitle: "How to Dispose of a Wheelchair in Dubai | Donate or Recycle",
+    seoDescription:
+      "How to dispose of a wheelchair in Dubai: return rented equipment, donate working mobility aids, and recycle power-chair and scooter batteries.",
+    keyTakeaways: [
+      "Many wheelchairs and mobility aids in Dubai homes were rented or supplied through a hospital or insurer, and those go back to the supplier rather than out with the junk.",
+      "Clean, working manual wheelchairs, walkers and crutches are among the most useful items you can donate, so they should rarely end up as waste.",
+      "Powered wheelchairs and mobility scooters carry large batteries that are taken out and recycled separately before the frame is collected.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a wheelchair in Dubai?",
+        paragraphs: [
+          "To dispose of a wheelchair in Dubai, first check whether it was rented or supplied by a hospital or insurer and return it if so. Donate a clean, working chair to a charity, clinic or community group. Remove batteries from powered chairs for recycling, and clear broken frames as bulky metal waste.",
+          "Mobility equipment tends to arrive in a hurry, after an operation, an injury or a relative coming to stay, and then sits folded in a storeroom long after it is needed. It also comes up when a family clears the home of someone who has passed away. In either case the chair, walking frame, shower stool and commode usually need three different answers, so it helps to sort them before anyone books a collection.",
+        ],
+      },
+      {
+        heading: "Check whether it is yours to dispose of",
+        paragraphs: [
+          "Look for a sticker, asset tag or engraved number on the frame or under the seat. Medical equipment suppliers in Dubai rent wheelchairs, hospital beds and scooters by the week or month, and some insurers and hospitals provide equipment on loan after discharge. Rented or loaned equipment is collected by the supplier when you call to end the agreement, and disposing of it can leave you paying for a replacement.",
+          "If you bought the chair, keep the receipt and manual with it. A buyer or a charity will ask about the model, the seat width and whether the brakes and tyres have been serviced, and the paperwork answers most of that without anyone needing to test it.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Photograph the asset tag before you call",
+          text: "Supplier and insurer helplines can locate a rental or loan agreement much faster from an asset or serial number than from a patient's name. A photo also gives you a record that the equipment was returned, not thrown away.",
+        },
+      },
+      {
+        heading: "Donating wheelchairs, walkers and crutches",
+        paragraphs: [
+          "Manual wheelchairs, rollators, walking frames and crutches in good condition are wanted by hospitals, rehabilitation centres, charities and community groups, and by families who cannot afford new equipment. Acceptance rules change, so call before you drop anything off and ask what they take. Wipe the frame down with disinfectant, check the brakes hold, pump the tyres and fold the chair with its footrests and cushion together.",
+          "Bathroom aids are different. Commode chairs, raised toilet seats and used pressure-relief cushions are usually not accepted second-hand for hygiene reasons. Shower chairs and stools in good condition sometimes are. Anything a charity declines can be cleaned and cleared with the rest of the household waste without embarrassment.",
+        ],
+        image: blogB34Body,
+        imageAlt:
+          "Volunteers in gloves inspecting and sorting donated household goods at a Dubai charity donation centre",
+        imageCaption:
+          "Donation centres inspect every item on arrival, so clean, complete mobility aids with working brakes are far more likely to be accepted.",
+      },
+      {
+        heading: "Powered wheelchairs, scooters and their batteries",
+        paragraphs: [
+          "A powered wheelchair or mobility scooter runs on large sealed lead-acid or lithium-ion battery packs, usually under the seat or behind a cover at the back. Switch the chair off, unplug the charger and lift the battery packs out using their handles before the frame is moved. The batteries go to battery recycling, the charger to e-waste, and the frame to metal recycling or resale.",
+          "These chairs are heavy and often do not fold, so they leave a building the way they came in: through the service lift, booked with building management, with the lift walls padded. A swollen, leaking or hot battery should not be charged again; keep it outside on a hard surface away from the sun until it is collected.",
+        ],
+      },
+      {
+        heading: "Clearing mobility equipment with the rest of the home",
+        paragraphs: [
+          "When a chair is part of a wider clear-out, we keep donation items separate and remove what charities cannot use. Our [household junk removal team](https://dubaijunkcollection.com/services/household-junk-removal) handles mobility equipment with the same care as the rest of a home, including in [Green Community Village](https://dubaijunkcollection.com/service-areas/green-community-village). Related guides cover [disposing of an adjustable bed](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-adjustable-bed-in-dubai), [electric scooters and their batteries](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-electric-scooter-in-dubai) and [clearing a home after a death in the family](https://dubaijunkcollection.com/blog/junk-removal-after-death-in-family-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I sell a used wheelchair in Dubai?",
+        answer:
+          "Yes. Working manual and powered chairs sell through community marketplaces and second-hand medical equipment dealers. List the brand, seat width, weight limit and whether it folds, and be honest about worn tyres or brakes. Powered chairs should be listed with battery age, since a replacement battery is a significant cost for the buyer.",
+      },
+      {
+        question: "Can a wheelchair go in the building's bin room?",
+        answer:
+          "No. A wheelchair is bulky metal waste and too large for chutes and bin rooms, and building management usually asks for bulky items to be booked out separately. Leaving one beside the bins also risks it being taken and reused without the brakes ever being checked.",
+      },
+      {
+        question: "What should I do with a broken mobility scooter?",
+        answer:
+          "Take the batteries out first and send them for battery recycling, then treat the scooter as e-waste because of its motor, controller and wiring. A dealer may take a repairable scooter for parts. Do not leave a scooter with its batteries in a hot car park or storeroom while you decide.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-adjustable-bed-in-dubai",
+      "how-to-dispose-of-an-electric-scooter-in-dubai",
+      "junk-removal-after-death-in-family-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book mobility equipment collection" },
+    sources: [
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-raised-access-flooring-in-dubai",
+    title: "How to Dispose of Office Raised Access Flooring in Dubai: Ownership, Panel Weight and Reuse",
+    excerpt:
+      "Confirm whether the raised floor belongs to the landlord or your fit-out, get the works permit, isolate floor boxes, then lift, stack and sell or recycle the panels and pedestals.",
+    category: "Commercial & Office",
+    coverImage: blogB38Cover,
+    coverImageAlt:
+      "Clearance crew moving office chairs and packed crates across an open-plan floor in a Dubai high-rise office",
+    publishedAt: "2026-12-04",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Raised Access Flooring", "Office Fit-Out Strip-Out", "Office Reinstatement", "Commercial Waste"],
+    seoTitle: "How to Dispose of Raised Access Flooring in Dubai | Offices",
+    seoDescription:
+      "How to dispose of office raised access flooring in Dubai: check who owns it at lease end, plan permits and lift loads, and sell or recycle panels and pedestals.",
+    keyTakeaways: [
+      "In many Dubai office towers the raised floor is part of the landlord's base build, so it stays; only a floor your company installed is yours to remove.",
+      "Panels are steel-encased and heavy, and a whole floor adds up to tonnes, so stack heights, pallet loads and service-lift limits shape the job.",
+      "Matching panels in good condition have resale value to fit-out contractors, and damaged ones are separated for metal recycling rather than mixed with general waste.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office raised access flooring in Dubai?",
+        paragraphs: [
+          "To dispose of office raised access flooring in Dubai, confirm the floor is yours to remove, get building management's works permit, and have an electrician isolate the floor boxes. Then lift the carpet tiles and panels, unscrew the pedestals, stack everything on pallets, and sell matching panels or send them for metal recycling.",
+          "Raised floors run under most open-plan offices in towers across Business Bay, DIFC and the free zones, hiding power and data cabling in a void beneath removable square panels. The question of getting rid of one usually comes at the end of a lease, when a tenant is reinstating a unit, or in a smaller fit-out where a server room or trading floor is being converted back to standard office space.",
+        ],
+      },
+      {
+        heading: "Landlord's floor or your fit-out?",
+        paragraphs: [
+          "Read the lease and the original fit-out drawings before anyone lifts a panel. Many towers hand over office space with a raised floor already installed as part of the base build, and that floor belongs to the landlord and stays. Removing it can be treated as damage at handover. What a tenant usually installed is a higher or heavier floor in a server room, a ramped area, or a full floor in a unit that was handed over as a bare shell.",
+          "The reinstatement clause tells you what condition the unit must be returned in. If it says shell and core, the tenant's raised floor normally comes out. If it lists the floor as a landlord item, it stays, and only damaged panels are replaced. Agree it in writing with the landlord or their facilities team, because it changes the scope, the waste volume and the price of the whole exit.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Floor boxes are live until an electrician says otherwise",
+          text: "Power outlets and data points in the floor are wired from the distribution board through the void. Have an electrician isolate the circuits and remove or make safe each floor box before panels are lifted, and never cut cables in the void on the assumption that they are dead.",
+        },
+      },
+      {
+        heading: "Permits, timing and the weight of a whole floor",
+        paragraphs: [
+          "Building management treats raised-floor removal as fit-out works rather than a furniture collection. Expect to submit a method statement, the contractor's details and insurance, and to work in agreed hours, often evenings or weekends, so that drilling, dust and the service lift do not disturb other tenants. The service lift is booked in blocks, with walls and floor protected.",
+          "Each panel is a steel tray filled with a cement-based or calcium sulphate core, so it is far heavier than its size suggests, and an office floor of several hundred panels adds up to tonnes. Panels are lifted with a suction lifter, stacked flat on pallets to a safe height, and moved on pallet trucks within the lift's rated load. Pedestals and stringers are unscrewed and bagged or boxed separately so the pallets stay stable.",
+        ],
+        image: blogB30Body,
+        imageAlt:
+          "Dubai construction waste recovery centre with separate bays for concrete rubble, ceramic tiles, scrap metal and timber",
+        imageCaption:
+          "Damaged panels and pedestals are separated at recovery centres so the steel is recycled instead of landfilled with mixed waste.",
+      },
+      {
+        heading: "Reuse first, then recycling",
+        paragraphs: [
+          "Raised-floor panels come in standard sizes, and fit-out contractors and second-hand suppliers buy matching panels in good condition, along with their pedestals. Lift the carpet tiles first, keep panels from one manufacturer together, and count good, chipped and bent panels separately so a buyer can price them. Old carpet tiles have their own route and should not be left glued to panels you hope to sell.",
+          "Panels that are cracked, bent or rusted from old leaks go for metal recycling, where the steel shell is recovered. Old data cables pulled from the void go to e-waste. Our [office junk removal service](https://dubaijunkcollection.com/services/office-junk-removal) handles the lifting, stacking and loading as part of a reinstatement, including in [DIFC](https://dubaijunkcollection.com/service-areas/difc). If the exit also involves other fit-out items, see our guides to [office glass partitions](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-glass-partitions-in-dubai), [server racks](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-server-rack-in-dubai) and [old carpet](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-carpet-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does it take to remove an office raised floor?",
+        answer:
+          "It depends on the area, the number of floor boxes and the hours the building allows. A small server room can be cleared in a single shift, while a full open-plan floor usually takes several nights once you add lifting, stacking, lift bookings and loading. The electrician's isolation work comes first and sets the start date.",
+      },
+      {
+        question: "Can we keep some panels for a new office?",
+        answer:
+          "Yes, if the new floor uses the same panel size and finished floor height. Check the manufacturer and model stamped under the panels, keep pedestals with them, and store everything flat and dry. Mixed brands rarely sit level together, so reuse works best for a complete area rather than patching.",
+      },
+      {
+        question: "What happens to the floor beneath once the raised floor is gone?",
+        answer:
+          "The slab underneath is usually bare concrete with adhesive marks, old fixings and cable holes. Depending on the reinstatement terms, it may need cleaning, filling and sealing before handover, so include it in the landlord's sign-off rather than discovering it at the final inspection.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-office-glass-partitions-in-dubai",
+      "how-to-dispose-of-a-server-rack-in-dubai",
+      "how-to-dispose-of-old-carpet-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book raised floor & office strip-out" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
