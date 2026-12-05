@@ -25141,6 +25141,302 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-a-satellite-dish-in-dubai",
+    title: "How to Dispose of a Satellite Dish in Dubai: Roof Fixings, Cables and Who Owns It",
+    excerpt:
+      "Check whether the dish is yours or part of the building's system, take it down without damaging the roof or wall, seal the fixing holes, and split the dish, LNB and receiver between scrap metal and e-waste.",
+    category: "Villa & Garden",
+    coverImage: blogB51Body,
+    coverImageAlt:
+      "Clearance worker removing weathered furniture and pots from a Dubai apartment balcony overlooking high-rise towers",
+    publishedAt: "2026-12-05",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Satellite Dish Disposal", "Villa Roof Clearance", "E-Waste Recycling", "Move-Out Handover"],
+    seoTitle: "How to Dispose of a Satellite Dish in Dubai | Safe Removal",
+    seoDescription:
+      "How to dispose of a satellite dish in Dubai: check who owns it, take it down without roof leaks, and recycle the dish, LNB, receiver and cable properly.",
+    keyTakeaways: [
+      "Shared dishes on tower roofs and many villa dishes belong to the building or the landlord, so only a dish you installed yourself is yours to take down.",
+      "The removal itself is quick; the part that costs money later is an unsealed bolt hole in a villa roof or a wall that leaks when the winter rain arrives.",
+      "The dish and bracket are scrap metal, while the LNB, receiver and coaxial cable are electronic waste and go to a separate recycling route.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a satellite dish in Dubai?",
+        paragraphs: [
+          "To dispose of a satellite dish in Dubai, first confirm it is yours and not part of the building's or landlord's system. Have the dish taken down safely, seal the fixing holes, then send the receiver, LNB and cable to e-waste recycling and the aluminium or steel dish to scrap metal.",
+          "Most households in Dubai now watch television through the internet, so a lot of dishes are left over from older satellite subscriptions and have not been used for years. They come up when a villa roof is being cleared before a sale, when a tenant is preparing for a move-out inspection, or when a new owner wants an untidy roofline or a rusting bracket on a balcony wall gone.",
+        ],
+      },
+      {
+        heading: "Is the dish actually yours to remove?",
+        paragraphs: [
+          "In apartment towers, the dishes on the roof normally belong to the building and feed every flat through a shared distribution system. They are never a tenant's to remove, even if your unit no longer uses them. A dish on a private balcony is different: it was usually put up by a resident, and many buildings' rules do not allow dishes on balconies at all, so management may actually ask for it to come down.",
+          "In villas, check the tenancy contract and the move-in inspection report. If the dish was there when you moved in, it is the landlord's fixture and stays unless they agree in writing that it can go. A dish you installed yourself is normally expected to leave with you, with the wall or roof made good, so plan it into your move-out rather than leaving it for the deposit discussion.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Photograph the fixing points before and after",
+          text: "Take a photo of the bracket and the wall or roof around it before removal, then again once the holes are sealed. It gives you a simple record for the handover inspection and answers most questions about damage.",
+        },
+      },
+      {
+        heading: "Taking it down without leaving a leak",
+        paragraphs: [
+          "Villa dishes are usually mounted in one of three ways: bolted to a parapet or wall bracket, fixed to a pole on the roof slab, or sitting on a frame weighed down with concrete blocks. Wall and pole fixings pass through the waterproofing or the render, and once the bolts come out, those holes are a direct path for water. Dubai only gets a handful of rainy days a year, but a heavy shower on an unsealed roof is how a ceiling stain appears in the room below.",
+          "Unbolt the dish from its arm before taking the bracket off, because a dish catches the wind and is awkward to hold at height. Pull the coaxial cable back through its entry point, then fill the bolt holes with a suitable exterior sealant and seal the cable hole in the wall. Ballast-mounted frames need no holes, but the concrete blocks are heavy and are carried down separately rather than thrown from the roof. Work on summer roofs early in the morning; a dark metal dish and a roof slab are too hot to handle by midday.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Roof edges and ladders are where the risk is",
+          text: "Most dish removals involve a ladder, a parapet or a roof without edge protection. If the dish is on a high wall or close to an unguarded edge, use someone with the right access equipment rather than leaning out from a ladder.",
+        },
+      },
+      {
+        heading: "Where the dish, LNB and receiver go",
+        paragraphs: [
+          "The dish itself is pressed aluminium or painted steel, and the arm and bracket are steel, so they go to scrap metal recycling. The LNB, the small unit at the end of the arm, contains electronics and goes with e-waste, as does the old receiver box, its remote and the coaxial cable. Remove any viewing card from the receiver before it leaves the house.",
+          "A clean, working dish and receiver occasionally find a buyer through community marketplaces, but demand is low now, so most end up recycled. Our [villa and apartment cleanout team](https://dubaijunkcollection.com/services/villa-apartment-cleanouts) takes dishes down and clears roof and balcony clutter as part of a handover, including in [The Lakes](https://dubaijunkcollection.com/service-areas/the-lakes). For the rest of the electronics, see our guides to [recycling electronics in Dubai](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai), [old routers and modems](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-wifi-router-and-modem-in-dubai) and [old televisions](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-tv-in-dubai).",
+        ],
+        image: blogB45Body,
+        imageAlt:
+          "Staffed Dubai electronics recycling drop-off with devices and batteries kept in separate collection streams",
+        imageCaption:
+          "The receiver, LNB and cable belong in the e-waste stream, while the dish and bracket go with scrap metal.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I just leave an old satellite dish on the roof when I sell my villa?",
+        answer:
+          "You can, but buyers and their inspectors often flag a rusted dish and bracket as something to fix, and agents usually prefer a clean roofline for photos. If you leave it, mention it in the sale and make sure it is firmly fixed, since a loose dish can come down in strong wind.",
+      },
+      {
+        question: "Does removing a satellite dish need building approval?",
+        answer:
+          "For a balcony dish in a tower, check with building management, who may want to know when contractors are working on the facade side. Villa owners in owners association communities should check the community rules if roof or external wall work is involved. Tenants need the landlord's agreement for any fixture.",
+      },
+      {
+        question: "What do I do with the satellite cable inside the walls?",
+        answer:
+          "Cable run inside conduit can usually stay, as it does no harm and may be useful later. Cable clipped along the outside of the wall or through window frames should come out, with the clips removed and the holes filled, so the wall looks tidy at handover.",
+      },
+    ],
+    relatedSlugs: [
+      "where-to-recycle-electronics-in-dubai",
+      "how-to-dispose-of-a-wifi-router-and-modem-in-dubai",
+      "how-to-dispose-of-old-tv-in-dubai",
+    ],
+    serviceLink: { href: "/services/villa-apartment-cleanouts", label: "Book satellite dish removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-dog-crate-and-kennel-in-dubai",
+    title: "How to Dispose of a Dog Crate or Kennel in Dubai: Airline Crates, Rescues and Sun Damage",
+    excerpt:
+      "Clean the crate first, then pass on a sound airline or wire crate to someone relocating or fostering a pet, and send sun-brittle plastic, rusted wire and rotten wooden kennels to the right waste route.",
+    category: "Guides & Tips",
+    coverImage: blogB34Cover,
+    coverImageAlt:
+      "Neatly staged household items, appliances and donation cartons in a bright modern Dubai villa foyer",
+    publishedAt: "2026-12-05",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Dog Crate Disposal", "Pet Relocation", "Animal Rescue Donation", "Household Clearance"],
+    seoTitle: "How to Dispose of a Dog Crate or Kennel in Dubai | Reuse",
+    seoDescription:
+      "How to dispose of a dog crate or kennel in Dubai: resell airline crates to relocating owners, donate to rescues, and clear sun-damaged kennels properly.",
+    keyTakeaways: [
+      "Most pets that move to or from Dubai fly in a hard airline crate, so a sound crate in the right size has a ready second-hand market among relocating families.",
+      "Animal rescue and fostering groups often need clean crates for transport and fostering; ask before you deliver, as their needs change.",
+      "Plastic left outside in Dubai sun turns brittle and is not safe for travel or resale, so a faded or cracked crate is waste, not a donation.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a dog crate or kennel in Dubai?",
+        paragraphs: [
+          "To dispose of a dog crate or kennel in Dubai, clean it first, then sell or give away a sound airline crate or folding wire crate to someone relocating or fostering a pet. Animal rescue groups often take crates. Sun-brittle plastic, rusted wire and rotten wooden kennels go as bulky waste or scrap metal.",
+          "Crates pile up in Dubai for a reason specific to this city: families arrive with a dog in an airline crate, the crate goes into the storeroom, and it is still there years later, often alongside a wire crate from puppy training and a kennel in the garden. They usually resurface during a move, after a pet has passed away, or when a storeroom is cleared before a villa handover.",
+        ],
+      },
+      {
+        heading: "Airline crates: the easiest to pass on",
+        paragraphs: [
+          "Pets travelling into or out of the UAE generally fly as cargo in a rigid plastic crate that meets the airline's live-animal rules, which are based on the IATA Live Animals Regulations. That gives used crates a steady second-hand market. Families leaving Dubai need one in exactly the right size for their dog, and pet relocation companies sometimes take good crates too.",
+          "Before listing a crate, check that it is still fit to fly. The two halves must bolt together tightly, the door must close and latch firmly, the ventilation openings must be intact, and the plastic should not be cracked or chalky. Most airlines also expect metal fixings and a metal door, so a crate with plastic clips or a broken door is better sold as a home crate than as a travel crate. List the internal dimensions and the size or model printed on the crate, since owners choose crates by measurement.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Take the old travel labels off",
+          text: "Peel off shipping labels, live-animal stickers and any name or address on the crate before selling or donating it. They carry your old details and will confuse an airline check-in desk if the next owner leaves them on.",
+        },
+      },
+      {
+        heading: "Wire crates, pens and rescue donations",
+        paragraphs: [
+          "Folding wire crates, playpens and exercise pens are useful to rescue and fostering groups, who constantly need somewhere safe to keep a dog during transport or while a foster family settles it in. Many groups in the UAE are run by volunteers, so message them first, describe the size and condition, and only drop off what they confirm they need.",
+          "Clean everything properly before it leaves. Scrub the tray and bars with a pet-safe disinfectant, rinse and dry it fully, and check the latches and the folding joints for sharp or broken wires that could hurt a dog. Pet beds, blankets and toys follow a different route, covered in our guide to [cat trees and pet beds](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-cat-tree-and-pet-bed-in-dubai).",
+        ],
+      },
+      {
+        heading: "Outdoor kennels and sun-damaged plastic",
+        paragraphs: [
+          "Outdoor kennels in villa gardens take the full force of the summer sun. Plastic kennels and crates left outside fade, turn chalky and crack, and wooden kennels dry out, split and attract insects underneath. A kennel in that condition is not worth passing on; it goes out as bulky waste. Large wooden kennels can usually be unscrewed into flat panels, which makes them easier to carry through a side gate.",
+          "Lift the kennel and check underneath before moving it. Gardens that back onto open land can have insects or the occasional snake sheltering in the shade below, so lift it with gloves on, tilt it away from you and look before reaching in. Wire crates that have rusted go to scrap metal, and heavy plastic crates go with bulky household waste.",
+        ],
+        image: blogB17Body,
+        imageAlt:
+          "Uniformed clearance workers clearing outdoor patio furniture and pergolas in a Dubai villa garden",
+        imageCaption:
+          "Garden kennels are usually cleared with the rest of the outdoor furniture, taken apart into panels where the side gate is narrow.",
+      },
+      {
+        heading: "Clearing pet equipment with the rest of the house",
+        paragraphs: [
+          "When crates are part of a larger move or storeroom clear-out, we keep anything reusable separate for resale or rescue donation and remove the rest. Our [household junk removal team](https://dubaijunkcollection.com/services/household-junk-removal) handles crates, kennels and pens alongside the rest of the home, including in [Villanova](https://dubaijunkcollection.com/service-areas/villanova). If you are leaving the country, our guide to [furniture disposal when moving abroad](https://dubaijunkcollection.com/blog/moving-abroad-furniture-disposal-dubai) covers the timing, and our list of [places to donate furniture](https://dubaijunkcollection.com/blog/where-to-donate-furniture-dubai) helps with the larger items.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I reuse my dog's airline crate for another trip?",
+        answer:
+          "Often, yes, if the dog has not grown and the crate is undamaged. The dog must be able to stand, turn around and lie down comfortably inside, and the crate must still meet the airline's current requirements. Check with the airline or your pet relocation company before the trip rather than at check-in.",
+      },
+      {
+        question: "How do I get rid of a crate after my dog has passed away?",
+        answer:
+          "There is no rush. Many owners find it easier to have someone else collect the crate, bed and bowls together once they are ready. A clean crate can go to a rescue group, which many people find a meaningful way to pass it on, and anything worn can be quietly cleared with other household items.",
+      },
+      {
+        question: "Can a dog crate go in the building's bin room?",
+        answer:
+          "A large crate is bulky waste and too big for chutes and most bin rooms, so building management usually wants it booked out separately. Smaller crates can sometimes be taken apart and placed in the bulky-waste area, but check the building's rules first.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-cat-tree-and-pet-bed-in-dubai",
+      "moving-abroad-furniture-disposal-dubai",
+      "where-to-donate-furniture-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book pet crate & kennel collection" },
+    sources: [
+      {
+        href: "https://www.iata.org/en/programs/cargo/live-animals/",
+        label: "IATA - Live Animals Regulations",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-fire-extinguishers-in-dubai",
+    title: "How to Dispose of Office Fire Extinguishers in Dubai: Building Equipment, Expiry and Safe Return",
+    excerpt:
+      "Check which extinguishers belong to the building and which your company bought, keep compliance intact while you move or close, and send expired or used units to an approved fire safety contractor rather than the bin.",
+    category: "Commercial & Office",
+    coverImage: blogB46Body,
+    coverImageAlt:
+      "Trained specialist collecting sealed containers with a trolley beside an unbranded Dubai service vehicle",
+    publishedAt: "2026-12-05",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Fire Extinguisher Disposal", "Office Fire Safety", "Office Move-Out", "Pressurised Waste"],
+    seoTitle: "How to Dispose of Office Fire Extinguishers in Dubai | Guide",
+    seoDescription:
+      "How to dispose of office fire extinguishers in Dubai: what stays with the building, why cylinders never go in general waste, and who takes expired units.",
+    keyTakeaways: [
+      "Extinguishers mounted along corridors and exits are usually part of the building's fire safety system and stay at handover; only the ones your company bought are yours to remove.",
+      "An extinguisher is a pressurised cylinder, so it never goes into a skip, compactor or general waste, and it is never emptied in the office to make it 'safe'.",
+      "Expired, used or damaged units go back to a Civil Defence-approved fire safety contractor, who can discharge, recycle or refill them and record the change.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office fire extinguishers in Dubai?",
+        paragraphs: [
+          "To dispose of office fire extinguishers in Dubai, first check whether they belong to the building's fire system, which stays. Tenant-owned extinguishers that are expired, used or damaged go back to a Civil Defence-approved fire safety contractor, who depressurises them and recycles the cylinders. Never put one in general waste.",
+          "The question usually comes up at three moments: when an office is closing or moving, when a fit-out is being stripped out for reinstatement, or when a storeroom clear-out turns up a few old extinguishers that were replaced years ago and never collected. Each needs a slightly different answer, because the extinguishers on the wall are part of a fire safety system, and the ones in the cupboard are simply waste that happens to be under pressure.",
+        ],
+      },
+      {
+        heading: "Building equipment or company equipment?",
+        paragraphs: [
+          "In most Dubai office towers, the extinguishers in corridors, by the exits and in the common areas are installed and maintained by the building through its fire safety contractor, and the same often applies to the ones inside each unit. They are part of the approved fire safety arrangement for the floor. Removing them at move-out leaves the unit non-compliant, and the landlord will treat it as a missing item at handover.",
+          "Company-owned extinguishers are usually the extras: a CO2 unit added beside the server rack, a wet chemical extinguisher in the pantry, or units bought for a fit-out the tenant designed. Check the fit-out drawings, the purchase records and the service tags, which name the maintenance company. If the tag shows the building's contractor, ask facilities before touching it.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not leave the floor unprotected during the move",
+          text: "Keep the required extinguishers in place until the last day people work in the unit. Removing them early to clear the floor faster leaves staff and movers without protection exactly when boxes, packaging and blocked routes raise the risk.",
+        },
+      },
+      {
+        heading: "Why extinguishers never go in general waste",
+        paragraphs: [
+          "An extinguisher is a sealed pressure vessel. A powder or foam unit is pressurised to push its contents out, and a CO2 extinguisher holds gas at much higher pressure in a heavy steel or aluminium cylinder. Put one in a compactor or crusher and it can rupture; leave one in a skip or a hot car park in summer and the pressure inside rises with the heat.",
+          "Emptying it yourself is not the answer either. Discharging a powder extinguisher indoors fills the room with fine powder that irritates eyes and lungs and gets into computers and air conditioning, and it can set off the building's fire alarm. Leave the safety pin and tamper seal in place and let the contractor deal with the contents.",
+        ],
+        image: blogB39Body,
+        imageAlt:
+          "Facilities crew auditing an office storage cabinet while separating old cables and a broken chair for removal",
+        imageCaption:
+          "Storeroom audits often turn up replaced extinguishers; set them aside upright and keep them out of the general waste pile.",
+      },
+      {
+        heading: "Where expired and used extinguishers go",
+        paragraphs: [
+          "Fire safety equipment in Dubai is inspected and serviced by companies approved by Dubai Civil Defence, and they are the right route for unwanted extinguishers. When they replace or collect a unit, they can safely discharge it, recover the agent, refill a cylinder that is still sound, or send a condemned cylinder to metal recycling, and they update the service records. Ask your current fire safety contractor first; many will collect old units during a routine visit.",
+          "Until then, store extinguishers upright, out of direct sun and away from heat, with pins and seals in place, and count them by type so the contractor can quote. If the extinguishers are part of a wider office exit, our [office junk removal team](https://dubaijunkcollection.com/services/office-junk-removal) clears the furniture and equipment around them and keeps pressurised items aside for the approved contractor, including in [Dubai South](https://dubaijunkcollection.com/service-areas/dubai-south). Our guides to [hazardous waste disposal](https://dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai), [UPS and backup batteries](https://dubaijunkcollection.com/blog/how-to-dispose-of-ups-and-backup-batteries-in-dubai) and [office relocation clear-outs](https://dubaijunkcollection.com/blog/office-relocation-junk-removal-dubai) cover the other items that need separate handling.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can we take our fire extinguishers to the new office?",
+        answer:
+          "Company-owned units can move with you if they are in date and suit the new layout, but the new building's fire safety contractor will usually want to inspect and tag them, and they may need to match the building's approved equipment. Building-owned units always stay behind.",
+      },
+      {
+        question: "How do I know if a fire extinguisher has expired?",
+        answer:
+          "Check the service tag or label for the last inspection date and look at the pressure gauge on stored-pressure units; the needle should sit in the green zone. A missing pin or seal, a dented or rusted cylinder, a damaged hose or an overdue inspection all mean the unit needs to go back to the fire safety contractor.",
+      },
+      {
+        question: "What about the fire blanket in the office pantry?",
+        answer:
+          "A fire blanket is not pressurised, so a used or damaged one can go with general waste once it is folded back into its case or bagged. If it is mounted as part of the building's equipment, leave it in place for handover and let facilities replace it.",
+      },
+    ],
+    relatedSlugs: [
+      "hazardous-waste-disposal-dubai",
+      "how-to-dispose-of-ups-and-backup-batteries-in-dubai",
+      "office-relocation-junk-removal-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office clear-out" },
+    sources: [
+      {
+        href: "https://www.dcd.gov.ae/",
+        label: "Dubai Civil Defence",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------

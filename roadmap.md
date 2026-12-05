@@ -948,6 +948,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B247 differs from the garden waste, old plant pots and garden shed guides and B245 (hot tubs) through mosquito breeding in switched-off basins, submersible-pump wiring checks, resin versus cast-stone identification, top-down tier lifting off the central pipe, and inert-waste routing for concrete and stone. B248 differs from the adjustable bed guide, the electric scooter guide and the junk-removal-after-death guide through asset-tag checks on rented or insurer-loaned equipment, donation of walkers and crutches, hygiene limits on commodes and pressure cushions, and power-chair battery pack removal. B249 differs from B133 (server racks), B241 (office glass partitions) and the old carpet guide through landlord base-build versus tenant fit-out ownership, reinstatement clauses, floor-box isolation, works permits and method statements, and pallet stacking of steel-encased panels within service-lift loads.
 
+### Track 80: Villa Rooftop Equipment, Pet Travel Gear & Office Fire Safety (Clusters 7, 2 & 6)
+*Continues the villa, household and office sequence through three distinct controls: fixture ownership and roof or wall waterproofing on satellite dishes, airline-crate fitness checks and rescue donation on dog crates and kennels, and building-versus-tenant fire equipment and pressurised-cylinder handling on office fire extinguishers.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B250** | *How to Dispose of a Satellite Dish in Dubai: Roof Fixings, Cables and Who Owns It* | `how to dispose of a satellite dish in dubai` | `satellite dish removal dubai`, `remove satellite dish from villa roof dubai`, `lnb and receiver recycling dubai` | Q | `/services/villa-apartment-cleanouts` |
+| **B251** | *How to Dispose of a Dog Crate or Kennel in Dubai: Airline Crates, Rescues and Sun Damage* | `how to dispose of a dog crate in dubai` | `sell pet travel crate dubai`, `donate dog crate dubai`, `dog kennel disposal dubai` | Q | `/services/household-junk-removal` |
+| **B252** | *How to Dispose of Office Fire Extinguishers in Dubai: Building Equipment, Expiry and Safe Return* | `how to dispose of office fire extinguishers in dubai` | `expired fire extinguisher disposal dubai`, `co2 extinguisher disposal dubai`, `office fire safety equipment move-out dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B250 differs from the AC and water heater guide, the old TV guide and the WiFi router guide through shared-tower versus private-balcony dish ownership, villa landlord fixture checks, bolt-hole and cable-entry sealing against roof leaks, ballast-mounted frames, and the split between scrap-metal dish and e-waste LNB and receiver. B251 differs from the cat tree and pet bed guide (textiles and scratching posts) and the moving-abroad furniture guide through airline-crate fitness checks under IATA live-animal rules, resale to relocating owners, rescue and fostering donation, and sun-brittle plastic and outdoor kennel teardown. B252 differs from the hazardous waste guide, the UPS batteries guide and the office relocation guide through building-maintained versus tenant-owned fire equipment, keeping protection in place until the last working day, pressure-vessel risks in compactors and heat, and return to Civil Defence-approved fire safety contractors.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1026,3 +1037,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 74. **Batch 74 (Articles B242–B244):** Games Room Tables, Evaporative Cooling & Office Acoustic Pods — **100% Completed (3/3 Live)**.
 75. **Batch 75 (Articles B245–B246):** Villa Spa Equipment & Home Gaming Electronics — **100% Completed (2/2 Live)**.
 76. **Batch 76 (Articles B247–B249):** Villa Water Features, Mobility Equipment & Office Floor Systems — **100% Completed (3/3 Live)**.
+77. **Batch 77 (Articles B250–B252):** Villa Rooftop Equipment, Pet Travel Gear & Office Fire Safety — **100% Completed (3/3 Live)**.

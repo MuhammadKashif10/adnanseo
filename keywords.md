@@ -919,3 +919,11 @@
 | 489 | how to dispose of a garden fountain in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garden-fountain-in-dubai`)            |
 | 490 | how to dispose of a wheelchair in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-wheelchair-in-dubai`)                 |
 | 491 | how to dispose of office raised access flooring in dubai  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-raised-access-flooring-in-dubai`) |
+
+### New question-intent blog targets (Batch 77)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 492 | how to dispose of a satellite dish in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-satellite-dish-in-dubai`)             |
+| 493 | how to dispose of a dog crate in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-a-dog-crate-and-kennel-in-dubai`)       |
+| 494 | how to dispose of office fire extinguishers in dubai      |   Q    | Blog Article (`/blog/how-to-dispose-of-office-fire-extinguishers-in-dubai`)    |
