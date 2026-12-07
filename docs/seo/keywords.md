@@ -927,3 +927,19 @@
 | 492 | how to dispose of a satellite dish in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-satellite-dish-in-dubai`)             |
 | 493 | how to dispose of a dog crate in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-a-dog-crate-and-kennel-in-dubai`)       |
 | 494 | how to dispose of office fire extinguishers in dubai      |   Q    | Blog Article (`/blog/how-to-dispose-of-office-fire-extinguishers-in-dubai`)    |
+
+### New question-intent blog targets (Batch 78)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 495 | how to dispose of garden decking in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-decking-in-dubai`)                 |
+| 496 | how to dispose of old cameras in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-old-cameras-and-drones-in-dubai`)         |
+| 497 | how to dispose of retail display cases in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-retail-display-cases-and-mannequins-in-dubai`) |
+
+### New question-intent blog targets (Batch 79)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 498 | how to dispose of a pool pump in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai`)    |
+| 499 | how to dispose of a home sauna in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-home-sauna-in-dubai`)                   |
+| 500 | how to dispose of commercial kitchen appliances in dubai  |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-kitchen-appliances-in-dubai`)  |
