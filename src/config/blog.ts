@@ -25737,7 +25737,7 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB228Cover,
     coverImageAlt:
       "Water pump and hose equipment set out on a stone Dubai villa patio beside a clearance vehicle",
-    publishedAt: "2026-12-07",
+    publishedAt: "2026-12-08",
     readingTime: "6 min read",
     author: defaultAuthor,
     tags: ["Pool Pump Disposal", "Sand Filter Removal", "Villa Pump Room", "Salt Chlorinator"],
@@ -25832,7 +25832,7 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB87Body,
     coverImageAlt:
       "Dismantled timber panels and hardware stacked neatly on a Dubai villa driveway beside a removal truck",
-    publishedAt: "2026-12-07",
+    publishedAt: "2026-12-08",
     readingTime: "6 min read",
     author: defaultAuthor,
     tags: ["Home Sauna Disposal", "Infrared Sauna Removal", "Sauna Heater", "Bulky Item Removal"],
@@ -25927,7 +25927,7 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB98Cover,
     coverImageAlt:
       "Large stainless-steel and white appliances staged for certified refrigerant recovery and recycling in Dubai",
-    publishedAt: "2026-12-07",
+    publishedAt: "2026-12-08",
     readingTime: "6 min read",
     author: defaultAuthor,
     tags: ["Commercial Kitchen", "Restaurant Equipment", "Commercial Fridge", "Cafe Clearance"],
