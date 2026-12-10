@@ -943,3 +943,11 @@
 | 498 | how to dispose of a pool pump in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai`)    |
 | 499 | how to dispose of a home sauna in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-home-sauna-in-dubai`)                   |
 | 500 | how to dispose of commercial kitchen appliances in dubai  |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-kitchen-appliances-in-dubai`)  |
+
+### New question-intent blog targets (Batch 80)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 501 | how to dispose of a water tank in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-water-tank-in-dubai`)                   |
+| 502 | how to dispose of a kids ride-on car in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-a-kids-ride-on-car-in-dubai`)             |
+| 503 | how to dispose of salon equipment in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-salon-equipment-in-dubai`)                |
