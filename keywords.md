@@ -951,3 +951,11 @@
 | 501 | how to dispose of a water tank in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-water-tank-in-dubai`)                   |
 | 502 | how to dispose of a kids ride-on car in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-a-kids-ride-on-car-in-dubai`)             |
 | 503 | how to dispose of salon equipment in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-salon-equipment-in-dubai`)                |
+
+### New question-intent blog targets (Batch 81)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 504 | how to dispose of a dead palm tree in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-dead-palm-tree-in-dubai`)               |
+| 505 | how to dispose of musical instruments in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-musical-instruments-in-dubai`)            |
+| 506 | how to dispose of hotel furniture in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-hotel-furniture-in-dubai`)                |
