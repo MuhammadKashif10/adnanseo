@@ -1003,6 +1003,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B262 differs from B89 (palm fronds, seasonal pruning and trunk shavings) and the garden waste guide through red palm weevil identification and reporting before cutting, landlord and master-community ownership of palms, top-down sectional felling of tall trunks, lifting heavy trunk rounds and digging out the fibrous root ball. B263 differs from the old piano guide (single heavy acoustic instrument), the audio speakers and soundbars guide and the electronics recycling guide through resale and trade-in of guitars, drums and keyboards with cases, humidity damage checks, valve-amplifier capacitor warnings, drum-kit dismantling and brass/bronze scrap from wind instruments and cymbals. B264 differs from B255 (retail display cases), B258 (commercial kitchens), the office clearance guide and the mattress guide through floor-by-floor FF&E room-set inventories, owner/operator/fit-out contractor scope splits, bulk resale to staff accommodation and smaller hotels, removal through operating back-of-house routes, and minibar, TV and in-room safe separation.
 
+### Track 85: Villa Hardscaping, Household Tyres & School Clear-Outs (Clusters 7, 14 & 6)
+*Continues the villa, recycling and commercial sequence through three distinct controls: community approval, hand-lifting reusable interlock blocks and inert-waste separation on villa paving; tyre-shop take-back, sidewall date-code checks and rim scrap on old car tyres; and holiday scheduling, asset-register ownership checks and matched-set donation on school furniture.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B265** | *How to Dispose of Old Paving and Interlock Tiles in Dubai: Lifting, Reuse and Inert Waste* | `how to dispose of old paving in dubai` | `interlock tiles removal dubai`, `driveway paving removal dubai`, `sell used pavers dubai` | Q | `/services/garden-waste-removal` |
+| **B266** | *How to Dispose of Old Car Tyres in Dubai: Tyre Shops, Rims and Rubber Recycling* | `how to dispose of old tyres in dubai` | `tyre recycling dubai`, `sell used tyres dubai`, `old rims scrap dubai` | Q | `/services/household-junk-removal` |
+| **B267** | *How to Dispose of School Furniture in Dubai: Classroom Desks, Chairs and Holiday Clear-Outs* | `how to dispose of school furniture in dubai` | `classroom furniture removal dubai`, `donate school desks dubai`, `nursery furniture disposal dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B265 differs from B30 (construction and renovation debris), B99 (artificial grass) and B253 (garden decking) through landlord and master-community approval for driveway and front-yard changes, hand-lifting mortar-free interlock blocks for reuse or sale, separating clean bedding sand from oil-stained sand, and keeping paver rubble free of green waste for inert recycling. B266 differs from the garage clearance guide (one-line tyre mention), the bicycle guide and the general recycling guide through tyre-shop take-back on replacement, four-digit sidewall date-code and heat-ageing checks before resale, mosquito breeding in stored tyres, rim scrap value and crumb-rubber recycling. B267 differs from the office clearance guide, B148 (office whiteboards), B181 (office lockers) and B205 (interactive displays) through school-holiday scheduling, safeguarding-aware removal routes during term, leased or sponsor-supplied asset checks, matched-set donation of child-sized desks and chairs, and excluding lab chemicals from furniture loads.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1086,3 +1097,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 79. **Batch 79 (Articles B256–B258):** Villa Pool Hardware, Home Wellness Cabins & Commercial Catering — **100% Completed (3/3 Live)**.
 80. **Batch 80 (Articles B259–B261):** Villa Water Storage, Children's Ride-On Toys & Salon Closures — **100% Completed (3/3 Live)**.
 81. **Batch 81 (Articles B262–B264):** Villa Palm Trees, Household Musical Instruments & Hotel Refurbishments — **100% Completed (3/3 Live)**.
+82. **Batch 82 (Articles B265–B267):** Villa Hardscaping, Household Tyres & School Clear-Outs — **100% Completed (3/3 Live)**.

@@ -959,3 +959,11 @@
 | 504 | how to dispose of a dead palm tree in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-dead-palm-tree-in-dubai`)               |
 | 505 | how to dispose of musical instruments in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-musical-instruments-in-dubai`)            |
 | 506 | how to dispose of hotel furniture in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-hotel-furniture-in-dubai`)                |
+
+### New question-intent blog targets (Batch 82)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 507 | how to dispose of old paving in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-old-paving-and-interlock-tiles-in-dubai`) |
+| 508 | how to dispose of old tyres in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-old-car-tyres-in-dubai`)                  |
+| 509 | how to dispose of school furniture in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-school-furniture-in-dubai`)               |

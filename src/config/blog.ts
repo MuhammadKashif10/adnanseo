@@ -26631,6 +26631,323 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-old-paving-and-interlock-tiles-in-dubai",
+    title: "How to Dispose of Old Paving and Interlock Tiles in Dubai: Lifting, Reuse and Inert Waste",
+    excerpt:
+      "Check community approval before lifting a driveway, stack sound interlock blocks for reuse or sale, bag the sand bedding separately, and send broken pavers and kerbs to inert-waste recycling.",
+    category: "Villa & Garden",
+    coverImage: blogB30Cover,
+    coverImageAlt:
+      "Two workers in hi-vis vests carrying a bulk bag of rubble across a villa driveway towards a waste truck in Dubai",
+    publishedAt: "2026-12-11",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Paving Removal", "Interlock Tiles", "Villa Landscaping", "Inert Waste"],
+    seoTitle: "How to Dispose of Old Paving & Interlock Tiles in Dubai",
+    seoDescription:
+      "How to dispose of old paving and interlock tiles in Dubai: approvals, lifting blocks for reuse, sand bedding and recycling broken pavers as inert waste.",
+    keyTakeaways: [
+      "Driveways, front-yard paving and paths visible from the street often need landlord or master-community approval before they are lifted or replaced.",
+      "Interlock blocks lifted carefully are reusable, so stack sound blocks on pallets for a new path, a landscaper or a buyer instead of breaking them.",
+      "Broken pavers, kerbstones and concrete edging are inert waste; keep them clean of soil, plastic and green waste so they can go to inert recycling.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of old paving and interlock tiles in Dubai?",
+        paragraphs: [
+          "To dispose of old paving and interlock tiles in Dubai, get landlord or community approval first, then lift the blocks carefully and stack the sound ones for reuse or sale. Bag the sand bedding separately and send broken pavers, kerbstones and concrete edging to licensed inert-waste recycling, never to household bins or open land.",
+          "Interlocking concrete blocks, travertine and sandstone pavers cover driveways, patios and pool decks across villa communities such as Arabian Ranches, Mudon and The Springs. They are usually removed because roots or settling have lifted them, because the owner is redesigning the garden, or because stained and faded blocks no longer suit a renovated villa. Either way, a small driveway can produce several tonnes of material.",
+        ],
+      },
+      {
+        heading: "Check approvals before lifting the driveway",
+        paragraphs: [
+          "In rented villas, paving is part of the property, so tenants need the landlord's written approval before changing it. Owners in master-planned communities should check the community's landscaping and modification rules: changes to driveways, front gardens and anything visible from the street often need a request or NOC, and some communities set approved colours and patterns for replacement paving.",
+          "Before work starts, locate irrigation pipes, garden lighting cables and soakaways under the paving. Most villa paving sits on a bed of compacted sand over a sub-base, and cables and pipes are frequently laid directly in that sand layer.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not dump paving on open land",
+          text: "Rubble and broken pavers left on vacant plots, desert edges or roadsides are illegal dumping in Dubai and can lead to fines. Use a licensed waste carrier that takes inert material to an approved facility.",
+        },
+      },
+      {
+        heading: "Lifting blocks so they can be reused",
+        paragraphs: [
+          "Interlock blocks are held in place by their neighbours and the jointing sand, not by mortar, so once the edge row or a single block is prised out, the rest lift out by hand. Start at a kerb or a damaged section, use a flat bar or paver puller, and stack the blocks on pallets by type and colour. Wear gloves and safety boots, and lift early in the morning between May and October, when paving surfaces become very hot.",
+          "Mortar-bedded stone and tiled pool decks are harder: they usually break during removal and are best treated as rubble. Concrete kerbs and edging set in concrete haunching normally need breaking out with a hammer drill or breaker.",
+        ],
+      },
+      {
+        heading: "Sorting pavers, sand and soil",
+        paragraphs: [
+          "Keep each material separate as you go. Clean, whole pavers can go to reuse. Broken blocks, kerbs and concrete are inert waste. The bedding sand can often be reused under new paving or spread on garden beds if it is clean; sand mixed with oil stains from a driveway is better bagged for disposal.",
+          "Do not mix paving rubble with palm fronds, turf or plastic sheeting. Mixed loads cost more to dispose of and cannot go straight to inert recycling. If you are also lifting [artificial grass](https://dubaijunkcollection.com/blog/how-to-dispose-of-artificial-grass-in-dubai) or old [garden decking](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-decking-in-dubai) during the same landscaping job, bag and stack those separately.",
+        ],
+        image: blogB30Body,
+        imageAlt:
+          "Excavator and trucks sorting broken concrete and rubble into separate piles at a Dubai inert-waste recycling yard",
+        imageCaption:
+          "Clean concrete and paver rubble is crushed and recycled as aggregate when it arrives free of soil, plastic and green waste.",
+        table: {
+          caption: "Where each part of old villa paving goes",
+          headers: ["Material", "Condition", "Best route"],
+          rows: [
+            ["Interlock concrete blocks", "Whole and sound", "Reuse in a new path, sell, or give to a landscaper"],
+            ["Broken blocks and kerbs", "Cracked or chipped", "Licensed inert-waste recycling as rubble"],
+            ["Natural stone pavers", "Whole", "Reuse or sale; travertine and sandstone are often wanted"],
+            ["Bedding and jointing sand", "Clean", "Reuse under new paving or in garden beds"],
+            ["Oil-stained sand and soil", "Contaminated", "Bag separately for licensed disposal"],
+          ],
+        },
+      },
+      {
+        heading: "Reusing, selling or collecting the material",
+        paragraphs: [
+          "Sound interlock blocks and natural stone pavers can be reused for garden paths, bin stores, stepping stones and raised bed edging, or sold through local classifieds to villa owners and small landscapers matching existing paving. Count the blocks and note the size, colour and thickness when listing them; buyers need enough of the same block to finish a job.",
+          "For anything left over, our [garden waste removal team](https://dubaijunkcollection.com/services/garden-waste-removal) can collect bagged rubble, stacked pavers and the green waste from the same landscaping job, keeping inert material separate. We work across [Mudon](https://dubaijunkcollection.com/service-areas/mudon) and other villa communities. For larger renovation debris such as tiles and plasterboard, see our [construction waste guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-construction-waste-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does a typical villa driveway weigh once it is lifted?",
+        answer:
+          "Far more than most owners expect. Concrete interlock blocks are dense, and a standard driveway can easily produce several tonnes of pavers before the sand bed and kerbs are counted. Measure the area and send photos when asking for quotes, so the collector can plan the right vehicle and number of trips.",
+      },
+      {
+        question: "Can stained or faded interlock tiles be cleaned instead of replaced?",
+        answer:
+          "Often, yes. Pressure washing, degreasers for oil stains and re-sanding the joints can make tired paving look much better, and sunken areas can be lifted, re-levelled and relaid with the same blocks. Replacement usually makes sense only when blocks are badly cracked, the pattern is changing or the sub-base has failed.",
+      },
+      {
+        question: "Can paving rubble go in a skip in my villa community?",
+        answer:
+          "It can, if the community allows skips and you have arranged any permit it requires. Heavy skips can crack interlock driveways and kerbs, so protect the surface with boards. Make sure the skip is for inert waste, and keep green waste and general rubbish out so the load is not rejected or charged at a mixed rate.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-construction-waste-dubai",
+      "how-to-dispose-of-garden-decking-in-dubai",
+      "how-to-dispose-of-artificial-grass-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book landscaping waste removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-old-car-tyres-in-dubai",
+    title: "How to Dispose of Old Car Tyres in Dubai: Tyre Shops, Rims and Rubber Recycling",
+    excerpt:
+      "Leave old tyres with the shop that fits your new ones, check the date code before selling part-worn tyres, separate steel or alloy rims for scrap, and never store or dump tyres outdoors.",
+    category: "Eco & Recycling",
+    coverImage: blogB35Cover,
+    coverImageAlt:
+      "Tidy villa garage in Dubai with bicycles on wall racks, shelving and two parked cars beside an open door",
+    publishedAt: "2026-12-11",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Tyre Disposal", "Tyre Recycling", "Garage Clearance", "Scrap Metal"],
+    seoTitle: "How to Dispose of Old Car Tyres in Dubai | Recycling Guide",
+    seoDescription:
+      "How to dispose of old car tyres in Dubai: leaving them with tyre shops, checking date codes before resale, scrapping rims, and why tyres must not be dumped.",
+    keyTakeaways: [
+      "The easiest route is to leave old tyres with the shop fitting your new ones; most tyre centres collect them for recycling as part of the job.",
+      "Tyres age in Dubai's heat even when tread remains, so check the four-digit date code and sidewalls before selling or reusing part-worn tyres.",
+      "Tyres must never go in household bins or be dumped on open land; steel and alloy rims are separated and recycled as scrap metal.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of old car tyres in Dubai?",
+        paragraphs: [
+          "To dispose of old car tyres in Dubai, leave them with the tyre shop fitting your replacements, as most collect worn tyres for recycling. For tyres stored at home, use a licensed waste collector. Remove steel or alloy rims for scrap, and never put tyres in household bins or dump them on open land.",
+          "Spare sets build up in villa garages and building parking bays for familiar reasons: winter or off-road tyres bought for desert trips, a spare set kept after selling a car, or tyres left behind by a previous tenant. They take up space, collect dust and, in a closed garage, add to the fire load—so it is worth clearing them once they are no longer needed.",
+        ],
+      },
+      {
+        heading: "Leave them at the tyre shop when you replace them",
+        paragraphs: [
+          "When you buy new tyres, the shop removes the old ones from the rims and normally keeps them for collection by a tyre recycler. Ask at the time of booking whether disposal is included in the price, and say if you want to keep any of the old tyres or the original rims.",
+          "If you have extra tyres at home that are not being replaced, some tyre centres will accept them when you visit, sometimes for a small fee. Call first, as policies differ between workshops and they may limit the number they take.",
+        ],
+      },
+      {
+        heading: "Selling or reusing part-worn tyres",
+        paragraphs: [
+          "A tyre with plenty of tread is not necessarily safe. Dubai's summer road temperatures and long periods parked in the sun harden rubber and cause cracks in the sidewall, so tyres can age out before they wear out. Check the four-digit date code on the sidewall—the first two digits are the week and the last two the year of manufacture—and look for cracks, bulges, cuts and uneven wear.",
+          "If the tyres are recent and in good condition, they can be sold as a set to owners of the same model, or kept as a spare. Be honest about age and condition when listing them. Old tyres reused as garden planters or children's swings should be drilled for drainage so they do not hold water.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Tyres stored outdoors breed mosquitoes",
+          text: "Rainwater and irrigation spray collect inside stacked tyres and create ideal breeding sites for mosquitoes. Store any tyres you are keeping indoors or covered, stacked flat and away from heat sources, and clear unwanted ones promptly.",
+        },
+      },
+      {
+        heading: "Rims, wheels and what gets recycled",
+        paragraphs: [
+          "Steel and alloy rims are recyclable metal and have scrap value. If the tyres are still on the rims, a tyre shop can separate them; scrap metal yards may accept the complete wheel or prefer the tyre removed. Decorative alloy wheels in good condition sell well on their own to owners of the same car.",
+          "Tyres collected through licensed routes are processed rather than buried in landfill: they are shredded into rubber crumb and steel wire, and the crumb is used in products such as playground surfacing, sports pitches, mats and flooring. That only happens when tyres reach a recycler, which is why they should not be mixed into general waste.",
+        ],
+        image: blogB35Body,
+        imageAlt:
+          "Crew carrying boxes and wheeling equipment out of a villa garage to a clearance truck on an interlock driveway",
+        imageCaption:
+          "Garage clearances keep tyres, rims and scrap metal apart from general household items so each goes to the right recycler.",
+      },
+      {
+        heading: "Clearing tyres as part of a garage clear-out",
+        paragraphs: [
+          "Tyres are often just one part of a crowded garage alongside bicycles, tools, shelving and car parts. Our [garage clearance guide](https://dubaijunkcollection.com/blog/garage-clearance-dubai) covers how to sort the rest, and old [bicycles](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-bicycle-dubai) and [power tools](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-power-tools-in-dubai) have their own reuse and recycling options.",
+          "If you have a stack of tyres with other bulky items to clear, our [household junk removal team](https://dubaijunkcollection.com/services/household-junk-removal) can collect them in the same visit and route them to licensed recycling, across [Dubai Hills Estate](https://dubaijunkcollection.com/service-areas/dubai-hills-estate) and all Dubai communities. Send a photo and the number of tyres on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I leave old tyres in my building's parking bay?",
+        answer:
+          "Not long term. Most building managements treat items left in parking bays as a fire and housekeeping issue, and will ask residents to remove them or clear them at the owner's cost. Tyres are combustible and produce thick, toxic smoke if they catch fire, so keep stored tyres to a minimum and away from vehicles and electrical points.",
+      },
+      {
+        question: "What about motorcycle, bicycle and wheelbarrow tyres?",
+        answer:
+          "Motorcycle tyres follow the same route as car tyres through tyre shops and recyclers. Bicycle tyres and inner tubes are small enough to go with general waste where no recycling option exists, though bike shops sometimes collect them. Wheelbarrow and trolley wheels with metal hubs can be scrapped with other metal items.",
+      },
+      {
+        question: "How many tyres can be collected at once?",
+        answer:
+          "A household set of four or eight tyres fits easily into a standard collection alongside other items. Larger quantities, such as tyres stored by a workshop or fleet, need advance notice so the collector can plan vehicle space and confirm the recycling facility will accept the load.",
+      },
+    ],
+    relatedSlugs: [
+      "garage-clearance-dubai",
+      "how-to-dispose-of-old-bicycle-dubai",
+      "how-to-recycle-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book garage & tyre collection" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-school-furniture-in-dubai",
+    title: "How to Dispose of School Furniture in Dubai: Classroom Desks, Chairs and Holiday Clear-Outs",
+    excerpt:
+      "Plan clear-outs for school holidays, update the asset register, donate sound desks and chairs in matched sets, separate classroom electronics, and keep removal routes away from students.",
+    category: "Commercial & Office",
+    coverImage: blogB148Cover,
+    coverImageAlt:
+      "Two crew members lifting a large wall-mounted whiteboard down in a meeting room with chairs around a table",
+    publishedAt: "2026-12-11",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["School Furniture Disposal", "Classroom Clearance", "Education Sector", "Commercial Clearance"],
+    seoTitle: "How to Dispose of School Furniture in Dubai | Guide",
+    seoDescription:
+      "How to dispose of school furniture in Dubai: planning holiday clear-outs, asset registers, donating desks and chairs, and separating classroom electronics.",
+    keyTakeaways: [
+      "School clear-outs work best in the summer, winter or spring holidays, when corridors, lifts and loading areas can be used without students on site.",
+      "Update the asset register before anything leaves, and agree which items are owned by the school and which are leased or supplied under contract.",
+      "Sound desks, chairs and storage are reusable in matched sets; interactive panels, projectors and computers go to data-safe e-waste recycling.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of school furniture in Dubai?",
+        paragraphs: [
+          "To dispose of school furniture in Dubai, schedule the clear-out for a school holiday, update the asset register, and offer sound desks, chairs and storage for donation or resale in matched sets. Separate projectors, interactive panels and computers for data-safe e-waste recycling, and send broken furniture to licensed recycling and disposal.",
+          "Schools and nurseries in Dubai refresh classrooms regularly—when they expand, change curriculum, upgrade to new furniture ranges or move campus. A single refurbishment can release hundreds of student desks and chairs along with teacher desks, cupboards, bookshelves, lockers and whiteboards, all of which need to leave a building that is normally full of children.",
+        ],
+      },
+      {
+        heading: "Plan around the school calendar",
+        paragraphs: [
+          "The long summer break is the main window for large clear-outs, with shorter projects fitted into the winter and spring holidays. Book the clearance alongside the furniture supplier's delivery date so old furniture leaves before the new range arrives, and agree the order rooms will be cleared floor by floor.",
+          "If any work has to happen during term, keep removal routes and loading areas separate from students, avoid drop-off and pick-up times, and agree supervision and access with the school's facilities and safeguarding teams. Crews working on school sites may need to sign in, wear identification and stay within agreed areas.",
+        ],
+        callout: {
+          type: "info",
+          title: "Check what belongs to whom",
+          text: "Some furniture, IT and specialist equipment is leased or provided by a supplier, a sponsor or a parent group. Confirm ownership and update the fixed asset register before disposal, so nothing is removed that the school is not entitled to release.",
+        },
+      },
+      {
+        heading: "Donating and reselling classroom furniture",
+        paragraphs: [
+          "Student desks, stacking chairs, teacher desks, bookcases and storage units in good condition are useful to other schools, nurseries, learning centres, community groups and charities, including organisations that ship furniture to schools abroad. Offer them in matched sets—30 chairs of the same size and colour are easier to place than mixed batches.",
+          "Check every item before donating: chairs with cracked shells, wobbly frames or missing feet, and desks with loose tops or sharp edges should not be passed on for children to use. Remove name labels, displays and anything with student information from drawers and noticeboards.",
+        ],
+        image: blogB212Cover,
+        imageAlt:
+          "Two crew members folding and stacking metal-framed chairs beside a lift lobby, with a moving blanket and trolley nearby",
+        imageCaption:
+          "Stacking chairs and folding tables are counted, stacked and wrapped in matched sets so a school or charity can take them in one collection.",
+      },
+      {
+        heading: "Classroom electronics and specialist equipment",
+        paragraphs: [
+          "Projectors, interactive panels, document cameras, computers, tablets and printers are electronic waste and may hold school or student data. Follow the school's IT procedures to wipe or remove storage, then send equipment to certified e-waste recycling; see our guides to [interactive displays](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-interactive-display-in-dubai) and [data-safe electronics disposal](https://dubaijunkcollection.com/blog/data-safe-electronics-disposal-dubai).",
+          "Science lab chemicals, art materials, cleaning products and old fire extinguishers are not part of a furniture clearance. They need specialist routes arranged by the school. Large whiteboards and lockers, by contrast, can usually travel with the furniture; our guides to [office whiteboards](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-office-whiteboard-in-dubai) and [lockers](https://dubaijunkcollection.com/blog/how-to-dispose-of-office-lockers-in-dubai) cover their removal.",
+        ],
+      },
+      {
+        heading: "Removing what is left",
+        paragraphs: [
+          "Broken furniture is mostly steel, plastic and chipboard. Steel frames go to scrap recycling, and plastic chair shells and board materials go to licensed recycling or disposal. Dismantling desks and cupboards in the classroom saves lift trips and corridor damage.",
+          "Our [office junk removal team](https://dubaijunkcollection.com/services/office-junk-removal) can clear classrooms, staff rooms and storerooms during school holidays, working floor by floor to the school's schedule and keeping electronics and donations separate from waste. We cover campuses from [Dubai Silicon Oasis](https://dubaijunkcollection.com/service-areas/dubai-silicon-oasis) to Al Barsha and across Dubai. Send room photos and quantities on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How early should a school book a summer furniture clear-out?",
+        answer:
+          "Ideally several weeks before the end of term. Summer is the busiest time for school refurbishments, so suppliers, fit-out contractors and clearance teams book up. Booking early also leaves time to find recipients for donated furniture, which is much harder to arrange in the final days before handover to the contractor.",
+      },
+      {
+        question: "Can nursery furniture be donated the same way?",
+        answer:
+          "Yes, but check it more carefully. Nursery chairs, tables, cots, changing units and play furniture are used by very young children, so recipients will look for sturdy frames, safe finishes and no small detachable parts. Soft play mats and upholstered items that cannot be cleaned thoroughly are usually better recycled or disposed of.",
+      },
+      {
+        question: "Do we need certificates for disposed school equipment?",
+        answer:
+          "For electronics, ask the e-waste recycler for collection documents and, where storage devices are destroyed, data destruction certificates for your records. For furniture, a collection note listing quantities is usually enough to close out the asset register, but follow your school group's own audit requirements.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-interactive-display-in-dubai",
+      "how-to-dispose-of-office-lockers-in-dubai",
+      "how-to-clear-an-office-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book school furniture clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
