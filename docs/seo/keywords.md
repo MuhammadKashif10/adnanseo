@@ -967,3 +967,11 @@
 | 507 | how to dispose of old paving in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-old-paving-and-interlock-tiles-in-dubai`) |
 | 508 | how to dispose of old tyres in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-old-car-tyres-in-dubai`)                  |
 | 509 | how to dispose of school furniture in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-school-furniture-in-dubai`)               |
+
+### New question-intent blog targets (Batch 83)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 510 | how to dispose of garden soil in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-soil-in-dubai`)                    |
+| 511 | how to dispose of old documents in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-old-documents-in-dubai`)                  |
+| 512 | how to dispose of wooden pallets in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-wooden-pallets-in-dubai`)                 |

@@ -1014,6 +1014,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B265 differs from B30 (construction and renovation debris), B99 (artificial grass) and B253 (garden decking) through landlord and master-community approval for driveway and front-yard changes, hand-lifting mortar-free interlock blocks for reuse or sale, separating clean bedding sand from oil-stained sand, and keeping paver rubble free of green waste for inert recycling. B266 differs from the garage clearance guide (one-line tyre mention), the bicycle guide and the general recycling guide through tyre-shop take-back on replacement, four-digit sidewall date-code and heat-ageing checks before resale, mosquito breeding in stored tyres, rim scrap value and crumb-rubber recycling. B267 differs from the office clearance guide, B148 (office whiteboards), B181 (office lockers) and B205 (interactive displays) through school-holiday scheduling, safeguarding-aware removal routes during term, leased or sponsor-supplied asset checks, matched-set donation of child-sized desks and chairs, and excluding lab chemicals from furniture loads.
 
+### Track 86: Villa Soil, Household Paperwork & Warehouse Pallets (Clusters 7, 2 & 9)
+*Continues the villa, household and warehouse sequence through three distinct controls: reuse-first routing, drain protection and stream separation on garden soil and sweet soil; keep-before-shred sorting, cross-cut shredding and certified destruction on old personal documents; and pooled-pallet ownership, ISPM 15 treatment stamps and timber recycling on wooden pallets.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B268** | *How to Dispose of Garden Soil in Dubai: Planters, Sweet Soil and Landscaping Leftovers* | `how to dispose of garden soil in dubai` | `soil removal dubai`, `empty balcony planters dubai`, `landscaping waste collection dubai` | Q | `/services/garden-waste-removal` |
+| **B269** | *How to Dispose of Old Documents in Dubai: Emirates ID Copies, Cheques and Safe Shredding* | `how to dispose of old documents in dubai` | `document shredding dubai`, `shred emirates id copies dubai`, `certified document destruction dubai` | Q | `/services/household-junk-removal` |
+| **B270** | *How to Dispose of Wooden Pallets in Dubai: Pooled Pallets, Resale and Timber Recycling* | `how to dispose of wooden pallets in dubai` | `sell used pallets dubai`, `pallet recycling dubai`, `pallet collection dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B268 differs from the garden waste guide (cuttings and green waste), the old plant pots guide (containers) and B265 (paving and interlock) through reuse of sweet soil and topsoil, balcony planter emptying without hosing into floor drains, diseased-soil separation, and keeping soil apart from turf, rubble and plastic for clean routing. B269 differs from B90 (data-safe electronics), the office paper shredder guide (the machine) and the filing cabinets guide (furniture) through keep-versus-shred sorting of tenancy, deposit, employment and visa papers, shredding Emirates ID copies and returned security cheques, cross-cut versus strip-cut shredding, and certified destruction for large volumes. B270 differs from the warehouse clearance guide (one row on pallets) and B255 (retail fit-outs) through pooled rental pallet ownership and return, ISPM 15 HT versus MB stamps, resale of standard sizes to pallet traders, and stripping film and banding for timber chipping.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1098,3 +1109,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 80. **Batch 80 (Articles B259–B261):** Villa Water Storage, Children's Ride-On Toys & Salon Closures — **100% Completed (3/3 Live)**.
 81. **Batch 81 (Articles B262–B264):** Villa Palm Trees, Household Musical Instruments & Hotel Refurbishments — **100% Completed (3/3 Live)**.
 82. **Batch 82 (Articles B265–B267):** Villa Hardscaping, Household Tyres & School Clear-Outs — **100% Completed (3/3 Live)**.
+83. **Batch 83 (Articles B268–B270):** Villa Soil, Household Paperwork & Warehouse Pallets — **100% Completed (3/3 Live)**.
