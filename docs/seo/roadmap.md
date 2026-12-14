@@ -1025,6 +1025,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B268 differs from the garden waste guide (cuttings and green waste), the old plant pots guide (containers) and B265 (paving and interlock) through reuse of sweet soil and topsoil, balcony planter emptying without hosing into floor drains, diseased-soil separation, and keeping soil apart from turf, rubble and plastic for clean routing. B269 differs from B90 (data-safe electronics), the office paper shredder guide (the machine) and the filing cabinets guide (furniture) through keep-versus-shred sorting of tenancy, deposit, employment and visa papers, shredding Emirates ID copies and returned security cheques, cross-cut versus strip-cut shredding, and certified destruction for large volumes. B270 differs from the warehouse clearance guide (one row on pallets) and B255 (retail fit-outs) through pooled rental pallet ownership and return, ISPM 15 HT versus MB stamps, resale of standard sizes to pallet traders, and stripping film and banding for timber chipping.
 
+### Track 87: Villa Rooftop Solar, Children's Soft Toys & Exhibition Breakdowns (Clusters 5, 13 & 6)
+*Continues the villa, household and commercial sequence through three distinct controls: contractor isolation of live DC strings and DEWA-connected rooftop systems with panel, inverter and battery e-waste routing; hygiene checks, charity acceptance and battery removal on soft toys; and venue breakdown deadlines, return of rented modular systems and material separation on exhibition stands.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B271** | *How to Dispose of Solar Panels in Dubai: Rooftop Systems, Inverters and DEWA Connections* | `how to dispose of solar panels in dubai` | `solar panel recycling dubai`, `rooftop solar removal dubai`, `solar inverter disposal dubai` | Q | `/services/villa-apartment-cleanouts` |
+| **B272** | *How to Dispose of Soft Toys in Dubai: Donation, Hygiene and Battery-Powered Plush* | `how to dispose of soft toys in dubai` | `donate soft toys dubai`, `stuffed toys disposal dubai`, `kids toy donation dubai` | Q | `/services/household-junk-removal` |
+| **B273** | *How to Dispose of Exhibition Stands in Dubai: Breakdown Deadlines, Graphics and Reuse* | `how to dispose of exhibition stands in dubai` | `exhibition stand removal dubai`, `trade show waste dubai`, `event breakdown clearance dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B271 differs from B140 (UPS batteries), B250 (satellite dishes), B259 (water tanks) and the electronics recycling guide through live DC voltage on disconnected panels, contractor isolation of DEWA grid-connected systems, landlord ownership of rooftop arrays, resale of working panels to off-grid users, and splitting glass-aluminium panels, inverters, lithium batteries, rails and ballast. B272 differs from the baby items guide, B260 (ride-on cars), the clothes donation guide and the pillows and duvets guide through child-led selection, washing and choking-hazard checks, charity and nursery caution on plush, animal-shelter reuse, and battery removal from talking and musical toys. B273 differs from B255 (retail display cases), B264 (hotel furniture), B226 (digital signage) and the old carpet guide through venue exhibitor-manual breakdown windows and abandoned-waste charges, return of shell-scheme and rented modular systems and AV, reuse storage of panels and fabric graphics, and on-floor separation of MDF, vinyl graphics and carpet.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1110,3 +1121,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 81. **Batch 81 (Articles B262–B264):** Villa Palm Trees, Household Musical Instruments & Hotel Refurbishments — **100% Completed (3/3 Live)**.
 82. **Batch 82 (Articles B265–B267):** Villa Hardscaping, Household Tyres & School Clear-Outs — **100% Completed (3/3 Live)**.
 83. **Batch 83 (Articles B268–B270):** Villa Soil, Household Paperwork & Warehouse Pallets — **100% Completed (3/3 Live)**.
+84. **Batch 84 (Articles B271–B273):** Villa Rooftop Solar, Children's Soft Toys & Exhibition Breakdowns — **100% Completed (3/3 Live)**.

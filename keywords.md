@@ -975,3 +975,11 @@
 | 510 | how to dispose of garden soil in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-soil-in-dubai`)                    |
 | 511 | how to dispose of old documents in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-old-documents-in-dubai`)                  |
 | 512 | how to dispose of wooden pallets in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-wooden-pallets-in-dubai`)                 |
+
+### New question-intent blog targets (Batch 84)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 513 | how to dispose of solar panels in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-solar-panels-in-dubai`)                   |
+| 514 | how to dispose of soft toys in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-soft-toys-in-dubai`)                      |
+| 515 | how to dispose of exhibition stands in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-exhibition-stands-in-dubai`)              |
