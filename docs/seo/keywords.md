@@ -983,3 +983,11 @@
 | 513 | how to dispose of solar panels in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-solar-panels-in-dubai`)                   |
 | 514 | how to dispose of soft toys in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-soft-toys-in-dubai`)                      |
 | 515 | how to dispose of exhibition stands in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-exhibition-stands-in-dubai`)              |
+
+### New question-intent blog targets (Batch 85)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 516 | how to dispose of garden fencing in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-fencing-in-dubai`)                 |
+| 517 | how to dispose of cds and dvds in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-cds-dvds-and-vinyl-records-in-dubai`)     |
+| 518 | how to dispose of restaurant furniture in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-restaurant-furniture-in-dubai`)           |

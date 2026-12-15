@@ -27571,6 +27571,312 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-garden-fencing-in-dubai",
+    title: "How to Dispose of Garden Fencing in Dubai: Privacy Screens, Reed Panels and Wall Fixings",
+    excerpt:
+      "Check landlord and community rules before removing boundary screens, unscrew panels from the wall rather than prising them, separate timber, WPC, reed and metal, and patch fixing holes before handover.",
+    category: "Villa & Garden",
+    coverImage: blogB87Cover,
+    coverImageAlt:
+      "Two workers dismantling a weathered timber garden shed beside stacked wooden panels in a Dubai villa garden",
+    publishedAt: "2026-12-15",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Garden Fencing", "Privacy Screens", "Villa Garden", "Timber Recycling"],
+    seoTitle: "How to Dispose of Garden Fencing in Dubai | Villa Guide",
+    seoDescription:
+      "How to dispose of garden fencing in Dubai: community rules for privacy screens, removing panels from boundary walls, sorting materials, and handover repairs.",
+    keyTakeaways: [
+      "Privacy screens on villa boundary walls are often covered by landlord or master-community rules, so check before removing or replacing them.",
+      "Unscrew panels and brackets from the wall rather than levering them off, which cracks render and leaves bigger repairs at handover.",
+      "Timber, composite (WPC), reed or bamboo, and metal fencing each go to different routes; sorting them keeps the load clean and cheaper to clear.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of garden fencing in Dubai?",
+        paragraphs: [
+          "To dispose of garden fencing in Dubai, check landlord and community rules first, then unscrew panels and brackets from the boundary wall instead of prising them off. Sort timber, composite, reed or bamboo and metal into separate piles, reuse or sell sound panels, and send the rest to timber, metal or licensed general waste.",
+          "Most Dubai villas are separated by block walls rather than fences, so garden \"fencing\" usually means privacy screens added on top of or along those walls: slatted timber, composite boards, rolled reed and bamboo, artificial hedge panels, and aluminium or steel louvres. After a few summers the sun bleaches and splits timber, reed screens shed and sag, and owners replace them or remove them before a handover.",
+        ],
+      },
+      {
+        heading: "Check the rules before taking anything down",
+        paragraphs: [
+          "In a rented villa, a privacy screen fixed by the landlord is part of the property; removing it without approval can lead to a deduction at move-out. Screens added by the tenant, on the other hand, usually have to be removed and the wall made good before handover, unless the landlord agrees in writing to keep them.",
+          "Many master communities control the height, colour and material of screens visible from the street or neighbouring plots, and some require a modification request before changes. Because a boundary wall is often shared, speak to your neighbour before removing a screen that also gives them privacy.",
+        ],
+      },
+      {
+        heading: "Removing panels from boundary walls",
+        paragraphs: [
+          "Most screens are fixed with screws, wall plugs or brackets into the blockwork, or bolted to posts set in concrete. Unscrew fixings where you can, and cut seized or rusted screws with a grinder rather than levering panels off, which pulls chunks out of render and paint. Rolled reed and bamboo screens are usually tied with wire to a frame—snip the ties and roll them up.",
+          "Work from a stable platform rather than a chair or ladder resting on the screen itself, and avoid the hottest hours between May and October. Once panels are down, fill fixing holes and touch up paint if the villa is being handed back; our [villa handover guide](https://dubaijunkcollection.com/blog/villa-handover-guide-dubai) covers what inspectors look for.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Watch for cables and irrigation",
+          text: "Garden lights, CCTV cables and irrigation lines are often run along boundary walls behind screens. Switch off garden lighting circuits and trace cables before cutting brackets or drilling out fixings.",
+        },
+      },
+      {
+        heading: "Sorting the materials",
+        paragraphs: [
+          "Timber slats and posts that are sound can be reused for planters, garden edging or a new screen; split or rotten timber goes to timber recycling with screws removed where possible. Composite (WPC) panels are harder to recycle and normally go to licensed general waste unless a buyer wants them for reuse.",
+          "Reed, bamboo and brushwood screens are natural materials but usually wired together, so they are bagged or bundled as general bulky waste rather than green waste. Aluminium louvres, steel frames and brackets have scrap value. Artificial hedge panels are plastic and go with general waste.",
+        ],
+        image: blogB253Body,
+        imageAlt:
+          "Stack of composite and timber boards beside a bucket of rusty screws on a villa driveway, with a removal truck behind",
+        imageCaption:
+          "Composite boards, timber and old fixings are sorted on the driveway before loading so each goes to the right route.",
+      },
+      {
+        heading: "Clearing the old fencing",
+        paragraphs: [
+          "Garden fencing is often removed during a wider garden refresh alongside a [shed](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-shed-in-dubai), [decking](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-decking-in-dubai) or a [gazebo](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-gazebo-in-dubai). Stack panels flat near the gate, bundle loose slats and bag small fixings so they do not end up in the lawn.",
+          "Our [garden waste removal team](https://dubaijunkcollection.com/services/garden-waste-removal) can dismantle loose screens, load panels and frames, and keep timber, metal and general waste separate, across [Jumeirah Golf Estates](https://dubaijunkcollection.com/service-areas/jumeirah-golf-estates) and all villa communities. Send photos of the screens and wall on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can weathered timber screens be restored instead of replaced?",
+        answer:
+          "Often, yes. Sanding grey, sun-bleached slats and applying an exterior oil or stain with UV protection can restore timber that is still sound. Replace individual split slats rather than the whole screen. If posts are rotten at the base or fixings have rusted through, full replacement is usually the better option.",
+      },
+      {
+        question: "Are artificial hedge panels worth reusing?",
+        answer:
+          "If they are still green and complete, yes—they can be moved to a balcony, roof terrace or another wall. In Dubai's sun, cheaper panels fade to blue-grey and become brittle within a few years. Faded or crumbling panels cannot be recycled easily and should be bagged as general waste.",
+      },
+      {
+        question: "Do I need to repaint the wall after removing a screen?",
+        answer:
+          "If the villa is being handed back, usually yes. Removing screens reveals fixing holes, unpainted patches and colour differences where the wall was shaded. Fill holes with exterior filler and repaint in the matching colour, or agree the repair cost with the landlord before the final inspection.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-garden-shed-in-dubai",
+      "how-to-dispose-of-garden-decking-in-dubai",
+      "villa-handover-guide-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden fencing removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-cds-dvds-and-vinyl-records-in-dubai",
+    title: "How to Dispose of CDs, DVDs and Vinyl Records in Dubai: Collections, Resale and Recycling",
+    excerpt:
+      "Sell or pass on collectible vinyl and boxed sets first, donate playable discs where they are accepted, wipe or destroy discs holding personal data, and separate cases, sleeves and paper inserts.",
+    category: "Guides & Tips",
+    coverImage: blogB44Cover,
+    coverImageAlt:
+      "Woman sorting household items into baskets and boxes on the living-room floor of a Dubai apartment overlooking the marina",
+    publishedAt: "2026-12-15",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["CD Disposal", "DVD Collections", "Vinyl Records", "Decluttering"],
+    seoTitle: "How to Dispose of CDs, DVDs & Vinyl in Dubai | Guide",
+    seoDescription:
+      "How to dispose of CDs, DVDs and vinyl records in Dubai: selling collections, donating playable discs, handling discs with personal data, and recycling cases.",
+    keyTakeaways: [
+      "Vinyl records, limited editions and complete boxed sets can still sell to collectors, so check them before treating a collection as waste.",
+      "Burned discs with photos, backups or documents should be destroyed, not donated, because the data can still be read.",
+      "Plastic discs and jewel cases are hard to recycle through household bins; separate paper inserts and card sleeves, which can go with paper recycling.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of CDs, DVDs and vinyl records in Dubai?",
+        paragraphs: [
+          "To dispose of CDs, DVDs and vinyl records in Dubai, sell collectible vinyl and boxed sets first, and donate playable discs to friends, schools or charities that accept them. Destroy burned discs holding personal data. Recycle paper inserts and sleeves, and bag damaged discs and cases as general waste where media recycling is unavailable.",
+          "Many Dubai households still have shelves of music CDs, film DVDs, games and a box of records brought over from home. They usually surface during a move to a smaller apartment or a relocation abroad, when shipping hundreds of discs no longer makes sense—especially when most of the music and films are now available to stream.",
+        ],
+      },
+      {
+        heading: "Check what is worth selling",
+        paragraphs: [
+          "Vinyl records have a steady following, and Dubai has collectors and second-hand dealers who buy records, especially original pressings, rare releases, and Arabic, Bollywood and classic rock albums in good condition. Check sleeves for wear and records for scratches and warping, and photograph the labels when listing them.",
+          "CDs and DVDs are worth far less individually, but complete boxed sets, special editions, steelbook cases and video games for current consoles can still sell. Selling a collection as one lot through local classifieds is usually quicker than listing discs one by one. For the players themselves, see our guide to [speakers and audio equipment](https://dubaijunkcollection.com/blog/how-to-dispose-of-audio-speakers-and-soundbars-in-dubai).",
+        ],
+        callout: {
+          type: "tip",
+          title: "Heat warps records quickly",
+          text: "Records left in a hot storeroom, car or balcony cupboard in a Dubai summer can warp beyond playing. Store any you are keeping upright, in their sleeves and in an air-conditioned room.",
+        },
+      },
+      {
+        heading: "Donating playable discs",
+        paragraphs: [
+          "Playable CDs and DVDs can go to friends, schools, libraries, community centres or charity shops—but many charities now take only limited quantities of discs because demand has fallen. Ask before dropping off boxes, and remove anything damaged, scratched or missing its case.",
+          "Check children's films and games for age ratings before donating to schools or youth groups, and keep complete sets together. For books that often sit on the same shelves, our guide on [old books in Dubai](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-books-dubai) covers donation options.",
+        ],
+        image: blogB49Cover,
+        imageAlt:
+          "Woman wrapping a table lamp at a wooden table with packing boxes and stacked flat items around her in a Dubai apartment",
+        imageCaption:
+          "Sorting media into sell, donate and recycle boxes as you clear the shelves saves handling everything twice.",
+      },
+      {
+        heading: "Discs with personal data",
+        paragraphs: [
+          "Burned CDs and DVDs used for photo backups, work files, tax records or scanned documents can still be read years later. Do not donate or throw them away whole. Many home shredders have a disc slot; otherwise, scratch the data side deeply and cut the disc in half with strong scissors, wearing eye protection as discs can shatter.",
+          "Copy anything you still want to a current storage device before destroying the disc. Our guide to [data-safe electronics disposal](https://dubaijunkcollection.com/blog/data-safe-electronics-disposal-dubai) covers old hard drives and USB sticks holding the same kind of files.",
+        ],
+      },
+      {
+        heading: "Recycling and clearing what is left",
+        paragraphs: [
+          "Discs and jewel cases are made of plastics that household recycling bins rarely accept. Paper inserts and card sleeves can go with paper recycling; damaged discs and cases go with general waste unless you find a recycler that accepts media. Video tapes and cassettes contain magnetic tape and mixed plastics and are handled the same way.",
+          "If your media collection is part of a larger clear-out of shelving, a TV unit or a storeroom, our [household junk removal team](https://dubaijunkcollection.com/services/household-junk-removal) can take the boxed discs, cases and furniture in one visit, across [Dubai Marina](https://dubaijunkcollection.com/service-areas/dubai-marina) and the rest of Dubai.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are old video tapes and cassettes worth keeping?",
+        answer:
+          "Commercial video tapes and cassettes have little resale value except for rare titles. Home videos and family recordings are different: have them digitised by a transfer service before the tape degrades further, then dispose of the tapes. Store tapes you keep away from heat, damp and magnets.",
+      },
+      {
+        question: "Can I use old CDs for craft or garden projects?",
+        answer:
+          "Yes. Shiny discs are often hung in gardens or on balconies to deter birds, and they are popular for children's art and mosaic projects. Use only discs without personal data, and be careful when cutting them, as they splinter into sharp edges.",
+      },
+      {
+        question: "Should I keep the cases if I sell or donate discs?",
+        answer:
+          "Yes. Discs sell and donate far better in their original cases with artwork and inserts. If a case is cracked but the disc is fine, swap it into a spare case. Loose discs in spindles or wallets are harder to place and are often only accepted by individual buyers.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-books-dubai",
+      "data-safe-electronics-disposal-dubai",
+      "how-to-dispose-of-audio-speakers-and-soundbars-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household clear-out" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-restaurant-furniture-in-dubai",
+    title: "How to Dispose of Restaurant Furniture in Dubai: Dining Sets, Booth Seating and Terrace Furniture",
+    excerpt:
+      "Sell matching dining sets in bulk, have fixed booths unbolted and floor sockets capped, clear terrace furniture within mall or community rules, and remove everything in an off-hours slot before handover.",
+    category: "Commercial & Office",
+    coverImage: blogB167Cover,
+    coverImageAlt:
+      "Crew member in gloves dismantling an upholstered dining chair on a protective mat beside a row of matching chairs",
+    publishedAt: "2026-12-15",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Restaurant Furniture", "Cafe Closure", "Booth Seating", "Commercial Clearance"],
+    seoTitle: "How to Dispose of Restaurant Furniture in Dubai | Guide",
+    seoDescription:
+      "How to dispose of restaurant furniture in Dubai: bulk resale of dining sets, removing fixed booth seating, terrace furniture, and off-hours mall clearances.",
+    keyTakeaways: [
+      "Restaurant dining sets sell best in matched quantities to new cafes, caterers and second-hand furniture traders, so list them as lots.",
+      "Fixed booths and banquettes are often built in and wired; have them unbolted, and any floor or wall sockets capped, before they are lifted out.",
+      "Mall and tower units usually require a permit and an off-hours loading slot, so plan removal around the handover date and the building's rules.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of restaurant furniture in Dubai?",
+        paragraphs: [
+          "To dispose of restaurant furniture in Dubai, sell matching tables, chairs and bar stools in bulk lots first, then have fixed booths and banquettes unbolted and any built-in sockets made safe. Book a permit and off-hours loading slot with the mall or building, and send broken furniture and upholstery to licensed recycling and disposal.",
+          "Restaurants and cafes in Dubai refresh their interiors and change hands often, from mall food courts and Downtown terraces to neighbourhood cafes in JLT and Al Barsha. A front-of-house fit-out can include dozens of chairs and tables, bar stools, fixed booth seating, host stands, sideboards, decorative screens and terrace furniture, separate from the kitchen equipment at the back.",
+        ],
+      },
+      {
+        heading: "Sell or reuse in matched lots",
+        paragraphs: [
+          "Commercial dining furniture is built to last and has a strong second-hand market among new restaurants, cafes, caterers, staff canteens and furniture traders. Count everything, group it into matched sets—40 chairs of one design, 12 two-seater tables—and photograph a sample of each with the condition noted. Buyers furnishing a new outlet want enough identical pieces to fill a room.",
+          "If the restaurant is being sold as a going concern, check what is included in the sale before clearing anything. If equipment is leased or provided by a supplier, such as branded fridges, umbrellas or terrace furniture from a drinks brand, arrange its return separately.",
+        ],
+      },
+      {
+        heading: "Removing fixed booths and banquettes",
+        paragraphs: [
+          "Booth seating, banquettes and built-in benches are usually screwed to the floor and wall, and may hide power sockets, USB points or lighting. An electrician should isolate and cap any wiring before the booths are moved. Unbolt sections rather than prising them off, to avoid damaging floors and walls you may need to hand back.",
+          "Upholstered booths are bulky and rarely resellable unless they are modular freestanding units. Once dismantled, the timber frames, foam and fabric are handled as bulky waste. Tables with heavy cast-iron or steel bases come apart into tops and bases, which makes them easier to move and the metal bases can go to scrap.",
+        ],
+        callout: {
+          type: "info",
+          title: "Mall and tower units need permits",
+          text: "Most malls and mixed-use towers require a work permit or NOC, crew and vehicle details, and an off-hours loading bay or service lift booking. Arrange these with the landlord or mall management before setting a clearance date.",
+        },
+      },
+      {
+        heading: "Terrace and outdoor seating",
+        paragraphs: [
+          "Outdoor terraces on promenades, malls and community retail centres often use furniture, umbrellas and planters approved by the landlord or community. Check whether anything belongs to the landlord before removing it, and clear the terrace at the same time as the interior so the frontage is handed back tidy.",
+          "Sun-faded rattan and plastic outdoor chairs rarely resell well; aluminium and teak pieces in good condition do. For more on outdoor pieces, our [garden furniture guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-furniture-in-dubai) covers material-by-material routes.",
+        ],
+        image: blogB153Body,
+        imageAlt:
+          "Crew member wheeling a trolley of stacked bar stool seats, chrome bases and bagged fixings past a service lift",
+        imageCaption:
+          "Bar stools and table bases are separated from tops and seats, then moved on trolleys through service routes.",
+      },
+      {
+        heading: "Clearing the front of house",
+        paragraphs: [
+          "Plan the front-of-house clearance alongside the kitchen. Our guide to [commercial kitchen appliances](https://dubaijunkcollection.com/blog/how-to-dispose-of-commercial-kitchen-appliances-in-dubai) covers fridges, fryers and extraction, while larger hospitality projects are covered in our [hotel furniture guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-hotel-furniture-in-dubai).",
+          "Our [commercial and warehouse clearance team](https://dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can dismantle and remove chairs, tables, stools, booths and terrace furniture within the building's permitted hours, keeping resaleable sets separate from waste, in areas such as [Downtown Dubai](https://dubaijunkcollection.com/service-areas/downtown-dubai) and across the city. Send photos and quantities on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can restaurant chairs be reupholstered instead of replaced?",
+        answer:
+          "Often, yes. Commercial chairs usually have solid frames, and Dubai upholsterers can recover seats and backs in new fabric or faux leather to match a new concept. It is usually worth getting a quote when frames are sound and the quantity is large, as reupholstery can cost less than buying new commercial-grade chairs.",
+      },
+      {
+        question: "How long does a restaurant front-of-house clearance take?",
+        answer:
+          "A small cafe can often be cleared in a few hours once furniture is dismantled and the loading slot is booked. Larger restaurants with booths, bars and terraces may need a full night or more, especially in malls where loading is limited to off-hours. Sending photos and an inventory helps the crew plan the job accurately.",
+      },
+      {
+        question: "What happens to decorative items, artwork and lighting?",
+        answer:
+          "Artwork, mirrors, decorative screens and pendant lights can often be sold or kept for a new outlet. Wall-mounted pieces and light fittings should be removed by a handyman or electrician so wiring is made safe. Broken lighting goes to e-waste recycling, and damaged decor goes with general bulky waste.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-commercial-kitchen-appliances-in-dubai",
+      "how-to-dispose-of-hotel-furniture-in-dubai",
+      "how-to-dispose-of-bar-stools-in-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book restaurant clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
