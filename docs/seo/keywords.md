@@ -991,3 +991,11 @@
 | 516 | how to dispose of garden fencing in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-fencing-in-dubai`)                 |
 | 517 | how to dispose of cds and dvds in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-cds-dvds-and-vinyl-records-in-dubai`)     |
 | 518 | how to dispose of restaurant furniture in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-restaurant-furniture-in-dubai`)           |
+
+### New question-intent blog targets (Batch 86)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 519 | how to dispose of garden lighting in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-lighting-in-dubai`)                |
+| 520 | how to dispose of picture frames in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-artwork-and-picture-frames-in-dubai`)     |
+| 521 | how to dispose of commercial gym equipment in dubai       |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-gym-equipment-in-dubai`)       |
