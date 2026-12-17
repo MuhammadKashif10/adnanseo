@@ -28183,6 +28183,323 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-an-old-irrigation-system-in-dubai",
+    title: "How to Dispose of an Old Irrigation System in Dubai: Drip Lines, Controllers and Capped Pipes",
+    excerpt:
+      "Shut off and cap the water supply, isolate the controller, pull drip lines and sprinklers without breaking the main pipe, and recycle controllers as e-waste and brass valves as scrap.",
+    category: "Villa & Garden",
+    coverImage: blogB228Cover,
+    coverImageAlt:
+      "Man in work gloves wheeling a hose reel machine across the paved driveway of a Dubai villa",
+    publishedAt: "2026-12-17",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Irrigation Removal", "Drip Irrigation", "Villa Garden", "Garden Clearance"],
+    seoTitle: "How to Dispose of an Old Irrigation System in Dubai | Guide",
+    seoDescription:
+      "How to dispose of an old irrigation system in Dubai: capping supply pipes, removing drip lines and sprinklers, and recycling controllers, valves and pipe.",
+    keyTakeaways: [
+      "Close the irrigation supply and cap the line properly before removing anything, or a leaking pipe can flood the garden and run up the water bill.",
+      "Irrigation that serves verges or shared landscaping often belongs to the master community, so check ownership before removing pipes at the plot boundary.",
+      "Controllers, timers and sensors are e-waste, brass valves have scrap value, and plastic drip line and pipe are bagged separately from green waste.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an old irrigation system in Dubai?",
+        paragraphs: [
+          "To dispose of an old irrigation system in Dubai, close the garden supply valve, switch off the controller and have the feed pipe capped. Pull out drip lines, sprinklers and bubblers, coil the pipe, and separate the controller and sensors for e-waste, brass valves for scrap and plastic pipe for licensed disposal.",
+          "Almost every villa garden in Dubai depends on automatic irrigation: drip lines under shrubs, bubblers at palm bases, pop-up sprinklers in the lawn and a controller on the wall. Systems are replaced when lines crack in the sun, emitters clog with scale, or a garden is redesigned with artificial grass and paving, leaving behind a tangle of old pipe in the soil.",
+        ],
+      },
+      {
+        heading: "Check ownership and shut off the water",
+        paragraphs: [
+          "In a rented villa, the irrigation system is part of the property, so tenants should agree changes with the landlord. In many communities, verges and shared landscaping outside the plot are irrigated by the master community, and the pipes may run close to your boundary. Only remove pipework that serves your own garden.",
+          "Close the irrigation supply valve, switch off and unplug the controller, and open a tap or valve on the system to release pressure. A plumber or landscaper should cap the feed pipe where it leaves the house supply, so the garden is not flooded the next time the mains pressure rises.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Keep at least some watering in place",
+          text: "If palms and trees are staying, plan how they will be watered before removing the old system. In Dubai's summer heat, established plants can suffer within days without irrigation.",
+        },
+      },
+      {
+        heading: "Removing lines, sprinklers and valves",
+        paragraphs: [
+          "Surface drip lines can simply be lifted and coiled. Buried pipe is easier to pull when the soil is slightly moist; follow it from the valve box outward rather than cutting it in several places. Pop-up sprinklers unscrew from their risers, and bubblers and emitters pull out of the line.",
+          "Valve boxes usually hold solenoid valves, filters and pressure regulators, often in brass or tough plastic with wiring to the controller. Disconnect the wiring once the controller is off, unscrew the valves and lift the box. Watch for garden lighting cables, which are often laid in the same trenches.",
+        ],
+        image: blogB89Body,
+        imageAlt:
+          "Bundled palm fronds tied with rope lying on villa paving next to a pair of work gloves",
+        imageCaption:
+          "Green waste is bundled separately from coiled irrigation pipe so each load goes to the right facility.",
+      },
+      {
+        heading: "Sorting and recycling the parts",
+        paragraphs: [
+          "Irrigation controllers, timers, rain and soil sensors and Wi-Fi modules are electronic waste and go to certified e-waste recycling. Brass valves, fittings and filters have scrap metal value. Polyethylene drip line, PVC pipe and plastic sprinkler bodies are usually bagged for licensed disposal, as they are dirty and mixed with soil, unless a recycler accepts clean plastic pipe.",
+          "Keep the pipes out of green waste: a single coil of drip line tangled through palm fronds can jam a shredder at a composting site. If the garden is being changed at the same time, see our guides to [garden lighting](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-lighting-in-dubai) and [garden soil](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-soil-in-dubai).",
+        ],
+      },
+      {
+        heading: "Clearing the old system",
+        paragraphs: [
+          "Coil pipe into loose bundles, bag sprinkler heads and emitters, and keep the controller and valves in a separate box. Leave everything near the gate so it can be loaded without crossing the garden again.",
+          "Our [garden waste removal team](https://dubaijunkcollection.com/services/garden-waste-removal) can collect old irrigation pipe, valves and controllers along with green waste and soil, keeping each stream separate, across [The Lakes](https://dubaijunkcollection.com/service-areas/the-lakes) and all villa communities. Send photos on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can old drip lines be reused?",
+        answer:
+          "Sometimes. Drip line that is still flexible can be flushed and reused in another bed, but emitters often clog with scale from Dubai's water and old pipe turns brittle in the sun. If lines crack when bent or emitters stay blocked after flushing, replacement is usually cheaper than repeated repairs.",
+      },
+      {
+        question: "Is a working irrigation controller worth selling?",
+        answer:
+          "Yes, if it is a recent model in good condition. Landscapers and villa owners often buy used controllers, especially smart Wi-Fi models. Reset it to factory settings, remove any app connection and include the manual and number of zones when listing it. Older basic timers have little resale value.",
+      },
+      {
+        question: "Do I need to remove buried pipe before laying artificial grass?",
+        answer:
+          "It is usually wise. Old pipe left under artificial grass can leak if the supply is ever reconnected, and fittings close to the surface can create bumps. At minimum, cap all lines feeding the area and remove sprinklers and risers. Your installer can advise how deep the base needs to go.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-garden-lighting-in-dubai",
+      "how-to-dispose-of-garden-soil-in-dubai",
+      "how-to-dispose-of-artificial-grass-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-light-bulbs-and-fluorescent-tubes-in-dubai",
+    title: "How to Dispose of Light Bulbs and Fluorescent Tubes in Dubai: CFLs, LEDs and Broken Glass",
+    excerpt:
+      "Keep fluorescent tubes and CFLs intact and take them to a hazardous or e-waste collection point, recycle LEDs as electronics, wrap halogen and incandescent bulbs, and clean up broken CFLs safely.",
+    category: "Eco & Recycling",
+    coverImage: blogB109Cover,
+    coverImageAlt:
+      "Living room in a Dubai apartment with several table and floor lamps, one with a cracked shade, beside a sofa",
+    publishedAt: "2026-12-17",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Light Bulb Disposal", "Fluorescent Tubes", "CFL Recycling", "Hazardous Waste"],
+    seoTitle: "How to Dispose of Light Bulbs & Fluorescent Tubes in Dubai",
+    seoDescription:
+      "How to dispose of light bulbs in Dubai: why fluorescent tubes and CFLs need special collection, recycling LEDs, wrapping halogens and cleaning up breakages.",
+    keyTakeaways: [
+      "Fluorescent tubes and compact fluorescent lamps (CFLs) contain small amounts of mercury, so they should go to a hazardous or e-waste collection point, not household bins.",
+      "LED bulbs and strips contain electronics and are best recycled with small electrical waste.",
+      "Incandescent and halogen bulbs contain no mercury; wrap them so the glass cannot cut anyone and place them in general waste.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of light bulbs and fluorescent tubes in Dubai?",
+        paragraphs: [
+          "To dispose of light bulbs in Dubai, keep fluorescent tubes and CFLs unbroken and take them to a hazardous waste or e-waste collection point, because they contain mercury. Recycle LED bulbs and strips with small electricals. Wrap incandescent and halogen bulbs in paper or their old box and place them in general household waste.",
+          "Most Dubai homes have a mix of lighting: LED downlights in false ceilings, older CFLs in lamps, fluorescent tubes in kitchens, storerooms and maids' rooms, and halogen spotlights in older villas. Bulbs are replaced one at a time, so a drawer of dead bulbs builds up quietly—until a move-out, a lighting upgrade or a storeroom clear-out brings them to light.",
+        ],
+      },
+      {
+        heading: "Identify which type of bulb you have",
+        paragraphs: [
+          "Fluorescent tubes are long glass tubes in fittings with starters or electronic ballasts. CFLs are the spiral or folded-tube \"energy-saving\" bulbs. Both contain a small amount of mercury vapour. LED bulbs usually have a plastic or aluminium body and a frosted cover, often marked LED. Halogen bulbs are small, bright and get very hot; incandescent bulbs have a visible filament.",
+          "If you are unsure, check the packaging or the printing on the bulb's base. Treat any unidentified tube or energy-saving bulb as fluorescent and keep it with the mercury-containing items.",
+        ],
+        table: {
+          caption: "How to dispose of each type of light bulb",
+          headers: ["Bulb type", "Contains", "Disposal route"],
+          rows: [
+            ["Fluorescent tube", "Glass, mercury vapour, phosphor coating", "Hazardous or e-waste collection point, unbroken"],
+            ["CFL (energy-saving bulb)", "Glass, mercury, small electronics", "Hazardous or e-waste collection point, unbroken"],
+            ["LED bulb or strip", "Electronics, plastic, aluminium", "Small electrical e-waste recycling"],
+            ["Halogen bulb", "Glass, metal, no mercury", "Wrapped, in general waste"],
+            ["Incandescent bulb", "Glass, metal filament, no mercury", "Wrapped, in general waste"],
+          ],
+        },
+      },
+      {
+        heading: "Storing and dropping off fluorescent tubes and CFLs",
+        paragraphs: [
+          "Keep tubes and CFLs whole. Store them in the box a new tube came in or wrap them in cardboard, and keep them upright in a place where they will not be knocked or crushed. Do not put them in household bins, bag them with other waste or break them to save space.",
+          "Take them to a collection point that accepts hazardous household waste or lamps, such as Dubai Municipality drop-off facilities, or ask lighting retailers whether they take old lamps back. Our [hazardous waste disposal guide](https://dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) explains how other household hazards are handled.",
+        ],
+        image: blogB46Cover,
+        imageAlt:
+          "Man in gloves sorting household chemicals, containers and small items into separate trays on a villa terrace",
+        imageCaption:
+          "Mercury-containing lamps are kept apart from general waste, in the same way as other household hazardous items.",
+      },
+      {
+        heading: "If a CFL or fluorescent tube breaks",
+        paragraphs: [
+          "Open windows and doors and leave the room for 15 minutes or so, switching off the air conditioning so vapour is not spread through the home. Keep children and pets away. Wearing gloves, scoop up the pieces with stiff card, pick up small fragments and powder with sticky tape, and wipe the area with a damp paper towel.",
+          "Do not use a vacuum cleaner, which can spread mercury vapour and powder. Put all the pieces, tape and wipes in a sealed jar or bag, label it, and take it to a hazardous waste collection point rather than the household bin.",
+        ],
+        callout: {
+          type: "info",
+          title: "Light fittings are e-waste too",
+          text: "When replacing whole fittings, fluorescent ballasts, LED drivers and old lamp bodies go to e-waste recycling. See our guides to [table and floor lamps](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-table-and-floor-lamps-in-dubai) and [chandeliers](https://dubaijunkcollection.com/blog/how-to-dispose-of-chandeliers-in-dubai).",
+        },
+      },
+      {
+        heading: "Clearing lighting during a move or upgrade",
+        paragraphs: [
+          "If you are upgrading a whole villa to LED or clearing a storeroom full of old fittings, keep fluorescent tubes and CFLs in a separate, clearly labelled box from the start. Mixed loads of glass and electronics are harder to recycle and riskier to handle.",
+          "Our [household junk removal team](https://dubaijunkcollection.com/services/household-junk-removal) can collect old lamps, light fittings and other household items in one visit, across [Town Square](https://dubaijunkcollection.com/service-areas/town-square) and the rest of Dubai. Mercury-containing lamps should go to a hazardous waste drop-off point rather than a general collection.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I put LED bulbs in the household bin?",
+        answer:
+          "It is better not to. LED bulbs contain a small circuit board and other electronic components, so they belong with small electrical waste. Collect a few in a bag and drop them at an e-waste point when you next recycle batteries or small electronics, rather than adding them to general waste.",
+      },
+      {
+        question: "How should I store spare fluorescent tubes I am keeping?",
+        answer:
+          "Store them in their original sleeves or boxes, upright or flat on a shelf where they will not roll or be knocked, and away from children's reach. Storerooms and garages that get very hot are fine for tubes, but keep them away from anything heavy that could be stacked on top.",
+      },
+      {
+        question: "Are smart bulbs handled differently?",
+        answer:
+          "Smart bulbs are LED bulbs with added wireless electronics, so they go to e-waste recycling. Before passing working ones on, remove them from your smart-home app and reset them to factory settings, so a new owner can pair them and they are no longer linked to your account.",
+      },
+    ],
+    relatedSlugs: [
+      "hazardous-waste-disposal-dubai",
+      "how-to-dispose-of-old-table-and-floor-lamps-in-dubai",
+      "where-to-recycle-electronics-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household collection" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-office-plants-and-planters-in-dubai",
+    title: "How to Dispose of Office Plants and Planters in Dubai: Rental Returns, Heavy Pots and Artificial Greenery",
+    excerpt:
+      "Return plants and pots owned by a plant-hire company, rehome live plants with staff or community groups, empty heavy planters before moving them, and clear artificial plants and soil separately.",
+    category: "Commercial & Office",
+    coverImage: blogB39Cover,
+    coverImageAlt:
+      "Office staff packing desk items into boxes at a shared table, with potted plants on shelves in a Dubai office",
+    publishedAt: "2026-12-17",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Office Plants", "Office Planters", "Office Relocation", "Commercial Clearance"],
+    seoTitle: "How to Dispose of Office Plants & Planters in Dubai | Guide",
+    seoDescription:
+      "How to dispose of office plants and planters in Dubai: returning hired plants, rehoming live greenery, moving heavy pots, and clearing artificial plants.",
+    keyTakeaways: [
+      "Many Dubai offices rent plants and pots from a maintenance company; these belong to the supplier and must be returned, not thrown away.",
+      "Large office planters can weigh a lot once filled with soil and water reservoirs, so empty or partly empty them before moving.",
+      "Live plants can usually be rehomed; artificial plants, soil and broken pots each need a different route.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of office plants and planters in Dubai?",
+        paragraphs: [
+          "To dispose of office plants and planters in Dubai, first return anything supplied by a plant-hire company. Rehome healthy plants with staff, schools or community gardens, empty soil from heavy planters before moving them, and send artificial plants, broken pots and soil to the right recycling or disposal route.",
+          "Plants make Dubai's glass-walled offices more pleasant, and many workplaces have dozens: floor planters by the reception, desk plants, trough planters along partitions and sometimes a living wall. When a company relocates, downsizes or refits a floor, these become an awkward mix of living plants, heavy pots, soil and plastic greenery.",
+        ],
+      },
+      {
+        heading: "Check whether the plants are rented",
+        paragraphs: [
+          "Many offices pay a plant-hire or interior landscaping company to supply and maintain plants. In that case the plants, pots and sometimes self-watering inserts belong to the supplier. Give notice under the contract, and the company usually collects its plants and pots or moves them to your new office.",
+          "Check your facilities records before clearing anything, and label rented items so movers and clearance crews do not take them by mistake. Living walls and green walls with built-in irrigation should be removed by the company that installed them.",
+        ],
+      },
+      {
+        heading: "Rehoming live plants",
+        paragraphs: [
+          "Healthy office-owned plants are easy to give away. Offer them to staff first, then to schools, nurseries, community gardens and neighbouring businesses. Large specimen plants are often wanted by cafes and shops furnishing a new space.",
+          "Water plants a day or two before they go, so the soil is moist but not dripping, and move them early in the day. Plants left in hot cars or parked vans in a Dubai summer can scorch within an hour.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Plan around the moving day",
+          text: "If plants are going to your new office, move them last and unpack them first, so they spend as little time as possible in boxes, corridors and vehicles without light or air conditioning.",
+        },
+      },
+      {
+        heading: "Emptying and moving heavy planters",
+        paragraphs: [
+          "Fibreglass, ceramic and concrete office planters can be very heavy once filled with soil, gravel and water reservoirs. Lift the plant and liner out first, then scoop out loose soil and drainage material into bags, and drain any water from self-watering reservoirs before tilting the pot.",
+          "Move large planters on trolleys rather than dragging them across marble or carpet, and protect corners in service lifts. Soil can be reused or disposed of separately; our [garden soil guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-garden-soil-in-dubai) explains the options, and home planters are covered in our guide to [plant stands](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-plant-stand-in-dubai).",
+        ],
+        image: blogB218Body,
+        imageAlt:
+          "Worker strapping dismantled wooden plant stand parts onto a trolley beside empty pots and bagged soil near a service lift",
+        imageCaption:
+          "Plants, pots, stands and bagged soil are separated and strapped to trolleys before they go through the service lift.",
+      },
+      {
+        heading: "Artificial plants and what is left",
+        paragraphs: [
+          "Artificial plants and hedge panels are mostly plastic, wire and sometimes cement-weighted bases. Clean ones in good condition can be reused or donated; dusty, faded and broken pieces usually go with general waste because they are hard to recycle. Empty plastic pots can be recycled where accepted, and broken ceramic and fibreglass planters go with general waste.",
+          "Our [office junk removal team](https://dubaijunkcollection.com/services/office-junk-removal) can collect office-owned planters, soil, artificial greenery and other furniture during a relocation or refit, working within building lift and loading rules, across [Dubai Internet City](https://dubaijunkcollection.com/service-areas/dubai-internet-city) and all Dubai business districts. For a wider move, see our [office relocation guide](https://dubaijunkcollection.com/blog/office-relocation-junk-removal-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can dead office plants go in green waste?",
+        answer:
+          "The plant material can, once separated from pots, plastic labels, stakes and wire supports. Soil is better handled separately as it is heavy. If you only have a few plants, staff can often take the plant material home for compost, while pots are cleaned and reused or recycled.",
+      },
+      {
+        question: "How do I clean artificial plants so they can be reused?",
+        answer:
+          "Dust them with a soft brush or hairdryer on a cool setting, then wipe leaves with a damp cloth and mild soap, or rinse sturdy plants under the shower and let them dry fully. Faded leaves cannot be restored, so replace or dispose of plants that have bleached in sunny windows.",
+      },
+      {
+        question: "Should we keep plants when moving into a new office?",
+        answer:
+          "Often it is worth it. Established plants are expensive to replace, and moving them is usually cheaper than buying new. Check the light levels in the new space, as plants used to bright windows may struggle in an interior meeting room, and plan positions before the move.",
+      },
+    ],
+    relatedSlugs: [
+      "office-relocation-junk-removal-dubai",
+      "how-to-dispose-of-a-plant-stand-in-dubai",
+      "how-to-dispose-of-garden-soil-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------

@@ -999,3 +999,11 @@
 | 519 | how to dispose of garden lighting in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-garden-lighting-in-dubai`)                |
 | 520 | how to dispose of picture frames in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-artwork-and-picture-frames-in-dubai`)     |
 | 521 | how to dispose of commercial gym equipment in dubai       |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-gym-equipment-in-dubai`)       |
+
+### New question-intent blog targets (Batch 87)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 522 | how to dispose of an irrigation system in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-an-old-irrigation-system-in-dubai`)       |
+| 523 | how to dispose of light bulbs in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-in-dubai`) |
+| 524 | how to dispose of office plants in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-plants-and-planters-in-dubai`)     |
