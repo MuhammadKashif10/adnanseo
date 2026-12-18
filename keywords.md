@@ -1007,3 +1007,11 @@
 | 522 | how to dispose of an irrigation system in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-an-old-irrigation-system-in-dubai`)       |
 | 523 | how to dispose of light bulbs in dubai                    |   Q    | Blog Article (`/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-in-dubai`) |
 | 524 | how to dispose of office plants in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-office-plants-and-planters-in-dubai`)     |
+
+### New question-intent blog targets (Batch 88)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 525 | how to dispose of a car parking shade in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-a-car-parking-shade-in-dubai`)            |
+| 526 | how to dispose of gas cylinders in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-gas-cylinders-in-dubai`)                  |
+| 527 | how to dispose of clinic furniture in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-medical-clinic-furniture-in-dubai`)       |
