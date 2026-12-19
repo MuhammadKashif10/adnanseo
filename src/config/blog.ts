@@ -28810,6 +28810,232 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-dispose-of-interior-doors-in-dubai",
+    title: "How to Dispose of Interior Doors in Dubai: Hollow Doors, Fire-Rated Leaves and Old Frames",
+    excerpt:
+      "Check ownership and fire ratings before lifting a door, decide whether the frame stays, keep sound doors as complete sets, and sort timber, glass and ironmongery before collection.",
+    category: "Guides & Tips",
+    coverImage: blogB40Cover,
+    coverImageAlt:
+      "Two crew members sorting timber lengths, flattened cardboard and metal profiles on floor protection in a Dubai apartment",
+    publishedAt: "2026-12-19",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Interior Doors", "Door Disposal", "Home Renovation", "Timber Waste"],
+    seoTitle: "How to Dispose of Interior Doors in Dubai | Reuse Guide",
+    seoDescription:
+      "How to dispose of interior doors in Dubai: spot fire-rated doors, remove leaves and frames safely, reuse sound sets and sort timber, glass and metal.",
+    keyTakeaways: [
+      "Look for a fire-rating label on the edge of the leaf, and ask building management before touching an apartment entrance door.",
+      "A door is far easier to reuse when its hinges, latch, handles and keys stay with it as a labelled set.",
+      "Decide early whether the frame stays, because removing it turns a simple lift into plaster repair and dusty waste.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of interior doors in Dubai?",
+        paragraphs: [
+          "To dispose of old interior doors in Dubai, check who owns them and whether any is fire-rated, then lift the leaf off its hinges and remove handles, locks and glass. Reuse or sell matching sound doors, send metal hardware for scrap, and book a collection for damaged leaves, frames and architraves.",
+          "Doors tend to come out several at a time. A villa owner changes the whole upstairs to match a new floor, or bathroom doors swell at the bottom after years of wet mopping. One leaf against a wall looks harmless; eight of them, plus frames and trims, fill a hallway quickly.",
+        ],
+      },
+      {
+        heading: "Check the label and the owner before lifting anything",
+        paragraphs: [
+          "In a rented home, the doors belong to the property. Report a swollen or broken door to the landlord, and do not throw away an original you have swapped for your own. You may need to rehang it at handover, so wrap it and store it flat somewhere dry.",
+          "Treat the apartment entrance door as a separate case. It may be part of the building's fire protection, as may doors to a garage, kitchen or service area. A rated leaf usually carries a label or plate on its edge, though paint can hide it. Ask building management what is required before removing one, and have a suitable replacement ready to fit.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not downgrade a fire door",
+          text: "A fire door works as a tested set of leaf, frame, seals, hinges and closer. Replacing it with an ordinary interior door, or cutting it to fit another opening, can undo that protection.",
+        },
+      },
+      {
+        heading: "Take the leaf down, then decide about the frame",
+        paragraphs: [
+          "Open the door and support its underside with wedges. One person holds the leaf while another removes the hinge screws, starting at the bottom and finishing at the top. A hollow door is manageable, but solid timber and fire-rated leaves are heavy enough to need two people for every step of the carry.",
+          "If the new door will fit the existing frame, leave the frame alone. Frames may be screwed, foamed or set into the blockwork, and pulling one out usually brings plaster with it. Where a frame must go, remove the architraves first, cut the sealant line and check for switches or cables close by. Bag loose plaster separately from the timber.",
+          "Glazed panels need a blanket on both faces and an upright carry. If the glass is cracked, tape it before the door moves, and tell the crew which leaf it is.",
+        ],
+        image: blogB176Body,
+        imageAlt:
+          "Worker securing tall hinged timber-framed panels upright on a padded trolley beside a lift, with the hinges in a clear pouch",
+        imageCaption:
+          "Tall panels travel upright with padded edges. The same method suits door leaves, with the ironmongery bagged alongside.",
+      },
+      {
+        heading: "Which doors are worth keeping or selling?",
+        paragraphs: [
+          "Solid timber doors, carved villa doors and matching sets attract the most interest. Measure height, width and thickness, then note which side the hinges are on. A buyer cannot judge the fit without those details. Photograph the bottom edge as well, since that is where moisture damage shows first.",
+          "Plain hollow doors have little resale value unless several match. They can still be useful to someone fitting out a store or workshop. Offer them with latches and keys taped to the leaf, not loose in a shared box.",
+        ],
+        table: {
+          caption: "Where each part of an old door can go",
+          headers: ["Part", "Best first option", "If it is damaged"],
+          rows: [
+            ["Solid timber leaf", "Sell or reuse with its hardware", "Separate as bulky timber"],
+            ["Hollow or MDF leaf", "Offer as a matching set", "Bulky waste collection"],
+            ["Fire-rated leaf", "Ask building management or the door supplier", "Collect as a labelled, separate item"],
+            ["Hinges, handles and locks", "Keep with the door", "Scrap metal"],
+            ["Glass panel", "Leave it fitted and protected", "Wrap, label and keep apart"],
+          ],
+        },
+      },
+      {
+        heading: "Getting a stack of doors out of the building",
+        paragraphs: [
+          "Measure the service lift diagonally before collection day. A standard leaf usually has to stand upright, and an oversized villa door may not fit at all. Never leave doors in the corridor or on a fire-escape landing while waiting for the truck. In a tower, book the lift and keep the stack inside the apartment until the crew arrives.",
+          "Pull or flatten every protruding screw and nail, and count the leaves and frames separately when asking for a quote. Our [household junk collection](https://dubaijunkcollection.com/services/household-junk-removal) can take removed doors with other household items, including from villas in [The Springs](https://dubaijunkcollection.com/service-areas/the-springs). If doors are only one part of the project, use the [renovation cleanup checklist](https://dubaijunkcollection.com/blog/renovation-cleanup-checklist-dubai), and see our [construction waste guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-construction-waste-dubai) for plaster and block debris.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a swollen bathroom door be repaired?",
+        answer:
+          "A solid timber door can sometimes be dried, planed and resealed. Once an MDF or hollow door has puffed up or begun to split, the board rarely returns to shape. Find the source of the water first, then seal all edges of the replacement, including the bottom edge that is easily missed.",
+      },
+      {
+        question: "Can I cut up old doors to fit them in my car?",
+        answer:
+          "It is possible with a plain timber door, but cutting creates dust and sharp edges and removes any chance of reuse. Do not cut glazed or fire-rated doors, or any door with an unknown core. Carrying the leaf whole is usually cleaner, provided the vehicle can hold it securely.",
+      },
+      {
+        question: "Do sliding doors need different preparation?",
+        answer:
+          "Yes. Lift the panel from its track with a second person supporting it, then remove or tape down the rollers. Keep the track, guides and stoppers together if the door will be reused. Mirrored and glass sliding panels should stay upright and be listed separately in the quote request.",
+      },
+    ],
+    relatedSlugs: [
+      "renovation-cleanup-checklist-dubai",
+      "how-to-dispose-of-construction-waste-dubai",
+      "how-to-dispose-of-old-kitchen-cabinets-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household junk removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2024/12/Waste-Segregation-Guide.pdf",
+        label: "Dubai Municipality - Waste segregation guide",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-shop-signboard-in-dubai",
+    title: "How to Dispose of a Shop Signboard in Dubai: Lightboxes, 3D Letters and Facade Repairs",
+    excerpt:
+      "Settle the permit and landlord terms, isolate the sign's power, lower it with the right access equipment, then separate metal, acrylic and LED parts and repair the facade.",
+    category: "Commercial & Office",
+    coverImage: blogB226Cover,
+    coverImageAlt:
+      "Two workers lowering a large wrapped panel with corner protectors onto a trolley in a Dubai commercial lobby",
+    publishedAt: "2026-12-19",
+    readingTime: "5 min read",
+    author: defaultAuthor,
+    tags: ["Shop Signboard", "Retail Handover", "Signage Disposal", "Commercial Clearance"],
+    seoTitle: "How to Dispose of a Shop Signboard in Dubai | Shop Guide",
+    seoDescription:
+      "How to dispose of a shop signboard in Dubai: check permits and lease terms, isolate power, lower lightboxes safely and sort metal, acrylic and LED parts.",
+    keyTakeaways: [
+      "Ask the landlord and the authority that issued the sign permit what they need before the sign comes down.",
+      "A signboard over a pavement is work at height with a live electrical supply, so it belongs to an electrician and a sign contractor.",
+      "Removal is only half the job: cable ends, fixing holes and the pale outline on the facade can all come up at handover.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a shop signboard in Dubai?",
+        paragraphs: [
+          "To dispose of a shop signboard in Dubai, confirm the landlord's handover terms and the status of the sign permit, then have an electrician isolate the supply and a sign contractor lower it. Separate aluminium and steel, acrylic faces, LED modules and power supplies, and book collection before the unit is returned.",
+          "The sign is easy to forget in a shop closure. Stock, counters and shelving get the attention, and then someone looks up on the last day. By that stage there may be no access equipment booked, no electrician on site and a landlord waiting for a clean facade.",
+        ],
+      },
+      {
+        heading: "Settle the permit and lease before booking a crew",
+        paragraphs: [
+          "Shopfront signs in Dubai are regulated, and the office responsible can depend on where the unit is. Find the original permit and ask the issuing authority whether it must be cancelled or amended. The Dubai Development Authority, for example, lists a cancellation service for advertising permits it issued. Do not assume the same steps apply to every district.",
+          "Then read the lease. Some landlords want the sign, brackets and wiring gone; others keep the lightbox for the next tenant and only need your branded face removed. Malls commonly set working hours and ask for contractor documents. If you are rebranding, agree the removal and the new installation together so the shopfront is not left unfinished.",
+        ],
+      },
+      {
+        heading: "Why this is not a ladder-and-screwdriver job",
+        paragraphs: [
+          "A long lightbox can look flat and light from the street. Behind the face there may be a steel frame, years of dust, cables and fixings weakened by sun and moisture. Once the last bolt is released, all of that weight has to be controlled above a doorway or public footpath.",
+          "The electrician should find the correct circuit, isolate it, prove it is dead and make the remaining cable ends safe. A timer that has switched the sign off is not isolation. The sign contractor can then choose suitable access equipment, close off the area below and lower the sign in sections.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Keep customers out from underneath",
+          text: "Arrange the work for when the entrance can be closed, and agree the exclusion area with building management. Nobody should walk beneath the sign while fixings are being released.",
+        },
+      },
+      {
+        heading: "Sort the sign once it is on the ground",
+        paragraphs: [
+          "Let the contractor open the casing at ground level. Aluminium trims and steel frames can go for scrap once separated. LED modules, drivers and transformers belong with electronic waste. Older signs may contain fluorescent or neon glass tubes, which need to stay intact and travel separately; our [fluorescent tube guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-light-bulbs-and-fluorescent-tubes-in-dubai) explains the precautions.",
+          "Clear acrylic without vinyl may interest a workshop or sign maker. Printed, cracked or glued faces are harder to recycle, so ask before promising a recycling route. Remove or deface business names, phone numbers and QR codes so an old sign cannot reappear elsewhere under your brand.",
+        ],
+        bulletPoints: [
+          "Lightbox: separate the face, metal casing, lamps and power supplies.",
+          "3D letters: keep the metal or acrylic shells apart from the LED modules inside.",
+          "Flex-face banner sign: roll the printed skin and separate it from the tension frame.",
+          "Window vinyl: peel it off, bag it and clean away the adhesive.",
+        ],
+        image: blogB226Body,
+        imageAlt:
+          "Padded display panel strapped to a trolley beside a metal mount, coiled cables and a box labelled for e-waste in a service corridor",
+        imageCaption:
+          "Panels, metal supports and electrical parts are kept in separate groups before loading. Sign power supplies should be boxed in the same way.",
+      },
+      {
+        heading: "Leave the facade ready for handover",
+        paragraphs: [
+          "Ask the landlord what finish is expected before filling holes. Cladding, stone and painted render need different repairs, and a poor patch can be more visible than the original fixing. Expect a paler or cleaner outline where the sign protected the wall. Washing may reduce it, but sun-faded cladding will not always match.",
+          "Photograph the isolated cable ends, the repaired wall and the empty frontage in daylight. Our [commercial clearance team](https://dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can collect a sign that has already been disconnected and lowered, along with counters, shelving and other shop waste, in areas including [Al Barsha](https://dubaijunkcollection.com/service-areas/al-barsha). For the inside of the unit, continue with our guide to [retail display cases and mannequins](https://dubaijunkcollection.com/blog/how-to-dispose-of-retail-display-cases-and-mannequins-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I sell or reuse an old shop sign?",
+        answer:
+          "The casing, frame and LED parts may be useful to a sign maker, especially if the next sign is a similar size. The branded face has little value to another business. If you are moving your own shop, check the new unit's size and signage rules before paying to transport the old sign.",
+      },
+      {
+        question: "Can the next tenant take over the existing lightbox?",
+        answer:
+          "Possibly, if the landlord agrees and the structure and wiring are sound. Put the agreement in writing, remove your branding and photograph the sign's condition. The new tenant should arrange approval for their own sign, since your permit and design should not be assumed to transfer with the box.",
+      },
+      {
+        question: "What details help with a signboard collection quote?",
+        answer:
+          "Send the length, height and depth of the sign, with photos from the front and side. Say whether it is already on the ground, what it is made of and where a truck can stop. Mention any glass tubes. If it is still mounted, get a separate quote from a sign contractor for removal.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-retail-display-cases-and-mannequins-in-dubai",
+      "how-to-dispose-of-office-digital-signage-in-dubai",
+      "how-to-dispose-of-light-bulbs-and-fluorescent-tubes-in-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book commercial clearance" },
+    sources: [
+      {
+        href: "https://dda.gov.ae/planning-development/advertising-and-events/advertising-services/advertising-permit",
+        label: "Dubai Development Authority - Advertising permit services",
+      },
+      {
+        href: "https://www.mediaoffice.ae/en/news/2026/may/12-05/shopfront-advertising-framework-continues-to-enhance-quality-of-dubai-urban-landscape",
+        label: "Dubai Media Office - Shopfront advertising framework",
+      },
+      {
+        href: "https://dmpmedia.dm.gov.ae/uploads/2026/06/7-Technical-Guidelines-on-Recycling-of-Waste-Electrical-and-Electronic-Equipment.pdf",
+        label: "Dubai Municipality - Electrical and electronic waste guideline",
+      },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------

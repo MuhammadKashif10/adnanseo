@@ -1080,6 +1080,16 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B283 differs from B101 (pergolas, gazebos and patio canopies), B274 (garden fencing and privacy screens) and the paving and interlock guide through driveway car shade ownership at tenancy handover, community contractor gate passes, shared townhouse shades, staged turnbuckle release of tensioned membranes, wired post lighting isolation, and cutting columns flush versus breaking out footings and relaying pavers. B284 differs from the hazardous waste guide, the old barbecue guide and B112 (desert camping gear), which mention cylinders only in passing, through supplier ownership and deposit refunds, central gas account closure and clearance letters, upright shaded interim storage and leak response, test-date and damaged cylinder returns, and non-refillable camping cartridge handling. B285 differs from B261 (salon closures), B264 (hotel furniture), B152 (reception desks) and the data-safe electronics guide through separating clinical waste, medicines, FANR-regulated radiation equipment and medical gas before clearance, disinfection sign-off of treatment furniture, patient record retention, leased device returns, dental chair service capping, and lead-lined X-ray room reinstatement.
 
+### Track 92: Household Doors & Shopfront Signboards (Clusters 2 & 6)
+*Continues the household and commercial sequence with a two-article batch: fire-rating and ownership checks, frame decisions and matched-set reuse on interior doors; and permit status, electrical isolation, work at height and facade reinstatement on shop signboards.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B286** | *How to Dispose of Interior Doors in Dubai: Hollow Doors, Fire-Rated Leaves and Old Frames* | `how to dispose of interior doors in dubai` | `old door disposal dubai`, `sell used doors dubai`, `door frame removal dubai` | Q | `/services/household-junk-removal` |
+| **B287** | *How to Dispose of a Shop Signboard in Dubai: Lightboxes, 3D Letters and Facade Repairs* | `how to dispose of a shop signboard in dubai` | `shop signboard removal dubai`, `lightbox sign disposal dubai`, `shop sign recycling dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B286 differs from the construction waste guide and renovation cleanup checklist, which mention doors only in passing, and from the wardrobe and kitchen cabinet guides, through fire-rated leaf identification, storing landlord-owned originals, leaf-versus-frame removal, hinge-side measurements for resale and upright lift carries. B287 differs from B226 (digital signage screens, CMS unpairing and interior lobby mounts) and B255 (retail display cases and mannequins) through external sign permits, isolating fixed sign circuits, work at height above public footpaths, lightbox and 3D-letter material separation, brand defacing and facade repair.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1170,3 +1180,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 86. **Batch 86 (Articles B277–B279):** Villa Garden Lighting, Household Artwork & Commercial Gyms — **100% Completed (3/3 Live)**.
 87. **Batch 87 (Articles B280–B282):** Villa Irrigation, Household Lighting Waste & Office Greenery — **100% Completed (3/3 Live)**.
 88. **Batch 88 (Articles B283–B285):** Villa Car Shades, Household Gas Cylinders & Clinic Clear-Outs — **100% Completed (3/3 Live)**.
+89. **Batch 89 (Articles B286–B287):** Household Doors & Shopfront Signboards — **100% Completed (2/2 Live)**.

@@ -1015,3 +1015,10 @@
 | 525 | how to dispose of a car parking shade in dubai            |   Q    | Blog Article (`/blog/how-to-dispose-of-a-car-parking-shade-in-dubai`)            |
 | 526 | how to dispose of gas cylinders in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-gas-cylinders-in-dubai`)                  |
 | 527 | how to dispose of clinic furniture in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-medical-clinic-furniture-in-dubai`)       |
+
+### New question-intent blog targets (Batch 89)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 528 | how to dispose of interior doors in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-interior-doors-in-dubai`)                 |
+| 529 | how to dispose of a shop signboard in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-shop-signboard-in-dubai`)               |
