@@ -1090,6 +1090,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B286 differs from the construction waste guide and renovation cleanup checklist, which mention doors only in passing, and from the wardrobe and kitchen cabinet guides, through fire-rated leaf identification, storing landlord-owned originals, leaf-versus-frame removal, hinge-side measurements for resale and upright lift carries. B287 differs from B226 (digital signage screens, CMS unpairing and interior lobby mounts) and B255 (retail display cases and mannequins) through external sign permits, isolating fixed sign circuits, work at height above public footpaths, lightbox and 3D-letter material separation, brand defacing and facade repair.
 
+### Track 93: Villa Outdoor Kitchens, Personal-Care Electricals & Commercial Laundries (Clusters 7, 5 & 6)
+*Continues the villa, e-waste and commercial sequence through three distinct controls: trade isolation of gas, water and power, appliance-first removal and masonry breakdown on built-in outdoor kitchens; sealed rechargeable batteries and hygiene limits on electric toothbrushes and shavers; and three-phase and duct isolation, plinth unbolting and supplier returns on commercial laundry machines.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B288** | *How to Dispose of an Outdoor Kitchen in Dubai: Built-In Grills, Stone Counters and Gas Lines* | `how to dispose of an outdoor kitchen in dubai` | `outdoor kitchen removal dubai`, `built-in bbq removal dubai`, `villa bbq counter demolition dubai` | Q | `/services/villa-apartment-cleanouts` |
+| **B289** | *How to Dispose of Electric Toothbrushes and Shavers in Dubai: Sealed Batteries and Small E-Waste* | `how to dispose of an electric toothbrush in dubai` | `electric shaver recycling dubai`, `trimmer disposal dubai`, `small electrical recycling dubai` | Q | `/services/household-junk-removal` |
+| **B290** | *How to Dispose of Commercial Laundry Machines in Dubai: Washer-Extractors, Dryers and Laundry Closures* | `how to dispose of commercial laundry machines in dubai` | `laundry closure clearance dubai`, `sell used commercial washers dubai`, `washer-extractor removal dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B288 differs from the old barbecue guide (freestanding grills, one table row on built-in kitchens), B284 (gas cylinders), B265 (paving) and B132 (wine coolers) through multi-trade isolation of gas lines, sink plumbing and outdoor circuits, sliding out built-in grills, fridges and sinks as units, lifting stone worktops on edge, breaking block counters into inert rubble, and pizza oven handling. B289 differs from B240 (hair dryers and styling tools), the mobile phones guide and the electronics recycling guide through sealed waterproof battery handles, the warning against prising handles open, hygiene limits on reusing toothbrushes, brush-head and foil routing, and swollen-device handling. B290 differs from the washing machine and tumble dryer guides (domestic units), B258 (commercial kitchens) and B264 (hotel furniture) through three-phase and gas dryer isolation, lint and exhaust duct handling, unbolting washer-extractors from plinths with transport brackets, leased machines and payment systems, and detergent dosing pump returns.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1181,3 +1192,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 87. **Batch 87 (Articles B280–B282):** Villa Irrigation, Household Lighting Waste & Office Greenery — **100% Completed (3/3 Live)**.
 88. **Batch 88 (Articles B283–B285):** Villa Car Shades, Household Gas Cylinders & Clinic Clear-Outs — **100% Completed (3/3 Live)**.
 89. **Batch 89 (Articles B286–B287):** Household Doors & Shopfront Signboards — **100% Completed (2/2 Live)**.
+90. **Batch 90 (Articles B288–B290):** Villa Outdoor Kitchens, Personal-Care Electricals & Commercial Laundries — **100% Completed (3/3 Live)**.

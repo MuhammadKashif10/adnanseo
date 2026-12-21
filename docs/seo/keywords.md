@@ -1022,3 +1022,11 @@
 | :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
 | 528 | how to dispose of interior doors in dubai                 |   Q    | Blog Article (`/blog/how-to-dispose-of-interior-doors-in-dubai`)                 |
 | 529 | how to dispose of a shop signboard in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-a-shop-signboard-in-dubai`)               |
+
+### New question-intent blog targets (Batch 90)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 530 | how to dispose of an outdoor kitchen in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-an-outdoor-kitchen-in-dubai`)             |
+| 531 | how to dispose of an electric toothbrush in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-electric-toothbrushes-and-shavers-in-dubai`) |
+| 532 | how to dispose of commercial laundry machines in dubai    |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-laundry-machines-in-dubai`)    |
