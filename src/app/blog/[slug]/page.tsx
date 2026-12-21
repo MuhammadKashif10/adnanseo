@@ -16,14 +16,19 @@ export const revalidate = 86400;
 // Keep true (default): a scheduled slug not prebuilt is rendered on demand once its date passes.
 export const dynamicParams = true;
 
+// Links to our own domain (with or without www) are rendered as relative paths, so
+// internal links never pass through the apex -> www redirect and follow site.url.
+const OWN_DOMAIN = /^https?:\/\/(?:www\.)?dubaijunkcollection\.com(?=\/|$)/i;
+
 // Renders inline [anchor](https://...) links inside plain-text paragraphs.
 function renderParagraph(text: string) {
   const parts = text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/g);
   return parts.map((part, i) => {
     const match = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/);
     if (!match) return part;
+    const href = match[2].replace(OWN_DOMAIN, "") || "/";
     return (
-      <a key={i} href={match[2]} className="underline underline-offset-4 hover:text-[color:var(--color-accent)]">
+      <a key={i} href={href} className="underline underline-offset-4 hover:text-[color:var(--color-accent)]">
         {match[1]}
       </a>
     );

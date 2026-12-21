@@ -9,12 +9,12 @@ import skylineImg from "@/assets/dubai-skyline.jpg";
 import { MapPin, ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Junk Removal Service Areas in Dubai — All ${areas.length} Communities`,
-  description: `Professional junk removal across all ${areas.length} communities in Dubai — from Palm Jumeirah and Downtown to Arabian Ranches, Dubai Hills, and beyond. Same-day bookings available.`,
+  title: `Junk Removal in Your Dubai Area: All ${areas.length} Communities`,
+  description: `Same-day junk removal in your Dubai community: Marina, JVC, Downtown, Palm Jumeirah, Arabian Ranches and ${areas.length - 5} more. Fixed prices. WhatsApp a photo.`,
   alternates: { canonical: "/service-areas" },
   openGraph: {
-    title: `Junk Removal Service Areas in Dubai — All ${areas.length} Communities`,
-    description: `Professional junk removal across all ${areas.length} communities in Dubai. Same-day bookings available.`,
+    title: `Junk Removal in Your Dubai Area: All ${areas.length} Communities`,
+    description: `Same-day junk removal in your Dubai community: Marina, JVC, Downtown, Palm Jumeirah, Arabian Ranches and ${areas.length - 5} more. Fixed prices. WhatsApp a photo.`,
     url: "/service-areas",
     siteName: site.name,
     type: "website",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `Junk Removal Service Areas in Dubai — All ${areas.length} Communities`,
+    title: `Junk Removal in Your Dubai Area: All ${areas.length} Communities`,
     description: `Professional junk removal across all ${areas.length} communities in Dubai.`,
     images: [skylineImg.src],
   },

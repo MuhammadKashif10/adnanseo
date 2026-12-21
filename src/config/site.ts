@@ -13,7 +13,8 @@ export const site = {
   hours: "Every day · 7:00 – 22:00",
   // Production domain (no trailing slash). Every canonical/OG/Twitter/sitemap/
   // robots/JSON-LD URL is derived from this single value — update it here only.
-  url: "https://dubaijunkcollection.com",
+  // www is the primary host (the apex 308-redirects to www and Google indexes www).
+  url: "https://www.dubaijunkcollection.com",
 } as const;
 
 // Default greeting pre-filled into WhatsApp when a CTA has no page-specific

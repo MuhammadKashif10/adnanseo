@@ -17,14 +17,14 @@ import { getAllPosts } from "@/config/blog";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Junk Removal Dubai | Premium Junk Removal Services in Dubai",
+  title: "Junk Removal & Collection Dubai | Same-Day, Fixed Prices",
   description:
-    "Professional junk removal in Dubai. Book a discreet, uniformed crew for same-day furniture removal, appliance, office and villa clearances — fixed, upfront pricing across every Dubai community.",
+    "Hire an insured junk removal crew in Dubai. Same-day furniture, appliance, office and villa clearances at fixed prices. WhatsApp a photo for a quote.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Junk Removal Dubai | Premium Junk Removal Services in Dubai",
+    title: "Junk Removal & Collection Dubai | Same-Day, Fixed Prices",
     description:
-      "Professional junk removal in Dubai. Book a discreet, uniformed crew for same-day furniture removal, appliance, office and villa clearances — fixed, upfront pricing across every Dubai community.",
+      "Hire an insured junk removal crew in Dubai. Same-day furniture, appliance, office and villa clearances at fixed prices. WhatsApp a photo for a quote.",
     url: "/",
     siteName: site.name,
     type: "website",
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Junk Removal Dubai | Premium Junk Removal Services in Dubai",
+    title: "Junk Removal & Collection Dubai | Same-Day, Fixed Prices",
     description:
-      "Professional junk removal in Dubai. Book a discreet, uniformed crew for same-day furniture removal, appliance, office and villa clearances.",
+      "Hire an insured junk removal crew in Dubai. Same-day furniture, appliance, office and villa clearances at fixed prices. WhatsApp a photo for a quote.",
     images: [heroImg.src],
   },
 };
@@ -69,8 +69,8 @@ const benefits = [
   "Responsible waste disposal, recycling & donation partners",
 ];
 
-const faqs = [
-  { q: "How does junk removal pricing work in Dubai?", a: "We price by volume, not by weight. Share a couple of photos on WhatsApp and we'll send a fixed price for your junk removal in Dubai within minutes — no site visit needed for most jobs." },
+const faqs: { q: string; a: string; link?: { href: string; label: string } }[] = [
+  { q: "How does junk removal pricing work in Dubai?", a: "We price by volume, not by weight. Share a couple of photos on WhatsApp and we'll send a fixed price for your junk removal in Dubai within minutes — no site visit needed for most jobs.", link: { href: "/blog/dubai-junk-removal-cost-guide", label: "See typical junk removal prices in Dubai" } },
   { q: "Do you cover all of Dubai?", a: "Yes. From Palm Jumeirah and Downtown to Arabian Ranches, Dubai Hills and beyond, we cover every major residential community — so professional junk removal near you is only a message away." },
   { q: "Can you come today?", a: "Very often, yes. Same-day junk pickup is our specialty for single items and small clear-outs. Larger villa jobs typically book 24–48 hours ahead." },
   { q: "What happens to the items you remove?", a: "Anything reusable is donated to our partner charities. Everything else is separated for recycling or handled through responsible waste collection and licensed disposal — so your rubbish and garbage removal in Dubai stays clean and accountable." },
@@ -434,6 +434,11 @@ export default function Home() {
                     </span>
                   </summary>
                   <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{f.a}</p>
+                  {f.link && (
+                    <Link href={f.link.href} className="link-underline mt-2 inline-block text-sm font-medium">
+                      {f.link.label}
+                    </Link>
+                  )}
                 </details>
               ))}
             </div>

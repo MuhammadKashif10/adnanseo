@@ -13,14 +13,14 @@ import skylineImg from "@/assets/dubai-skyline.jpg";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Dubai Junk Removal & Decluttering Guides — Dubai Junk Collection Blog",
+  title: "How to Dispose of Anything in Dubai: Guides & Tips",
   description:
-    "Practical advice, move-out checklists, and environmental guides for disposing of bulky furniture, appliances, e-waste, and garden waste across Dubai.",
+    "Step-by-step guides to disposing, donating and recycling household items in Dubai: furniture, appliances, e-waste, garden waste and local rules.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Dubai Junk Removal & Decluttering Guides — Dubai Junk Collection Blog",
+    title: "How to Dispose of Anything in Dubai: Guides & Tips",
     description:
-      "Practical advice, move-out checklists, and environmental guides for clearing homes, offices, and villas across Dubai.",
+      "Step-by-step guides to disposing, donating and recycling household items in Dubai: furniture, appliances, e-waste, garden waste and local rules.",
     url: "/blog",
     siteName: site.name,
     type: "website",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dubai Junk Removal & Decluttering Guides",
+    title: "How to Dispose of Anything in Dubai: Guides & Tips",
     description: "Practical guides and tips for property clearance in Dubai.",
     images: [skylineImg.src],
   },

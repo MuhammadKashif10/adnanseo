@@ -1056,9 +1056,9 @@ export const blogPosts: BlogPost[] = [
     readingTime: "8 min read",
     author: defaultAuthor,
     tags: ["Donate Furniture Dubai", "Charity Donation", "Used Furniture Pickup", "Emirates Red Crescent", "Eco Friendly Clearance"],
-    seoTitle: "Where to Donate Furniture in Dubai: Charities, Pickups & Rules",
+    seoTitle: "Where to Donate Furniture in Dubai (Free Pickup Options)",
     seoDescription:
-      "Where can you donate furniture in Dubai? Learn which UAE charities offer free collection, what condition items must be in, and how to schedule a pickup.",
+      "Where to donate furniture in Dubai: charities that collect for free, the condition they accept, and what to do with pieces they turn down.",
     keyTakeaways: [
       "Recognized UAE charities including Emirates Red Crescent, Beit Al Khair Society, and Dar Al Ber accept clean, functional furniture and working appliances.",
       "Charities require items in immediate usable condition — stained upholstery, chipped laminate, and broken flat-pack wardrobes are strictly rejected.",
@@ -1391,9 +1391,9 @@ export const blogPosts: BlogPost[] = [
     readingTime: "7 min read",
     author: defaultAuthor,
     tags: ["Bulky Waste Dubai", "Dubai Municipality Collection", "Furniture Disposal Dubai", "DM Bulky Waste App", "Curbside vs Private Clearance"],
-    seoTitle: "Dubai Municipality Bulky Waste Collection: Rules & Guide (2026)",
+    seoTitle: "Dubai Municipality Bulky Waste Collection: How to Book 2026",
     seoDescription:
-      "How does Dubai Municipality bulky waste collection work? Learn eligibility rules, booking channels (800900 & App), item limits, and private crew alternatives.",
+      "How to book Dubai Municipality bulky waste collection for sofas, mattresses and appliances: who qualifies, how to request it, item limits, faster options.",
     keyTakeaways: [
       "Dubai Municipality offers free bulky waste collection for UAE citizen and resident private villas through the DM Smart App, WhatsApp (054 555 5555), and 800900.",
       "The municipal service is strictly curbside — crews will not enter homes, climb stairs, or dismantle wardrobes and bed frames.",
@@ -3921,6 +3921,7 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB29Cover,
     coverImageAlt: "Uniformed clearance crew bundling dried palm fronds and garden branches in an Arabian Ranches villa garden in Dubai",
     publishedAt: "2026-09-10",
+    modifiedAt: "2026-12-21",
     readingTime: "8 min read",
     author: defaultAuthor,
     tags: [
@@ -3930,9 +3931,9 @@ export const blogPosts: BlogPost[] = [
       "Garden Rubbish Removal Dubai",
       "Landscaping Waste Removal Dubai",
     ],
-    seoTitle: "How to Dispose of Garden Waste in Dubai: Palm Fronds & Green Waste",
+    seoTitle: "How to Dispose of Garden Waste in Dubai: Rules & Options",
     seoDescription:
-      "Learn how to legally dispose of palm fronds and garden waste in Dubai villa communities. Avoid fines, follow composting rules, and book bulk green pickups.",
+      "What to do with grass, palm fronds, soil and branches in Dubai: what your bin takes, community green-waste rules, composting, and when to book a pickup.",
     keyTakeaways: [
       "Dumping palm fronds or garden clippings in general community bins or desert verges is prohibited by Dubai Municipality, carrying fines up to AED 1,000.",
       "A single mature date palm yields 12–20 heavy, spiny fronds per trimming session, creating bulk volume that standard residential wheelie bins cannot accommodate.",
@@ -3945,7 +3946,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How to dispose of garden waste in Dubai without community fines",
         paragraphs: [
           "To dispose of green garden waste and palm fronds in Dubai legally, bundle dried branches securely, place organic trimmings into heavy-duty yard bags, and book an authorized bulky green waste pickup through Dubai Municipality or a licensed private junk removal service—never discard fronds into general domestic wheelie bins or desert plots, which violates municipal environmental orders.",
-          "Across Dubai's villa communities—from Emirates Hills and Jumeirah Golf Estates to Mudon and DAMAC Hills—extensive private gardens, hedges, and date palms generate substantial organic debris. When seasonal pruning peaks in spring and autumn, handling sharp, fibrous palm fronds and heavy tree limbs quickly becomes an operational challenge.",
+          "Across Dubai's villa communities—from Emirates Hills and Jumeirah Golf Estates to Mudon and DAMAC Hills—extensive private gardens, hedges, and date palms generate substantial organic debris. When seasonal pruning peaks in spring and autumn, handling sharp, fibrous palm fronds and heavy tree limbs quickly becomes an operational challenge. When the volume is more than your bin and community collection can take, our [garden waste removal service](https://dubaijunkcollection.com/services/garden-waste-removal) clears fronds, clippings and soil in one visit.",
         ],
       },
       {
@@ -4542,9 +4543,9 @@ export const blogPosts: BlogPost[] = [
       "Household Item Disposal UAE",
       "Eco Friendly Decluttering Dubai",
     ],
-    seoTitle: "What to Do with Unwanted Household Items in Dubai: Full Guide",
+    seoTitle: "Where to Donate Household Items in Dubai (+ Sell or Recycle)",
     seoDescription:
-      "Practical guide on what to do with unwanted household items in Dubai. Compare registered charities, online resale platforms, recycling centers, and bulk haulers.",
+      "Where to donate household items in Dubai: charities that collect, what they accept, and where to sell or recycle the rest. A simple sort-and-route plan.",
     keyTakeaways: [
       "Unwanted household items in Dubai have four distinct destinations based on condition: registered charity donation, secondhand online sale, municipal recycling, or private haulage.",
       "UAE charities (e.g., Emirates Red Crescent, Beit Al Khair) accept functional clothing, kitchenware, and furniture in clean, reusable condition but cannot accept damaged or stained items.",
@@ -5883,9 +5884,9 @@ export const blogPosts: BlogPost[] = [
       "Electronics Disposal Dubai",
       "Battery Recycling Dubai",
     ],
-    seoTitle: "Where to Recycle Electronics in Dubai: Safety Guide",
+    seoTitle: "Where to Recycle Old Electronics in Dubai: Drop-Off Points",
     seoDescription:
-      "Find where to recycle electronics in Dubai, from phones and laptops to batteries and appliances. See current centres, preparation steps, and safe routes.",
+      "Where to recycle or donate old electronics in Dubai: phones, laptops, TVs, batteries and cables. Drop-off points, data-wipe steps and free collection.",
     keyTakeaways: [
       "Match the route to the device, condition, battery type, quantity, and whether the material comes from a home or business.",
       "Dubai Municipality lists 13 Recycle Centres, but accepted streams can vary; check the selected location or call 800900 before travelling.",
@@ -6020,9 +6021,9 @@ export const blogPosts: BlogPost[] = [
       "Safe Waste Sorting Dubai",
       "Approved Waste Transporter Dubai",
     ],
-    seoTitle: "Hazardous Waste Disposal Dubai: Safe Household Guide",
+    seoTitle: "How to Dispose of Hazardous Waste in Dubai (Household)",
     seoDescription:
-      "Handle hazardous waste disposal in Dubai safely. Identify special household waste, keep it sealed and separate, and verify an approved collection route.",
+      "How to dispose of household hazardous waste in Dubai: paint, batteries, chemicals, gas canisters and bulbs. What's banned from bins and where to take it.",
     keyTakeaways: [
       "Do not pour, burn, puncture, mix, or place suspected hazardous material in an ordinary household or junk-removal load.",
       "Keep products in sound original containers where possible, upright and sealed, with labels visible and incompatible materials separated.",
@@ -7117,6 +7118,7 @@ export const blogPosts: BlogPost[] = [
     coverImageAlt:
       "Clearance crew carrying an elliptical cross-trainer and packed boxes from a Dubai villa garage to a waiting truck",
     publishedAt: "2026-09-19",
+    modifiedAt: "2026-12-21",
     readingTime: "8 min read",
     author: defaultAuthor,
     tags: [
@@ -7125,9 +7127,9 @@ export const blogPosts: BlogPost[] = [
       "Heavy Item Removal Dubai",
       "Villa Garage Clearance",
     ],
-    seoTitle: "How to Dispose of Gym Equipment in Dubai: Safe Routes",
+    seoTitle: "Where to Donate or Dispose of Gym Equipment in Dubai",
     seoDescription:
-      "How to dispose of gym equipment in Dubai: the weight limits that stop a pickup, preparing a treadmill, moving plates safely, and picking the right route.",
+      "Where to donate fitness equipment in Dubai: treadmills, bikes, weights and benches. Who takes it, how to sell it and how to move heavy machines safely.",
     keyTakeaways: [
       "A motorised treadmill usually outweighs a two-seater sofa and concentrates that weight in one rigid frame, so it is a two- or three-person carry rather than a one-person drag.",
       "Cast-iron plates and dumbbell sets move in small batches; one crate of plates can exceed what a building's flat trolley is rated to carry.",
@@ -7137,9 +7139,9 @@ export const blogPosts: BlogPost[] = [
     ],
     sections: [
       {
-        heading: "How do you get rid of old gym equipment in Dubai?",
+        heading: "How do you donate or get rid of old gym equipment in Dubai?",
         paragraphs: [
-          "Start with weight, not size. List every piece with its approximate mass, then split the lot: resell or rehome working cardio machines and adjustable weights, send seized steel frames to scrap, and book a licensed pickup for the rest. Fold and lock treadmills, and move plates in small batches.",
+          "To donate or get rid of gym equipment in Dubai, start with weight, not size. List each piece with its rough mass, then split the lot: donate or resell working cardio machines and adjustable weights, send seized steel frames to scrap, and book a licensed pickup for the rest.",
           "Home gyms built during the last few years are now reaching their clear-out point across Dubai, usually at a lease change or when a spare bedroom is needed back. The equipment is rarely broken; it is simply heavier than any other household item and gets left until the last week, which is the worst possible time to discover what it takes to move it.",
         ],
       },
@@ -7187,6 +7189,13 @@ export const blogPosts: BlogPost[] = [
           "Two crew members wheeling a large item on a flat trolley past wrapped furniture toward a removal truck at a Dubai tower entrance",
         imageCaption:
           "Apartment gym gear leaves through the same booked service route as any other heavy load, in batches that stay within the trolley's rating.",
+      },
+      {
+        heading: "Where can you donate fitness equipment in Dubai?",
+        paragraphs: [
+          "You can donate working fitness equipment in Dubai through community and neighbourhood groups, school and university sports departments, building or community gyms, and charities that accept household goods. Before offering anything, confirm the recipient can collect a heavy item themselves, and list weights, dimensions and condition so nobody arrives unprepared.",
+          "Light, portable pieces are the easiest to give away: yoga mats, resistance bands, kettlebells, dumbbells and benches. Large cardio machines are harder, because most recipients have no van or crew. A treadmill that still runs is usually better sold cheaply to a buyer who collects, with the donation route kept for items one person can carry.",
+        ],
       },
       {
         heading: "Resale, rehoming, scrap or pickup: choose by condition",
@@ -7684,9 +7693,9 @@ export const blogPosts: BlogPost[] = [
       "Charity Collection Boxes",
       "Wardrobe Clearance",
     ],
-    seoTitle: "Where to Donate Clothes in Dubai: Bins and Bags Guide",
+    seoTitle: "Where to Donate Old Clothes in Dubai: Donation Box Guide",
     seoDescription:
-      "Where to donate clothes in Dubai, what condition collection boxes accept, how to handle a full wardrobe at move-out, and where unwearable textiles really go.",
+      "Find clothes donation boxes in Dubai, what they accept (shoes, bags, luggage) and where worn-out textiles go, plus how to clear a wardrobe at move-out.",
     keyTakeaways: [
       "Charity collection boxes at malls, petrol stations and mosques suit a bag or two of wearable clothing; a full wardrobe needs a receiving centre or a booked collection.",
       "Clean and dry is not a nicety. One wet or soiled bag can spoil the wearable clothing packed beside it, because sorting is done by hand and nothing gets laundered first.",
@@ -11581,9 +11590,9 @@ export const blogPosts: BlogPost[] = [
     readingTime: "7 min read",
     author: defaultAuthor,
     tags: ["Palm Fronds Dubai", "Garden Waste Removal", "Green Waste Recycling", "Villa Landscaping Dubai", "Organic Waste Disposal"],
-    seoTitle: "What to Do with Palm Fronds in Dubai: Trimming & Disposal",
+    seoTitle: "Palm Fronds in Dubai: How to Cut, Bundle & Dispose of Them",
     seoDescription:
-      "How to dispose of date palm fronds in Dubai: safe bundling techniques, thorn hazard prevention, municipal compost processing, and villa collection.",
+      "What to do with palm fronds in Dubai: how to trim and bundle them safely, whether they can be composted, and how villa owners get them collected.",
     keyTakeaways: [
       "Date palm fronds possess razor-sharp base spines that puncture standard plastic garbage bags and injure municipal sanitation workers.",
       "General community bins and domestic skip loaders reject loose, unbundled fronds because they tangle mechanical compactors and take up massive volume.",
@@ -12667,9 +12676,9 @@ export const blogPosts: BlogPost[] = [
       "E-Waste Recycling",
       "Dubai Municipality Rules",
     ],
-    seoTitle: "Responsible Appliance Disposal in Dubai: E-Waste & Recycling Guide",
+    seoTitle: "Old Appliance Disposal in Dubai: Fridge, Washer & AC Guide",
     seoDescription:
-      "How responsible appliance disposal works in Dubai: certified refrigerant degassing, copper recovery, building move-out NOCs, and municipal compliance.",
+      "How to get rid of an old fridge, washing machine, oven or AC in Dubai: store haul-away, e-waste recycling, refrigerant rules and how to prep for pickup.",
     keyTakeaways: [
       "Responsible appliance disposal in Dubai requires certified refrigerant recovery (R-134a, R-410A, R-22) before metal shredding to prevent atmospheric damage and municipal fines.",
       "Rogue 'free scrap' pickup vans frequently vent toxic refrigerants, strip high-value copper coils, and fly-tip heavy plastic casings in open industrial zones or desert margins.",
@@ -15471,11 +15480,12 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB130Cover,
     coverImageAlt: "Dubai office being cleared with workstations and document storage arranged for sorting",
     publishedAt: "2026-10-19",
+    modifiedAt: "2026-12-21",
     readingTime: "7 min read",
     author: defaultAuthor,
     tags: ["Paper Shredder Disposal", "Office E-Waste", "Confidential Records", "Office Clearance"],
     seoTitle: "How to Dispose of an Office Paper Shredder in Dubai",
-    seoDescription: "How to dispose of an office paper shredder in Dubai: secure trapped records, isolate the cutter head and route the motor and controls through e-waste collection.",
+    seoDescription: "Old office shredder to get rid of in Dubai? Clear trapped paper securely, recycle the motor as e-waste, and find certified document shredding instead.",
     keyTakeaways: [
       "Treat paper trapped around the cutters as confidential until an authorized person has cleared or destroyed it.",
       "Unplug the shredder and keep hands and tools away from the feed slot; the motor-and-cutter head is the heaviest part.",
@@ -15487,6 +15497,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "To dispose of an office paper shredder in Dubai, finish or securely remove confidential paper under your records process, switch off and unplug the machine, empty its bin, and secure the heavy cutting head. Keep fingers and tools out of the feed slot, then send the motor, controls and cable through an electronics collection route.",
           "A shredder is not just a plastic office bin. Strip-cut fragments may still reveal information, jammed sheets can remain around the cutters, and the top assembly concentrates a motor, steel blades, sensors and electronics into a deceptively heavy lift.",
+          "Need old papers shredded rather than the machine removed? Our [guide to document shredding in Dubai](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-documents-in-dubai) compares home shredding, drop-off bins and certified destruction, with typical costs and what to keep.",
         ],
       },
       {
@@ -15869,8 +15880,8 @@ export const blogPosts: BlogPost[] = [
     readingTime: "7 min read",
     author: defaultAuthor,
     tags: ["Router Disposal", "Modem Return", "Network Security", "E-Waste Recycling"],
-    seoTitle: "How to Dispose of a Wi-Fi Router in Dubai | Data Guide",
-    seoDescription: "How to dispose of a Wi-Fi router or modem in Dubai: check provider ownership, remove account links, reset configuration and use an e-waste route.",
+    seoTitle: "Return or Dispose of an Old Wi-Fi Router in Dubai?",
+    seoDescription: "Before you bin an old router or modem in Dubai, check whether your provider wants it back. How to reset it, wipe your details and recycle it as e-waste.",
     keyTakeaways: [
       "Ask the telecom provider whether the router, modem, ONT or TV box must be returned before treating it as your equipment.",
       "Move the connection first, remove account and app links, then follow the exact model instructions to erase configuration and restore factory settings.",
@@ -16827,7 +16838,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Use the route that accepts a small electrical appliance",
         paragraphs: [
           "A working, clean and complete processor is most useful as a set. For a failed unit, confirm that the chosen drop-off or collector accepts small kitchen appliances and ask whether removable metal accessories should arrive with it. Do not put the motor base down a tower rubbish chute or leave exposed blades in a communal bin room.",
-          "Our [appliance removal service](https://dubaijunkcollection.com/services/appliance-removal) can combine the processor with a wider kitchen clear-out in areas such as [Downtown Dubai](https://dubaijunkcollection.com/service-areas/downtown-dubai). For neighbouring decisions, see the guides to [air-fryer disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-air-fryer-in-dubai), [cookware reuse and recycling](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-cookware-in-dubai) and [electronics recycling locations](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai).",
+          "Our [appliance removal service](https://dubaijunkcollection.com/services/appliance-removal) can combine the processor with a wider kitchen clear-out in areas such as [Downtown Dubai](https://dubaijunkcollection.com/service-areas/downtown-dubai). For neighbouring decisions, see the guides to [air-fryer disposal](https://dubaijunkcollection.com/blog/how-to-dispose-of-an-air-fryer-in-dubai), [cookware reuse and recycling](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-pots-and-pans-in-dubai) and [electronics recycling locations](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai).",
         ],
       },
     ],
@@ -16837,7 +16848,7 @@ export const blogPosts: BlogPost[] = [
       { question: "Can a food processor be donated without all its attachments?", answer: "Possibly, if it retains the parts needed for safe operation and the recipient agrees to the incomplete set. Provide the model number and an exact inventory. A missing dough tool is different from a missing lid, pusher or interlock component that affects safe use." },
       { question: "What photos help quote small-appliance collection?", answer: "Send one photo of the assembled appliance, one of the model label and one showing all accessories. Include close-ups of cracked plastic, cord damage or corrosion, and show the other appliances or kitchen items leaving so the crew can price and route the complete load." },
     ],
-    relatedSlugs: ["how-to-dispose-of-an-air-fryer-in-dubai", "how-to-dispose-of-old-cookware-in-dubai", "where-to-recycle-electronics-in-dubai"],
+    relatedSlugs: ["how-to-dispose-of-an-air-fryer-in-dubai", "how-to-dispose-of-old-pots-and-pans-in-dubai", "where-to-recycle-electronics-in-dubai"],
     serviceLink: { href: "/services/appliance-removal", label: "Arrange a kitchen-appliance collection" },
     sources: [
       { href: "https://www.dm.gov.ae/dubai-municipality-services/", label: "Dubai Municipality — Dispose of household appliances and furniture" },
@@ -23606,9 +23617,9 @@ export const blogPosts: BlogPost[] = [
     readingTime: "6 min read",
     author: defaultAuthor,
     tags: ["Garbage Disposal Unit", "Food Waste Disposer", "Kitchen Appliance E-Waste", "Dubai Recycling"],
-    seoTitle: "How to Dispose of a Garbage Disposal Unit in Dubai | Guide",
+    seoTitle: "How to Remove & Dispose of a Sink Garbage Disposal in Dubai",
     seoDescription:
-      "How to dispose of a garbage disposal unit in Dubai: isolate power, unhook the dishwasher hose, release the mounting ring and recycle the motor as e-waste.",
+      "Replacing a kitchen sink garbage disposal in Dubai? How to cut the power, disconnect it, and recycle the motor as e-waste instead of the general bin.",
     keyTakeaways: [
       "In most rentals the disposer is a landlord fixture, so get written approval before anyone removes it from the sink.",
       "Switch off the circuit at the consumer unit, not just the sink-side switch, and never put a hand into the grinding chamber even with the power off.",
@@ -27063,9 +27074,9 @@ export const blogPosts: BlogPost[] = [
     readingTime: "5 min read",
     author: defaultAuthor,
     tags: ["Document Disposal", "Shredding", "Identity Protection", "Decluttering"],
-    seoTitle: "How to Dispose of Old Documents in Dubai | Shredding Guide",
+    seoTitle: "Document Shredding in Dubai: Costs, Options & What to Keep",
     seoDescription:
-      "How to dispose of old documents in Dubai: what to keep, shredding ID copies and cheques, certified destruction for large volumes, and recycling the rest.",
+      "Compare document shredding options in Dubai, from home shredders and drop-off bins to certified on-site destruction, with typical costs and what to keep.",
     keyTakeaways: [
       "Keep tenancy, deposit, employment and visa papers until the related matter is fully closed—sort before you shred, not after.",
       "Shred anything showing an Emirates ID or passport number, signature, account details or cheque; never put these in a bin or recycling bag whole.",

@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const svc = getService(slug);
   if (!svc) return { title: "Service — Dubai Junk Collection" };
   return {
-    title: `${svc.title} in Dubai — Dubai Junk Collection`,
+    title: svc.seoTitle ?? `${svc.title} in Dubai — Dubai Junk Collection`,
     description: svc.seoDescription,
     alternates: { canonical: `/services/${svc.slug}` },
     openGraph: {
-      title: `${svc.title} in Dubai`,
+      title: svc.seoTitle ?? `${svc.title} in Dubai`,
       description: svc.seoDescription,
       type: "article",
       url: `/services/${svc.slug}`,

@@ -17,6 +17,8 @@ export type Service = {
   benefits: string[];
   process: { title: string; body: string }[];
   faqs: { q: string; a: string }[];
+  /** Optional <title> override; defaults to "{title} in Dubai — Dubai Junk Collection". */
+  seoTitle?: string;
   seoDescription: string;
 };
 
@@ -68,8 +70,9 @@ export const services: Service[] = [
       { q: "Can you take a single item?", a: "Yes. Whether it is one armchair or ten pieces, we have a minimum call-out and a fair per-item rate." },
       { q: "Do you dismantle beds and wardrobes?", a: "Absolutely. Dismantling is included and no extra charge." },
     ],
+    seoTitle: "Furniture Removal Dubai | Sofa, Bed & Wardrobe Disposal",
     seoDescription:
-      "Professional furniture removal in Dubai. Sofas, beds, wardrobes and office pieces dismantled, collected and taken away for responsible furniture disposal — fixed pricing and careful handling.",
+      "Old furniture removal in Dubai: sofas, beds, wardrobes and office furniture dismantled and taken away the same day. Fixed prices, insured crew.",
   },
   {
     slug: "office-junk-removal",
@@ -118,8 +121,9 @@ export const services: Service[] = [
       { q: "Do you take soil and gravel?", a: "Yes, in reasonable quantities. Very large volumes may need a dedicated trip." },
       { q: "Can you come after my gardener?", a: "Yes — many villa owners book us on a standing weekly or monthly slot." },
     ],
+    seoTitle: "Garden Waste Removal Dubai | Palm Fronds, Soil & Clippings",
     seoDescription:
-      "Garden waste removal across Dubai villas: palm fronds, clippings, soil and old planters cleared quickly and cleanly, with green waste taken to composting where possible.",
+      "Same-day garden waste removal across Dubai villas. Palm fronds, grass, soil, broken planters and green waste cleared at a fixed price. WhatsApp a photo.",
   },
   {
     slug: "appliance-removal",
@@ -143,8 +147,9 @@ export const services: Service[] = [
       { q: "Will you take a working fridge?", a: "Yes. Where possible we route working appliances to families and community groups." },
       { q: "Do you take split-unit ACs?", a: "Yes. Please mention this at booking so we send a qualified technician." },
     ],
+    seoTitle: "Appliance Removal Dubai | Old Fridge, Washer & AC Pickup",
     seoDescription:
-      "Appliance removal in Dubai. Safe pickup of fridges, washers, dryers, ovens and split ACs with responsible appliance disposal and recycling.",
+      "Old appliance removal in Dubai: fridges, freezers, washers, dryers, ovens and split ACs collected the same day and recycled responsibly. Fixed prices.",
   },
   {
     slug: "villa-apartment-cleanouts",
@@ -168,8 +173,9 @@ export const services: Service[] = [
       { q: "Can you work with my move-out cleaner?", a: "Yes — we regularly hand over directly to cleaning teams the same day." },
       { q: "What about items I want to keep?", a: "We label everything with you first and only remove what you confirm." },
     ],
+    seoTitle: "Villa & Apartment Cleanouts Dubai | House Clearance",
     seoDescription:
-      "Complete villa and apartment cleanouts in Dubai. Move-out, post-renovation and estate clearances handled in a single visit.",
+      "Full villa and apartment cleanouts in Dubai: move-out, post-renovation and estate clearances in one visit. Furniture, appliances and junk removed.",
   },
   {
     slug: "warehouse-commercial-junk-removal",
