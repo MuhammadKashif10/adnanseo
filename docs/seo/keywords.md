@@ -1030,3 +1030,10 @@
 | 530 | how to dispose of an outdoor kitchen in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-an-outdoor-kitchen-in-dubai`)             |
 | 531 | how to dispose of an electric toothbrush in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-electric-toothbrushes-and-shavers-in-dubai`) |
 | 532 | how to dispose of commercial laundry machines in dubai    |   Q    | Blog Article (`/blog/how-to-dispose-of-commercial-laundry-machines-in-dubai`)    |
+
+### New question-intent blog targets (Batch 91 — 30-day plan, Day 1)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 533 | where to recycle batteries in dubai                       | Q / L  | Blog Article (`/blog/where-to-recycle-batteries-in-dubai`)                       |
+| 534 | old school books donation in dubai                        |   Q    | Blog Article (`/blog/what-to-do-with-old-school-books-dubai`)                    |

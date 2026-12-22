@@ -1046,13 +1046,14 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "where-to-donate-furniture-dubai",
-    title: "Where and How to Donate Used Furniture & Household Items in Dubai",
+    title: "Where to Donate Furniture in Dubai: Charities, Free Pickup and What They Accept",
     excerpt:
-      "A practical guide to donating furniture and home goods in Dubai. Discover approved UAE charities, donation pickup requirements, what items qualify, and how to clear mixed loads before handover.",
+      "Which Dubai charities and community routes take donated furniture, what condition they need, whether they collect, and what to do with the pieces they turn down.",
     category: "Eco & Recycling",
     coverImage: furnitureImg,
     coverImageAlt: "Gently used solid wood furniture and dining chairs prepared for charity donation in a Dubai home",
     publishedAt: "2026-09-01",
+    modifiedAt: "2026-12-22",
     readingTime: "8 min read",
     author: defaultAuthor,
     tags: ["Donate Furniture Dubai", "Charity Donation", "Used Furniture Pickup", "Emirates Red Crescent", "Eco Friendly Clearance"],
@@ -1060,34 +1061,41 @@ export const blogPosts: BlogPost[] = [
     seoDescription:
       "Where to donate furniture in Dubai: charities that collect for free, the condition they accept, and what to do with pieces they turn down.",
     keyTakeaways: [
-      "Recognized UAE charities including Emirates Red Crescent, Beit Al Khair Society, and Dar Al Ber accept clean, functional furniture and working appliances.",
-      "Charities require items in immediate usable condition — stained upholstery, chipped laminate, and broken flat-pack wardrobes are strictly rejected.",
-      "Charity collection trucks typically require 7 to 14 days advance booking, making them difficult for urgent end-of-tenancy deadlines.",
-      "For properties containing both donation-grade furniture and worn pieces, combining charity pickups with a licensed clearance service ensures complete cleanouts.",
+      "Registered UAE charities such as Emirates Red Crescent, Beit Al Khair Society and Dar Al Ber Society accept clean, usable furniture through their in-kind donation programmes.",
+      "Charities need furniture they can pass on straight away: stained upholstery, broken frames and incomplete flat-pack units are usually turned down.",
+      "Collection depends on the charity, the item and your location, and can take a week or more, so contact them well before a move-out date.",
+      "Free community listings often move furniture fastest, because the recipient collects.",
+      "Pieces nobody can use go to licensed disposal, not beside building bins.",
     ],
     sections: [
       {
-        heading: "Where to donate furniture in Dubai",
+        heading: "Where can you donate furniture in Dubai?",
         paragraphs: [
-          "You can donate used furniture in Dubai to registered humanitarian organizations such as Emirates Red Crescent, Beit Al Khair Society, and Dar Al Ber Society. Items must be clean, structurally sound, and immediately functional. Several charities provide free truck collection for large furniture sets when booked one to two weeks in advance.",
-          "Donating unwanted furniture is one of the most environmentally responsible ways to declutter when moving home or upgrading furnishings across Dubai. It extends product lifecycles, keeps heavy materials out of landfills, and provides essential support to lower-income families and community programs across the UAE.",
+          "You can donate furniture in Dubai to registered charities such as Emirates Red Crescent, Beit Al Khair Society and Dar Al Ber Society, which accept clean, usable pieces through their in-kind donation programmes. Some collect larger items, so ask when you contact them. Free community listings, where the recipient collects, are often fastest.",
+          "Donating furniture keeps heavy, usable items out of landfill and helps families who are setting up a home. It works best when you match each piece to an organisation that actually wants it, and give yourself enough time before a move-out or handover date for collection to be arranged.",
+          "This guide is about furniture. For smaller household goods such as kitchenware, toys, linen and small appliances, see our guide on [what to do with unwanted household items in Dubai](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai).",
         ],
       },
       {
-        heading: "Major charities that collect furniture in Dubai",
+        heading: "Charities and pickup options compared",
         paragraphs: [
-          "Several established charitable societies maintain active furniture and household goods collection programs in Dubai:",
+          "The table below compares the main furniture donation routes Dubai residents use. Charities change their programmes, collection areas and contact channels from time to time, so use the organisation's official website or app to get in touch, and confirm what they currently accept before you book anything.",
         ],
-        bulletPoints: [
-          "Emirates Red Crescent Authority (ERC): The UAE's premier humanitarian organization collects working major appliances, complete dining suites, bed frames, and living room sets in good condition through scheduled truck pickups and local donation centers.",
-          "Beit Al Khair Society: Dedicated to assisting underprivileged families within the UAE, Beit Al Khair accepts clean residential furnishings, kitchen white goods, and functional home electronics.",
-          "Dar Al Ber Society: One of Dubai's oldest charitable institutions, managing community welfare drives and accepting quality household furniture and home appliances.",
-          "Holy Trinity Thrift Centre & Secondhand Charity Bazaars: Community-based charity shops in Dubai that welcome smaller furniture items, side tables, lamps, and decorative home goods.",
-        ],
+        table: {
+          caption: "Furniture donation and collection options in Dubai",
+          headers: ["Option", "What it typically accepts", "Condition needed", "Free pickup?", "How to arrange"],
+          rows: [
+            ["Emirates Red Crescent", "Usable furniture and household goods for families in need", "Clean, complete and ready to use", "Has collected larger in-kind donations; confirm when you contact them", "Through its official website or the contact channels listed there"],
+            ["Beit Al Khair Society", "Furniture, appliances, clothes and other in-kind donations", "Clean and in good working order", "Ask when booking; depends on item and location", "Through its official website or a branch"],
+            ["Dar Al Ber Society", "Household furniture and appliances", "Clean and usable", "Some guides report free collection; confirm first", "Through its official website"],
+            ["Community groups and free classifieds", "Almost any usable piece", "As described in your listing", "Yes, the recipient collects", "Post photos, dimensions and a pickup deadline"],
+            ["Dubai Municipality bulky waste service", "Not donation: unwanted bulky items from eligible homes", "Any", "Free for eligible properties", "800900 or the Dubai 24/7 app; see our bulky waste guide"],
+          ],
+        },
         callout: {
           type: "tip",
-          title: "Book Charity Pickups 1–2 Weeks Ahead",
-          text: "Free charity collection fleets experience heavy demand across Dubai communities. Book your collection slot at least 7 to 14 days in advance through their official websites or customer care helplines.",
+          title: "Send photos before you book",
+          text: "Charities decide from photos. Send clear pictures of each piece, its dimensions and any marks, plus your area, floor and whether there is a service lift. It avoids a wasted trip and a rejected item on collection day.",
         },
       },
       {
@@ -1100,9 +1108,9 @@ export const blogPosts: BlogPost[] = [
           headers: ["Item Category", "Acceptable for Charity Donation", "Strictly Rejected by Charities"],
           rows: [
             ["Sofas & Living Room Sets", "Clean fabric or leather, sturdy frames, no tears or pet odors", "Sagging springs, visible stains, torn leather, broken reclining gears"],
-            ["Bed Frames & Mattresses", "Solid wood or metal frames with complete assembly hardware", "Used mattresses (rejected for hygiene regulations), broken wooden slats"],
+            ["Bed Frames & Mattresses", "Solid wood or metal frames with complete assembly hardware", "Used mattresses (rejected for hygiene reasons), broken wooden slats"],
             ["Wardrobes & Cabinetry", "Free-standing, complete wardrobes with doors and intact handles", "Dismantled particle-board (MDF) units with stripped screw holes or missing parts"],
-            ["Major Kitchen Appliances", "Working refrigerators, washing machines, and ovens under 10 years old", "Non-cooling fridges, rusted washing machines, units requiring electrical repairs"],
+            ["Major Kitchen Appliances", "Working refrigerators, washing machines and ovens in good condition", "Non-cooling fridges, rusted washing machines, units requiring electrical repairs"],
             ["Dining Sets & Desks", "Solid tables with stable legs and matching sets of clean chairs", "Wobbly MDF flat-packs, swollen moisture-damaged table tops, cracked glass"],
           ],
         },
@@ -1112,6 +1120,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "To ensure the charity inspection team accepts your items at the door, spend thirty minutes preparing your pieces before the truck arrives:",
           "Wipe down all surfaces, vacuum sofa crevices, and ensure appliances are unplugged, defrosted, and cleaned. If a piece requires light disassembly (such as unbolting dining table legs), place all screws, bolts, and washers inside a ziplock bag and tape it securely to the underside of the main piece.",
+          "Tell the charity about access before the day: the floor, whether a service lift must be booked, parking for their vehicle, and any building permit or security pass the crew will need. In towers, book the service lift slot yourself so the collection is not turned away at the loading bay.",
         ],
         image: teamImg,
         imageAlt: "Uniformed crew wrapping and securing residential furniture for transport",
@@ -1120,14 +1129,15 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "What to do with items charities cannot accept",
         paragraphs: [
-          "Almost every home cleanout produces a mix of items: some in excellent condition for donation, and others that are simply too worn, broken, or obsolete to qualify. Leaving rejected items next to communal building bins violates Dubai Municipality waste rules and risks immediate fines.",
-          "A professional clearance service bridges this gap. When you book Dubai Junk Collection, our crew clears the entire property in one go. We inspect and separate charity-ready items for donation routing, divert recyclable metals, plastics, and wood to certified UAE processing centers, and legally dispose of any non-recyclable remnants at licensed municipal facilities.",
+          "Almost every home clear-out produces a mix of items: some in good condition for donation, and others that are too worn, broken or dated to qualify. Leaving rejected furniture next to communal building bins or in corridors breaches Dubai Municipality rules and can lead to a fine.",
+          "For villas, Dubai Municipality's free bulky waste service can collect unwanted large items from eligible properties; our [guide to Dubai Municipality bulky waste collection](https://www.dubaijunkcollection.com/blog/bulky-waste-collection-dubai-municipality) explains how to book it. If you need everything cleared at once, our [furniture removal service](https://www.dubaijunkcollection.com/services/furniture-removal) separates donation-ready pieces, sends wood, metal and plastics to recycling, and disposes of the rest at licensed facilities.",
         ],
       },
       {
         heading: "Combining donation with a complete property handover",
         paragraphs: [
-          "If you are on a tight move-out schedule and cannot wait two weeks for a charity truck, message photos of your property to our team on WhatsApp. We can clear the entire space on the same day, handling both the donation transport and the bulky waste removal seamlessly.",
+          "Charity collections and free listings take time, and recipients do not always turn up. If you are on a tight move-out schedule, set a date by which anything not yet donated switches to paid removal; our guide on [selling versus donating old furniture](https://www.dubaijunkcollection.com/blog/sell-vs-donate-old-furniture-dubai) explains how to set that cut-off.",
+          "Message photos of the property to our team on WhatsApp for a fixed quote. We can clear the remaining furniture in one visit, keeping donation-grade pieces separate so they can still go to reuse.",
         ],
       },
     ],
@@ -1135,25 +1145,45 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Do charities in Dubai offer free furniture donation pickup?",
         answer:
-          "Yes, registered charities such as Emirates Red Crescent and Beit Al Khair offer free collection for large furniture sets and working white goods. However, collection slots must be booked 7 to 14 days in advance, and all pieces must pass strict quality and cleanliness inspections at the door.",
+          "Some do. Charities such as Emirates Red Crescent, Beit Al Khair and Dar Al Ber have collected larger in-kind donations, but whether they can collect depends on the item, your location and their current schedule. Contact them through their official channels with photos, and allow a week or more before your deadline.",
       },
       {
         question: "Will charities in Dubai accept used mattresses?",
         answer:
-          "No. Due to health, hygiene, and sanitary regulations, UAE charitable societies do not accept used mattresses, regardless of condition. Mattresses must be collected by a licensed junk removal company for proper material recycling or municipal disposal.",
+          "Generally not. For hygiene reasons, most charities and donation centres do not accept used mattresses, whatever their condition. Mattresses usually need to be recycled or disposed of through a licensed collector; our mattress disposal guide explains the options.",
       },
       {
         question: "How should I dispose of broken furniture that charities reject?",
         answer:
-          "Broken or damaged furniture should be collected by a licensed junk removal service. Placing discarded furniture in building corridors or beside municipal bins is illegal under Dubai Municipality Order No. 11/2003 and can incur fines starting at AED 500.",
+          "Use Dubai Municipality's bulky waste service if your property is eligible, or book a licensed junk removal company. Do not leave broken furniture in corridors, parking areas or beside communal bins, which breaches municipality rules and can lead to a fine.",
       },
       {
         question: "Can I drop off furniture donations in person?",
         answer:
-          "Yes. Charities operate designated donation drop-off centers across Dubai. Smaller items like lamps and home goods can be dropped off at community donation boxes, while larger furniture must be coordinated through charity logistics warehouses in areas like Al Quoz.",
+          "For small pieces, sometimes. Charity branches and donation centres may accept lamps, side tables and similar items at their premises, but large furniture is usually arranged as a collection. Always call or message first rather than arriving unannounced with a vehicle full of furniture.",
+      },
+      {
+        question: "How far in advance should I arrange a furniture donation?",
+        answer:
+          "Start at least one to two weeks before your move-out or handover date. That leaves time to send photos, wait for a reply, book a collection slot and arrange building access. If the date is close, offer pieces free in a community group, where the recipient collects, and plan paid removal as a backup.",
       },
     ],
-    relatedSlugs: ["where-to-donate-clothes-in-dubai", "sell-vs-donate-old-furniture-dubai", "free-vs-paid-junk-removal-dubai"],
+    relatedSlugs: ["what-to-do-with-unwanted-household-items-dubai", "sell-vs-donate-old-furniture-dubai", "bulky-waste-collection-dubai-municipality"],
+    serviceLink: { href: "/services/furniture-removal", label: "Book furniture removal" },
+    sources: [
+      {
+        href: "https://gulfnews.com/lifestyle/community/best-thing-you-can-do-with-unused-furniture-in-uae-give-them-away-1.62277009",
+        label: "Gulf News - Best thing you can do with unused furniture in the UAE: give it away",
+      },
+      {
+        href: "https://gulfnews.com/friday/art-people/what-happens-to-used-furniture-in-the-uae-1.2302039",
+        label: "Gulf News - What happens to used furniture in the UAE",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
   },
   {
     slug: "free-furniture-removal-dubai",
@@ -2969,7 +2999,7 @@ export const blogPosts: BlogPost[] = [
         bulletPoints: [
           "Keep Box: Daily essentials, high-value sentimental keepsakes, and furniture that precisely matches your new apartment's architectural layout.",
           "Donate / Sell Box: Working electronic devices, intact spare luggage, quality baby strollers, and good-condition clothing suitable for UAE charity drops or online marketplaces.",
-          "Junk & Recycle Box: Stripped charging cables, warped shelving, mold-damaged storage cartons, outdated textbooks, and worn-out bedding.",
+          "Junk & Recycle Box: Stripped charging cables, warped shelving, mold-damaged storage cartons, outdated textbooks, and worn-out bedding. Readable books belong in the donate box instead—see our guide on [how to dispose of old books in Dubai](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-books-dubai).",
         ],
       },
       {
@@ -4564,7 +4594,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Option 1: Donating to registered UAE charitable foundations",
         paragraphs: [
-          "Donating gently used household goods supports humanitarian relief and local welfare initiatives across the UAE:",
+          "Donating gently used household goods supports humanitarian relief and local welfare initiatives across the UAE. For sofas, beds, wardrobes and other large pieces, our guide on [where to donate furniture in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-furniture-dubai) compares the charities and their collection options. For smaller household goods:",
         ],
         bulletPoints: [
           "Emirates Red Crescent: Operates hundreds of branded donation bank boxes across Dubai at petrol stations, shopping malls, and hypermarkets for clean clothing, shoes, and textiles.",
@@ -5444,7 +5474,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Donation still needs an acceptance check",
         paragraphs: [
-          "Donation is a reuse route, not a way to transfer unusable furniture. Before planning around a charity, community group, or individual recipient, send current photographs and dimensions and ask whether the exact item is accepted. Policies and pickup capacity vary, so get confirmation for the furniture you have rather than relying on an old list or a friend's experience.",
+          "Donation is a reuse route, not a way to transfer unusable furniture. Before planning around a charity, community group, or individual recipient, send current photographs and dimensions and ask whether the exact item is accepted. Policies and pickup capacity vary, so get confirmation for the furniture you have rather than relying on an old list or a friend's experience. Our guide on [where to donate furniture in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-furniture-dubai) lists the main charities and what each accepts.",
           "Clean the piece and keep all shelves, fixings, cushions, and matching parts together. A wardrobe offered for reuse is only as useful as the set that arrives, which is why [labelling its panels and keeping every hinge and runner with them for reassembly](https://www.junkservicesdubai.com/blog/wardrobe-removal-dubai) matters before a recipient collects it. If it needs repair, disclose that clearly. A recipient may decline a damaged wardrobe, sagging sofa, heavily marked mattress, or incomplete flat-pack because handling and repair would cost more than the item can reasonably provide in use.",
         ],
       },
@@ -6036,7 +6066,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Handle hazardous waste disposal in Dubai with three steps",
         paragraphs: [
           "For hazardous waste disposal in Dubai, stop ordinary clearing, keep the material sealed and separate, and verify the route with Dubai Municipality or an approved specialist. Do not mix chemicals, pour liquids away, puncture aerosols, or hide restricted material in a general load. The product, condition, quantity, and source determine who can transport it.",
-          "Household cupboards can contain paints, solvents, oils, pesticides, concentrated cleaners, batteries, aerosols, and unidentified containers that need more care than ordinary rubbish. You do not need to identify every chemical yourself. Preserve the label, avoid opening or testing it, photograph the container from a safe position, and describe what you know when requesting instructions.",
+          "Household cupboards can contain paints, solvents, oils, pesticides, concentrated cleaners, batteries, aerosols, and unidentified containers that need more care than ordinary rubbish. You do not need to identify every chemical yourself. Preserve the label, avoid opening or testing it, photograph the container from a safe position, and describe what you know when requesting instructions. For everyday AA, phone, laptop and car batteries, our guide on [where to recycle batteries in Dubai](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) lists the drop-off routes.",
         ],
         callout: {
           type: "warning",
@@ -9044,7 +9074,8 @@ export const blogPosts: BlogPost[] = [
     coverImageAlt:
       "Family sorting books, toys and electronics into labelled storage boxes in a Dubai Marina apartment living room",
     publishedAt: "2026-09-24",
-    readingTime: "6 min read",
+    modifiedAt: "2026-12-22",
+    readingTime: "8 min read",
     author: defaultAuthor,
     tags: ["Old Books Disposal", "Book Donation", "Paper Recycling", "Home Decluttering"],
     seoTitle: "How to Dispose of Old Books in Dubai: Sell, Donate, Recycle",
@@ -9068,7 +9099,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Sort by condition, not by sentiment",
         paragraphs: [
           "A book worth passing on has clean pages, an intact spine and no smell. Check the inside covers too: the humidity of a closed storeroom, or a shelf next to an air-conditioning unit, can cause brown spotting and mould that is easy to miss on the outside. Mouldy books should not be donated or boxed alongside good ones.",
-          "Some categories rarely find a second reader: superseded school textbooks and exam guides, heavily annotated study copies, old travel guides and directories, and magazines. These are recycling material, whatever they cost new.",
+          "Some categories rarely find a second reader: superseded school textbooks and exam guides, heavily annotated study copies, old travel guides and directories, and magazines. These are recycling material, whatever they cost new. Current-edition school textbooks are the exception—our guide on [what to do with old school books](https://www.dubaijunkcollection.com/blog/what-to-do-with-old-school-books-dubai) explains how Dubai families swap and sell them.",
         ],
         table: {
           caption: "Where different kinds of books usually end up",
@@ -9082,6 +9113,30 @@ export const blogPosts: BlogPost[] = [
         },
       },
       {
+        heading: "Where can you donate books in Dubai, and who collects from home?",
+        paragraphs: [
+          "In Dubai, you can donate books at Dubai Public Library branches, which accept most books except textbooks and magazines, or offer them to second-hand bookshops, school libraries and charities that take books. For home collection, list a whole collection in a community group for one pickup, or ask a charity whether it collects.",
+          "No single place takes every book, so it helps to match each box to the right option. The table below summarises the main routes Dubai residents use. Policies change, so message or call before you travel, send photos of the spines, and ask whether the organisation can collect or whether you need to drop off.",
+        ],
+        table: {
+          caption: "Book donation, resale and collection options in Dubai",
+          headers: ["Option", "What it usually takes", "Home collection?", "How to arrange"],
+          rows: [
+            ["Dubai Public Library branches", "Clean books in good condition; not textbooks, magazines or pamphlets", "No, drop off at a branch", "Bring books during opening hours and check current guidance first"],
+            ["Second-hand bookshops", "Popular fiction, children's books and sought-after titles", "Rarely; some buy or swap in store", "Send photos or a list; expect them to pick a few titles, not the whole box"],
+            ["Charities that accept in-kind donations", "Clean books alongside clothes and household goods", "Sometimes, mostly for larger donations", "Contact the charity through its official website and ask what it currently needs"],
+            ["School and nursery libraries", "Children's fiction, readers and picture books", "No, delivered by arrangement", "Email the librarian first; never leave unannounced boxes"],
+            ["Community groups and classifieds", "Whole collections, given away or sold", "Yes, the recipient collects", "Post one listing with photos and a single pickup date"],
+            ["Paper recycling points", "Books nobody will read again", "No", "Remove plastic jackets and take them to a recycling centre or bin"],
+          ],
+        },
+        callout: {
+          type: "tip",
+          title: "Collection from home works best for a whole collection",
+          text: "Most donation points cannot send a van for a single box. If you want books collected from home, offer the full collection in one listing with a clear pickup date, then recycle what is left afterwards.",
+        },
+      },
+      {
         heading: "Where good-condition books can go",
         paragraphs: [
           "Second-hand bookshops, school and nursery libraries, community book swaps and workplace reading corners all take books—but each has its own limits. Call or message first with photos of the spines. A school may want children's titles only; a bookshop may buy a handful of titles from a box of fifty.",
@@ -9091,7 +9146,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Recycling the books nobody will read",
         paragraphs: [
-          "Paperbacks can go into paper recycling at community recycling points or municipal collection centres. Remove plastic jackets, stickers and anything that is not paper. Hardcover boards and bindings are treated differently by some recyclers, so follow the instructions at the collection point.",
+          "Paperbacks can go into paper recycling at community recycling points or municipal collection centres. Remove plastic jackets, stickers and anything that is not paper. Hardcover boards and bindings are treated differently by some recyclers, so follow the instructions at the collection point. If a recycler will not take hardcovers whole, tear the pages away from the boards: the pages go to paper recycling and the boards to general waste.",
           "Personal notebooks, diaries and anything with account numbers or ID details should be shredded before recycling rather than donated with the rest.",
         ],
         image: blogB67Body,
@@ -9124,10 +9179,25 @@ export const blogPosts: BlogPost[] = [
         answer:
           "Shred anything carrying names, addresses, account numbers or ID details, then recycle the shredded paper. Keep these out of donation boxes entirely. For a large quantity of paperwork, a document shredding service is quicker than a home shredder.",
       },
+      {
+        question: "Will anyone collect old books from my home in Dubai?",
+        answer:
+          "Sometimes. Few donation points send a van for a box or two, but a whole collection offered free in a local community group usually attracts someone who will collect. Some charities collect larger donations, so ask when you contact them. A clearance crew can take recycling-only boxes and bookcases together.",
+      },
+      {
+        question: "Does Dubai Public Library accept donated books?",
+        answer:
+          "Yes, Dubai Public Library branches accept book donations, but they do not take textbooks, magazines or pamphlets, and they look for clean copies in good condition. Check the library's current guidance and opening hours before you visit, and bring a manageable number of books rather than a carload.",
+      },
+      {
+        question: "Can I sell old books in Dubai instead of donating them?",
+        answer:
+          "You can, but expect modest prices. Second-hand bookshops usually buy or swap only titles they know will sell, and individual listings take time. Collectable editions, complete children's series and current-edition school textbooks sell best. Price a whole box as one lot if you mainly want the space back.",
+      },
     ],
     relatedSlugs: [
+      "what-to-do-with-old-school-books-dubai",
       "how-to-declutter-your-home-dubai",
-      "where-to-donate-clothes-in-dubai",
       "storeroom-clearance-dubai",
     ],
     serviceLink: {
@@ -9142,6 +9212,10 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://www.dm.gov.ae/dubai-municipality-launches-electronic-platform-for-exchange-of-recyclable-or-reusable-materials/",
         label: "Dubai Municipality — Platform for exchanging reusable materials",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/ask-us/dubai-how-to-donate-used-books-at-public-libraries-book-shops-1.1700830592605",
+        label: "Gulf News — How to donate used books at Dubai public libraries and bookshops",
       },
     ],
   },
@@ -16154,7 +16228,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of a UPS and backup batteries in Dubai?",
         paragraphs: [
           "To dispose of a UPS in Dubai, transfer or shut down its connected load, isolate the supply, identify the battery type, remove only user-serviceable modules, protect exposed terminals and keep batteries upright. Record company assets, then book a recycler or collection team that accepts both electronics and the battery chemistry.",
-          "A UPS is not an ordinary computer accessory. Even after it is unplugged, its battery can deliver high current, and rack-mounted units are deceptively heavy. The safe job starts with the IT owner, not with a trolley at the server-room door.",
+          "A UPS is not an ordinary computer accessory. Even after it is unplugged, its battery can deliver high current, and rack-mounted units are deceptively heavy. The safe job starts with the IT owner, not with a trolley at the server-room door. Smaller household, phone and car batteries follow different routes, covered in our guide on [where to recycle batteries in Dubai](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai).",
         ],
       },
       {
@@ -26902,7 +26976,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Donating and reselling classroom furniture",
         paragraphs: [
           "Student desks, stacking chairs, teacher desks, bookcases and storage units in good condition are useful to other schools, nurseries, learning centres, community groups and charities, including organisations that ship furniture to schools abroad. Offer them in matched sets—30 chairs of the same size and colour are easier to place than mixed batches.",
-          "Check every item before donating: chairs with cracked shells, wobbly frames or missing feet, and desks with loose tops or sharp edges should not be passed on for children to use. Remove name labels, displays and anything with student information from drawers and noticeboards.",
+          "Check every item before donating: chairs with cracked shells, wobbly frames or missing feet, and desks with loose tops or sharp edges should not be passed on for children to use. Remove name labels, displays and anything with student information from drawers and noticeboards. Classroom and library book stock needs its own plan; our guide on [what to do with old school books](https://www.dubaijunkcollection.com/blog/what-to-do-with-old-school-books-dubai) covers swaps, donation and paper recycling.",
         ],
         image: blogB212Cover,
         imageAlt:
@@ -29343,6 +29417,280 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
         label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "where-to-recycle-batteries-in-dubai",
+    title: "Where to Recycle Batteries in Dubai: AA, Phone, Laptop and Car Batteries",
+    excerpt:
+      "Household, phone, laptop and car batteries each have their own route in Dubai. Here is where to take them, how to store them safely until then, and why they never belong in the bin.",
+    category: "Eco & Recycling",
+    coverImage: blogB140Body,
+    coverImageAlt:
+      "Gloved hands placing sealed batteries into a divided protective crate for safe transport to recycling",
+    publishedAt: "2026-12-22",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Battery Recycling", "Household Batteries", "Lithium Batteries", "Car Batteries", "E-Waste"],
+    seoTitle: "Where to Recycle Batteries in Dubai: AA, Phone, Laptop & Car",
+    seoDescription:
+      "Where to recycle batteries in Dubai: drop-off points for AA and button cells, phone and laptop batteries, and car batteries, plus how to store them safely.",
+    keyTakeaways: [
+      "Batteries never go in household bins in Dubai: crushed cells can leak toxic material or start fires in waste trucks and transfer stations.",
+      "AA, AAA and button cells go to battery collection bins at some supermarkets and malls, Dubai Municipality recycling points or e-waste drop-offs.",
+      "Phone, laptop and power-tool lithium batteries go to e-waste collection, ideally left inside the device unless it is designed to be removed.",
+      "Car and other lead-acid batteries are normally taken back by the garage or battery shop that fits the replacement, and are recycled in Dubai.",
+      "Tape the terminals of loose batteries and keep swollen or damaged ones apart in a cool, non-flammable container until drop-off.",
+    ],
+    sections: [
+      {
+        heading: "Where can you recycle batteries in Dubai?",
+        paragraphs: [
+          "In Dubai, take household AA, AAA and button batteries to a battery collection bin at a participating supermarket or mall, or to a Dubai Municipality recycling or e-waste drop-off point. Phone and laptop batteries go to e-waste collection, and car batteries go back to the garage or battery shop that replaces them.",
+          "Most homes collect batteries without noticing: a drawer of flat AAs from remote controls, button cells from watches and car keys, an old phone, a laptop that no longer charges and, in villas, a car or golf-cart battery in the garage. They are small, so it is tempting to drop them in the kitchen bin. The guide below explains why not, and sends each type to the right place.",
+        ],
+      },
+      {
+        heading: "Why batteries must stay out of household bins",
+        paragraphs: [
+          "Batteries contain metals and chemicals—lead, acid, lithium, nickel, cadmium or manganese depending on the type—that should not end up in landfill. Just as important in Dubai is fire risk. Lithium cells that are crushed or punctured in a compactor truck can overheat and ignite, and loose batteries whose terminals touch each other or metal in a bag can short-circuit.",
+          "Dubai Municipality has issued technical guidelines on battery recycling, and batteries are treated as a separate waste stream from general household rubbish. The practical rule for residents is simple: keep every type of battery out of general bins and recycling bags, and take them to a collection point that accepts them.",
+        ],
+        table: {
+          caption: "Common battery types and where they go in Dubai",
+          headers: ["Battery type", "Found in", "Main risk", "Where it goes"],
+          rows: [
+            ["AA, AAA, C, D and 9V (alkaline)", "Remotes, toys, clocks, torches", "Leakage; 9V terminals can short", "Battery collection bins or e-waste drop-off"],
+            ["Button and coin cells", "Watches, car keys, scales, hearing aids", "Dangerous if swallowed by children", "Battery bins, with tape over both sides"],
+            ["Rechargeable AA/AAA (NiMH)", "Cameras, game controllers, cordless phones", "Short-circuit if loose", "Battery bins or e-waste drop-off"],
+            ["Lithium-ion phone, laptop and tablet batteries", "Phones, laptops, power banks, e-cigarettes", "Fire if crushed, punctured or swollen", "E-waste collection, left in the device where possible"],
+            ["Power-tool and e-bike battery packs", "Drills, mowers, e-scooters, e-bikes", "Fire; heavy, high-capacity cells", "E-waste or retailer take-back"],
+            ["Lead-acid", "Cars, golf carts, UPS units, ride-on toys", "Acid leaks and lead", "Garage or battery shop take-back, then lead-acid recycling"],
+          ],
+        },
+      },
+      {
+        heading: "Household AA, AAA and button batteries",
+        paragraphs: [
+          "Collect flat household batteries in a small plastic tub or a strong jar rather than a metal tin. Put a strip of tape across the terminals of 9V batteries and over both faces of button and coin cells, as these are the types most likely to short-circuit or, in the case of coin cells, to be swallowed by small children.",
+          "When the tub is full, drop the batteries at a battery collection bin. Some supermarkets and malls in Dubai have battery bins near the entrance or customer service desk—Spinneys has placed them in many of its stores, for example—but check before you go, as bin locations change. Dubai Municipality's recycling centres and e-waste drop-off points are another option, along with community recycling drives run by schools and residents' groups.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Switch to rechargeables where you can",
+          text: "Rechargeable AA and AAA batteries, used with a good charger, replace hundreds of single-use cells over their life. They suit high-drain devices such as game controllers, cameras and children's toys.",
+        },
+      },
+      {
+        heading: "Phone, laptop and power-tool lithium batteries",
+        paragraphs: [
+          "Lithium-ion batteries in phones, tablets, laptops, power banks, cordless tools and e-scooters store a lot of energy in a small space. For phones and laptops with built-in batteries, recycle the whole device as e-waste rather than trying to remove the battery; prising open a sealed case is the most common way people damage a cell. Wipe your data first, as described in our [old mobile phones guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-mobile-phones-in-dubai).",
+          "Removable packs from cordless tools, cameras and e-bikes can be taken to an e-waste drop-off, and some retailers accept old packs when you buy a replacement. Any battery that is swollen, cracked, leaking or hot should not be charged again. Put it in a metal or ceramic container, or on a non-flammable surface outdoors in the shade, away from anything that can burn, and hand it in as soon as possible.",
+        ],
+        image: blogB61Body,
+        imageAlt:
+          "Resident handing a crate of small electronics to an attendant at a Dubai e-waste and recycling drop-off centre",
+        imageCaption:
+          "Devices with built-in lithium batteries are handed in whole at e-waste drop-off points rather than taken apart at home.",
+      },
+      {
+        heading: "Car, golf-cart and other lead-acid batteries",
+        paragraphs: [
+          "Car batteries, golf-cart and buggy batteries, and the sealed lead-acid batteries in UPS units and children's ride-on cars contain lead and sulphuric acid. When you replace a car battery, the garage, tyre centre or battery shop doing the work normally keeps the old one for recycling; ask when you book. Do not leave old batteries in a building's parking bay or put them out with bulky waste.",
+          "Lead-acid batteries collected in the UAE can now be recycled locally: a dedicated lead-acid battery recycling plant opened at Dubai Industrial City in 2024, recovering lead from used batteries. For larger backup systems, see our guide to [UPS and backup battery disposal](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-ups-and-backup-batteries-in-dubai), and for small sealed batteries from toys, our [kids' ride-on car guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-kids-ride-on-car-in-dubai).",
+        ],
+      },
+      {
+        heading: "Storing batteries safely until drop-off",
+        paragraphs: [
+          "Keep your collection tub somewhere cool and dry, out of children's and pets' reach, and away from Dubai's summer heat: not on a balcony, in a car or in a hot storeroom. Do not mix damaged batteries with good ones, and never store loose batteries in a pocket, a metal box or a bag with keys and coins.",
+          "If you are clearing a whole home, garage or office, keep batteries and battery-powered devices in a separate, labelled box from the start. Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) keeps batteries, electronics and general items apart and routes them to the right recyclers, and our [hazardous waste guide](https://www.dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) covers the other household items that need the same care.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I throw a few AA batteries in the bin if they are completely flat?",
+        answer:
+          "No. Even batteries that no longer power a device can hold some charge, and all of them contain metals and chemicals that should be recovered. Flat batteries are still a short-circuit and leak risk in a waste truck. Keep them in a tub and drop them at a battery collection bin or e-waste point.",
+      },
+      {
+        question: "What should I do with a swollen phone or laptop battery?",
+        answer:
+          "Stop using and charging the device straight away and do not press on or puncture the swelling. Keep it on a non-flammable surface away from heat and anything that can burn, and take it to an e-waste collection point or the manufacturer's service centre as soon as possible. Do not post it or leave it in a bin.",
+      },
+      {
+        question: "Do supermarkets in Dubai take old batteries?",
+        answer:
+          "Some do. A number of supermarket and mall branches in Dubai have battery collection bins, usually near the entrance or customer service desk, and Spinneys has placed them in many stores. Availability varies by branch and changes over time, so check with the store or look for the bin on your next visit.",
+      },
+      {
+        question: "Will my garage take my old car battery?",
+        answer:
+          "Usually, yes, when it fits a replacement. Garages, tyre centres and battery shops in Dubai normally keep the old battery and send it for lead-acid recycling. If you have a spare battery that is not being replaced, call a battery shop and ask whether it will accept it; some charge a small fee or offer credit.",
+      },
+      {
+        question: "Are power banks and vapes treated as batteries?",
+        answer:
+          "Yes. Power banks and electronic cigarettes contain lithium-ion cells and should go to e-waste or battery collection, never household bins. Vapes in particular are a growing cause of fires in waste trucks. Keep them whole, do not try to remove the cell, and hand them in with other small electronics.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-ups-and-backup-batteries-in-dubai",
+      "hazardous-waste-disposal-dubai",
+      "where-to-recycle-electronics-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a household clear-out" },
+    sources: [
+      {
+        href: "https://dmpmedia.dm.gov.ae/uploads/2026/06/5-Battery-Recyling.pdf",
+        label: "Dubai Municipality - Technical guidelines on battery recycling",
+      },
+      {
+        href: "https://www.mediaoffice.ae/en/news/2024/february/07-02/uae-first-integrated-battery",
+        label: "Dubai Media Office - UAE's first integrated battery recycling plant opens in Dubai Industrial City",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455",
+        label: "Gulf News - How to use Dubai's free recycling centres",
+      },
+    ],
+  },
+  {
+    slug: "what-to-do-with-old-school-books-dubai",
+    title: "What to Do With Old School Books and Textbooks in Dubai: Swap, Sell, Donate or Recycle",
+    excerpt:
+      "End of the school year? Here is how Dubai families pass on textbooks to the next class, which books schools and charities will take, and how to recycle used workbooks properly.",
+    category: "Eco & Recycling",
+    coverImage: blogB19Body,
+    coverImageAlt:
+      "Woman kneeling beside labelled cardboard boxes of books and keepsakes, sorting them in a bright Dubai apartment",
+    publishedAt: "2026-12-22",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["School Books", "Textbook Donation", "Book Swap", "Paper Recycling", "Back to School"],
+    seoTitle: "Old School Books in Dubai: Swap, Sell, Donate or Recycle",
+    seoDescription:
+      "What to do with old school books and textbooks in Dubai: parent swap groups, selling sets, which books schools and charities take, and recycling workbooks.",
+    keyTakeaways: [
+      "Current-edition textbooks are most valuable to families moving into the same year group at the same school, so start with your school's parent network.",
+      "Dubai Public Libraries accept book donations but not textbooks, so textbooks need a swap, sale or school-led route instead.",
+      "Workbooks that have been written in, superseded editions and old exam guides go to paper recycling after personal details are removed.",
+      "Readers, storybooks and novels from the school years can go to school libraries, charities and book swaps rather than recycling.",
+      "June and July are the peak for swaps and sales, so list books before the summer break rather than in September.",
+    ],
+    sections: [
+      {
+        heading: "What can you do with old school books in Dubai?",
+        paragraphs: [
+          "In Dubai, pass current-edition textbooks to families in the year below through your school's parent swap groups or sell them as a set. Donate storybooks and readers to school libraries or charities, and send written-in workbooks, outdated editions and exam guides to paper recycling after removing names and personal details.",
+          "Every June, Dubai homes fill with a year's worth of textbooks, workbooks, readers and revision guides. Some of them cost hundreds of dirhams new and will be needed by another family in a few weeks; others have been written in from cover to cover. Sorting them properly before the summer break keeps the useful ones in circulation and gets the rest out of the house.",
+        ],
+      },
+      {
+        heading: "Check what next year's families will actually use",
+        paragraphs: [
+          "School book lists change. A textbook is only useful to another family if it matches the edition and curriculum their school uses for the coming year, so check the new booklist or ask the class representative before you advertise. Books for British, American, IB, Indian and other curricula are rarely interchangeable, even when the subject is the same.",
+          "Workbooks are the main exception. Most are designed to be written in, so a used workbook usually has little value to anyone else, even if only a few pages are filled. Revision guides, atlases, dictionaries and calculator guides tend to stay relevant for longer and are often welcome second-hand.",
+        ],
+        table: {
+          caption: "Where each kind of school book usually goes",
+          headers: ["Type of book", "Best route", "Notes"],
+          rows: [
+            ["Current-edition textbooks", "School parent swap group or sale as a set", "Most valuable in June and July, to the year group below"],
+            ["Superseded editions", "Paper recycling", "Few families can use an old edition once the school changes it"],
+            ["Used workbooks", "Paper recycling", "Remove names, class details and stickers first"],
+            ["Readers, storybooks and novels", "School libraries, charities, book swaps", "Ask first and send clean copies only"],
+            ["Dictionaries, atlases and revision guides", "Swap, sell or donate", "Often stay useful for several years"],
+            ["Damp, torn or mouldy books", "General waste", "Can spoil a batch of paper recycling"],
+          ],
+        },
+      },
+      {
+        heading: "Swap or sell through your school's parent network",
+        paragraphs: [
+          "The quickest route for textbooks in Dubai is usually inside the school itself. Many schools have parent committees or class groups on WhatsApp or Telegram where families sell or swap the previous year's books, and some schools run their own end-of-year book exchanges or second-hand sales. Ask the parent representative or school office what exists before listing books more widely.",
+          "Outside school, complete textbook sets for a particular year and curriculum also sell through local classifieds, often to families joining the school mid-year. List them as a set with the school name, year group, curriculum and edition in the title, and include a photo of the spines. Independent bookshops in Dubai have also held free textbook swaps around the back-to-school period, so watch for those in August.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Keep sets together",
+          text: "A complete set for one year group sells or swaps far more easily than odd books. Band each set with string or a large envelope labelled with the school, year, curriculum and edition.",
+        },
+      },
+      {
+        heading: "Donating readers, novels and reference books",
+        paragraphs: [
+          "Storybooks, graded readers, novels studied in class and children's reference books are easier to donate than textbooks. School and nursery libraries, community reading corners, book swaps and charities that collect books may take clean copies, but each sets its own limits, so message them with photos first rather than leaving boxes at reception.",
+          "Dubai Public Libraries accept book donations at their branches but do not accept textbooks, magazines or pamphlets. For general fiction and non-fiction from the rest of the house, our guide on [how to dispose of old books in Dubai](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-books-dubai) lists the main donation and resale options, including which ones collect from home.",
+        ],
+        image: blogB34Body,
+        imageAlt:
+          "Volunteers sorting donated household goods and boxes on long tables inside a Dubai charity sorting centre",
+        imageCaption:
+          "Charities and donation centres can only pass on clean, complete books, so check condition before you drop them off.",
+      },
+      {
+        heading: "Recycling workbooks and outdated textbooks",
+        paragraphs: [
+          "Books nobody will use again are paper recycling. Tear out or black out pages with your child's name, school, class or exam details, remove plastic covers, stickers and spiral bindings where you can, and tie the books in bundles or pack them in boxes. Paper recycling points at Dubai Municipality recycling centres and community recycling bins accept paper and cardboard; hardcover boards are handled differently by some collection points, so follow the signs.",
+          "Keep damp, torn or mouldy books out of recycling, as they can spoil a whole batch, and bag them as general waste instead. Personal reports, certificates and anything with ID details belong in the shredder; our [old documents guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-documents-in-dubai) explains what to keep and what to shred.",
+        ],
+      },
+      {
+        heading: "Timing and moving heavy boxes",
+        paragraphs: [
+          "Demand for second-hand textbooks peaks at the end of the school year and just before term starts. List books in June, agree collection dates before families travel for the summer, and send anything unclaimed to recycling by the end of August rather than storing it for another year.",
+          "Books are heavier than they look, so pack them in small boxes that one person can carry, and book the service lift if a tower clear-out involves a whole shelf. If you are clearing a study, playroom or storeroom at the same time, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take recycling-only boxes, bookcases and other clutter in one visit. Schools refreshing whole classrooms can see our guide to [school furniture disposal](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-school-furniture-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do schools in Dubai buy back used textbooks?",
+        answer:
+          "Most schools do not buy back books themselves, but many support parent-run swaps or second-hand sales, and some organise book exchanges at the end of the year. Ask the school office or parent committee what runs at your school. Otherwise, selling the set directly to a family in the year below is the usual route.",
+      },
+      {
+        question: "Can I donate old textbooks to Dubai Public Libraries?",
+        answer:
+          "No. Dubai Public Libraries accept book donations at their branches but do not accept textbooks, magazines or pamphlets. Readers, novels and children's books in good condition may be accepted, but check the library's current guidance before you visit. Textbooks are better passed on through your school or sold as a set.",
+      },
+      {
+        question: "Are used workbooks worth keeping or selling?",
+        answer:
+          "Rarely. Workbooks are designed to be written in, so another student cannot use them properly once answers are filled in. Keep one or two for revision or as a memento if you like, then remove personal details and send the rest to paper recycling. Unused or barely used workbooks can be offered with the matching textbook set.",
+      },
+      {
+        question: "Can school books go to charities that send books abroad?",
+        answer:
+          "Sometimes. Some charities and community groups collect books for schools in other countries, but they usually want clean, current books in specific subjects or languages. Contact them first with a list, and do not send damaged books or out-of-date editions, which only add to their transport and sorting costs.",
+      },
+      {
+        question: "How do I recycle a large number of school books at once?",
+        answer:
+          "Remove personal details, plastic covers and spiral bindings, then pack the books in small boxes or tied bundles and take them to a paper recycling point. For a whole room of books and shelving, a clearance crew can collect the boxes with the furniture and take the paper to recycling, which saves several trips with a heavy car.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-books-dubai",
+      "how-to-dispose-of-school-furniture-in-dubai",
+      "how-to-dispose-of-old-documents-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Clear books, shelves and household clutter" },
+    sources: [
+      {
+        href: "https://www.khaleejtimes.com/uae/education/uae-parents-swap-textbooks-uniforms-cut-back-to-school-costs",
+        label: "Khaleej Times - UAE parents swap textbooks and donate uniforms to cut back-to-school costs",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/ask-us/dubai-how-to-donate-used-books-at-public-libraries-book-shops-1.1700830592605",
+        label: "Gulf News - How to donate used books at Dubai public libraries and bookshops",
+      },
+      {
+        href: "https://www.dm.gov.ae/dubai-municipality-designs-recyclable-materials-collection-center-using-cargo-shipping-containers/",
+        label: "Dubai Municipality - Recyclable materials collection centres",
       },
     ],
   },

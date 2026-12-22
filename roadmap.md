@@ -1101,6 +1101,16 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B288 differs from the old barbecue guide (freestanding grills, one table row on built-in kitchens), B284 (gas cylinders), B265 (paving) and B132 (wine coolers) through multi-trade isolation of gas lines, sink plumbing and outdoor circuits, sliding out built-in grills, fridges and sinks as units, lifting stone worktops on edge, breaking block counters into inert rubble, and pizza oven handling. B289 differs from B240 (hair dryers and styling tools), the mobile phones guide and the electronics recycling guide through sealed waterproof battery handles, the warning against prising handles open, hygiene limits on reusing toothbrushes, brush-head and foil routing, and swollen-device handling. B290 differs from the washing machine and tumble dryer guides (domestic units), B258 (commercial kitchens) and B264 (hotel furniture) through three-phase and gas dryer isolation, lint and exhaust duct handling, unbolting washer-extractors from plinths with transport brackets, leased machines and payment systems, and detergent dosing pump returns.
 
+### Track 94: Battery Recycling & School Books (Day 1 of the 30-day GSC plan, Clusters 14 & 13)
+*Opens the GSC-led plan with two demand topics surfaced in Search Console: a dedicated battery recycling guide (the site already ranks ~7 for "battery recycling" with no matching page) and a school textbook guide for "old school books donation" and Arabic school-book recycling queries. Same day: refreshes of `how-to-dispose-of-old-books-dubai` (book donation and home-collection table, 6 FAQs) and `where-to-donate-furniture-dubai` (named charity and pickup comparison, sources, furniture-only scope).*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B291** | *Where to Recycle Batteries in Dubai: AA, Phone, Laptop and Car Batteries* | `where to recycle batteries in dubai` | `battery recycling dubai`, `household batteries disposal uae`, `car battery recycling dubai` | Q / L | `/services/household-junk-removal` |
+| **B292** | *What to Do With Old School Books and Textbooks in Dubai: Swap, Sell, Donate or Recycle* | `old school books donation in dubai` | `where to dispose old school books`, `sell used textbooks dubai`, `school book recycling dubai` | Q | `/services/household-junk-removal` |
+
+**Overlap check (content-rules section 16):** B291 differs from B140 (UPS and backup batteries), B260 (ride-on car lead-acid batteries) and the hazardous waste guide through a battery-type routing table for alkaline, button, NiMH, lithium-ion and lead-acid cells, supermarket and municipal battery bins, whole-device e-waste routing for phones and laptops, garage take-back and local lead-acid recycling for car batteries, and safe home storage. B292 differs from the old books guide (general collections, now linking here for textbooks) and B267 (school furniture) through edition and curriculum checks, school parent swap groups and set sales, the Dubai Public Library textbook exclusion, written-in workbook recycling with personal details removed, and June-July timing.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1193,3 +1203,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 88. **Batch 88 (Articles B283–B285):** Villa Car Shades, Household Gas Cylinders & Clinic Clear-Outs — **100% Completed (3/3 Live)**.
 89. **Batch 89 (Articles B286–B287):** Household Doors & Shopfront Signboards — **100% Completed (2/2 Live)**.
 90. **Batch 90 (Articles B288–B290):** Villa Outdoor Kitchens, Personal-Care Electricals & Commercial Laundries — **100% Completed (3/3 Live)**.
+91. **Batch 91 (Articles B291–B292):** Battery Recycling & School Books (30-day plan, Day 1) — **100% Completed (2/2 Live)**.
