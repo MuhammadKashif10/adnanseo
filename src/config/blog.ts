@@ -1073,7 +1073,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "You can donate furniture in Dubai to registered charities such as Emirates Red Crescent, Beit Al Khair Society and Dar Al Ber Society, which accept clean, usable pieces through their in-kind donation programmes. Some collect larger items, so ask when you contact them. Free community listings, where the recipient collects, are often fastest.",
           "Donating furniture keeps heavy, usable items out of landfill and helps families who are setting up a home. It works best when you match each piece to an organisation that actually wants it, and give yourself enough time before a move-out or handover date for collection to be arranged.",
-          "This guide is about furniture. For smaller household goods such as kitchenware, toys, linen and small appliances, see our guide on [what to do with unwanted household items in Dubai](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai).",
+          "This guide is about furniture. For smaller household goods such as kitchenware, toys, linen and small appliances, see our guide on [what to do with unwanted household items in Dubai](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai). Our guide to [charity shops and donation centres in Dubai](https://www.dubaijunkcollection.com/blog/charity-shops-and-donation-centres-dubai) brings all the donation routes together.",
         ],
       },
       {
@@ -1554,7 +1554,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where to find recycling centres and drop-off stations in Dubai",
         paragraphs: [
-          "Dubai Municipality has deployed solar-powered, 24/7 'Smart Sustainability Oasis' recycling centers across key residential neighborhoods. These centers accept up to 18 distinct recyclable streams:",
+          "Dubai Municipality has deployed solar-powered, 24/7 'Smart Sustainability Oasis' recycling centers across key residential neighborhoods. These centers accept up to 18 distinct recyclable streams: For a material-by-material list of drop-off routes, see our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai).",
         ],
         bulletPoints: [
           "Al Barsha 2 Oasis: Located near Al Barsha Pond Park, accepting paper, plastics, glass, metals, small electronics, and textiles.",
@@ -4359,7 +4359,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Why Dubai homes accumulate clutter so rapidly",
         paragraphs: [
-          "Understanding the local lifestyle patterns behind domestic clutter helps you break the cycle permanently:",
+          "Understanding the local lifestyle patterns behind domestic clutter helps you break the cycle permanently: Once you have sorted what is leaving, our guide on [what to do with unwanted household items](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai) shows where each item can go.",
         ],
         bulletPoints: [
           "The Transient Cycle: Many expats arrive planning to stay for two years, purchase temporary flatpack furnishings, and gradually accumulate high-end upgrades without discarding the originals.",
@@ -4564,7 +4564,8 @@ export const blogPosts: BlogPost[] = [
     coverImage: blogB34Cover,
     coverImageAlt: "Neatly staged household items, appliances, and donation cartons in a bright modern Dubai villa foyer",
     publishedAt: "2026-09-11",
-    readingTime: "8 min read",
+    modifiedAt: "2026-12-23",
+    readingTime: "9 min read",
     author: defaultAuthor,
     tags: [
       "What to Do with Unwanted Household Items Dubai",
@@ -4578,17 +4579,18 @@ export const blogPosts: BlogPost[] = [
       "Where to donate household items in Dubai: charities that collect, what they accept, and where to sell or recycle the rest. A simple sort-and-route plan.",
     keyTakeaways: [
       "Unwanted household items in Dubai have four distinct destinations based on condition: registered charity donation, secondhand online sale, municipal recycling, or private haulage.",
-      "UAE charities (e.g., Emirates Red Crescent, Beit Al Khair) accept functional clothing, kitchenware, and furniture in clean, reusable condition but cannot accept damaged or stained items.",
+      "Charity shops and registered UAE charities (e.g., Thrift for Good, Emirates Red Crescent, Beit Al Khair) accept clean, usable clothing, books, kitchenware and furniture, but not damaged or stained items.",
       "Selling online via Dubizzle or community social groups works well for premium branded goods, but budget flatpack furniture often takes weeks to sell and attracts unreliable buyers.",
-      "Discarding bulky items on curbsides, desert lots, or in building garbage rooms violates Dubai Municipality Local Order No. 11, resulting in fines from AED 500 to AED 1,000+.",
+      "Leaving bulky items on curbsides, empty plots or in building bin rooms breaches Dubai Municipality waste rules and can lead to fines.",
       "Hiring an insured junk removal service guarantees same-day clearing for mixed-condition loads, ensuring items are sorted into certified recycling and recovery streams.",
     ],
     sections: [
       {
-        heading: "What to do with unwanted household items in Dubai: the four practical pathways",
+        heading: "Where can you donate household items in Dubai?",
         paragraphs: [
+          "You can donate household items in Dubai to charity shops such as Thrift for Good, to Emirates Red Crescent donation boxes for clothes, and to charities such as Beit Al Khair Society and Dar Al Ber Society for kitchenware, small appliances and furniture. Sell valuable pieces, recycle packaging, and book a collection for anything broken.",
           "To deal with unwanted household items in Dubai responsibly, sort your belongings by condition into four specific categories: donate clean and functional items to licensed UAE charities, sell high-value designer furnishings on verified resale platforms, drop dry recyclable packaging at municipal green centers, and hire an authorized junk removal company to haul away heavy, broken, or mixed clutter safely.",
-          "In a dynamic city with high expatriate turnover, residents frequently find themselves with surplus goods. Whether upgrading your decor, moving abroad, or clearing out family storage, knowing exactly where each category belongs prevents useful items from ending up in landfills and saves you from costly municipal dumping fines.",
+          "In a dynamic city with high expatriate turnover, residents frequently find themselves with surplus goods. Whether upgrading your decor, moving abroad, or clearing out family storage, knowing exactly where each category belongs prevents useful items from ending up in landfills and saves you from costly municipal dumping fines. Our guide to [charity shops and donation centres in Dubai](https://www.dubaijunkcollection.com/blog/charity-shops-and-donation-centres-dubai) lists what each organisation accepts, and the four routes below cover everything else.",
         ],
       },
       {
@@ -4597,14 +4599,15 @@ export const blogPosts: BlogPost[] = [
           "Donating gently used household goods supports humanitarian relief and local welfare initiatives across the UAE. For sofas, beds, wardrobes and other large pieces, our guide on [where to donate furniture in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-furniture-dubai) compares the charities and their collection options. For smaller household goods:",
         ],
         bulletPoints: [
-          "Emirates Red Crescent: Operates hundreds of branded donation bank boxes across Dubai at petrol stations, shopping malls, and hypermarkets for clean clothing, shoes, and textiles.",
-          "Beit Al Khair Society & Dar Al Ber: Accept kitchenware, operational white goods, and usable furniture for distribution to low-income families across the Northern Emirates.",
+          "Emirates Red Crescent: Operates branded donation boxes across Dubai at petrol stations, shopping malls and hypermarkets for clean clothing, shoes and textiles. See our guide on [where to donate clothes in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-clothes-in-dubai) for what the boxes accept.",
+          "Beit Al Khair Society & Dar Al Ber Society: Dubai-based charities that accept in-kind donations such as kitchenware, working appliances and usable furniture for families in need. Contact them first with photos.",
+          "Charity shops such as Thrift for Good: Accept clothing, bags, shoes, accessories and books for resale, with profits going to charitable causes. Drop off at a store during opening hours.",
           "Donation Etiquette: All items must be clean, unbroken, and fully functional. Stained sofas, cracked dinnerware, or appliances missing power cords will be rejected at collection.",
         ],
         callout: {
           type: "info",
           title: "Charity Collection Lead Times",
-          text: "Most UAE charities require 4 to 7 working days to dispatch collection vans for large furniture pieces. If you have an urgent tenancy handover deadline, private collection is typically necessary.",
+          text: "Charities schedule collections around their own logistics, so arranging a pickup for large pieces can take a week or more. If you have an urgent tenancy handover deadline, private collection is usually necessary.",
         },
       },
       {
@@ -4624,7 +4627,7 @@ export const blogPosts: BlogPost[] = [
           "For smaller recyclables, Dubai Municipality provides accessible eco-infrastructure across residential zones:",
         ],
         bulletPoints: [
-          "Smart Sustainability Oases: Solar-powered recycling kiosks located in community parks, residential districts, and municipal service centers accepting paper, glass, plastic, and metal tins.",
+          "Smart Sustainability Oases: Solar-powered recycling centres in community parks, residential districts and municipal service centres, accepting paper, cardboard, glass, plastics, metal, clothes and e-waste. Our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) lists what goes where.",
           "Retailer E-Waste Bins: Leading electronics retailers and shopping centers host specialized drop boxes for dead phone batteries, old cables, and small electronic devices.",
         ],
         image: blogB34Body,
@@ -4659,7 +4662,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can I leave unwanted furniture by the roadside for someone to take in Dubai?",
         answer:
-          "No. Curbside abandonment of furniture or appliances is strictly illegal under Dubai Municipality regulations. Offending residents face fines between AED 500 and AED 1,000, which are charged through community security or municipal inspectors.",
+          "No. Leaving furniture or appliances at the roadside, beside communal bins or on empty land is treated as illegal dumping under Dubai Municipality rules and can lead to a fine. Offer the item free in a community group, where the recipient collects, or book a bulky waste collection instead.",
       },
       {
         question: "Will charities in Dubai dismantle my wardrobe or carry it down stairs?",
@@ -4676,8 +4679,28 @@ export const blogPosts: BlogPost[] = [
         answer:
           "Yes. You do not need to separate your load for different companies. Our crew collects everything in one visit and handles all sorting, recycling, and disposal downstream.",
       },
+      {
+        question: "Which household items are hardest to donate in Dubai?",
+        answer:
+          "Used mattresses and pillows, underwear, broken or incomplete flat-pack furniture, appliances without plugs or chargers, and anything stained, damp or smelling of smoke are usually refused. Hazardous products such as paint, chemicals and gas cylinders need specialist routes. These items are best recycled or collected for licensed disposal.",
+      },
     ],
-    relatedSlugs: ["sell-vs-donate-old-furniture-dubai", "where-to-donate-furniture-dubai", "how-to-declutter-your-home-dubai"],
+    relatedSlugs: ["charity-shops-and-donation-centres-dubai", "where-to-donate-furniture-dubai", "recycling-centres-in-dubai"],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household junk removal" },
+    sources: [
+      {
+        href: "https://www.bayut.com/mybayut/places-donate-things-dubai",
+        label: "Bayut - Places to donate things in Dubai",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455",
+        label: "Gulf News - How to use Dubai's free recycling centres",
+      },
+      {
+        href: "https://gulfnews.com/uae/uae-environmental-fines-from-dh500-to-dh10-million-for-violations-what-to-know-1.500687661",
+        label: "Gulf News - UAE environmental fines: what to know",
+      },
+    ],
   },
   {
     slug: "garage-clearance-dubai",
@@ -5958,7 +5981,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Current Dubai Municipality Recycle Centres",
         paragraphs: [
           "Dubai Municipality's current help page lists Recycle Centres at Mirdif Park, Quranic Park, Al Rashidiya Park, Nadd Al Hamar Park, Hatta Centre, Al Karama Park, Al Satwa Park, Al Manara Centre, Umm Suqaim Park, Al Barsha 2 Pond Park, Al Tawar Centre, Muhaisnah 1 Park, and Al Nahda 2 Pond Park.",
-          "That list identifies locations, not a guarantee that every centre will accept every electronic item at the time you arrive. Check the map and current information on the official page, then confirm your device category, size, battery condition, hours, and any quantity limit. Dubai Municipality's published material also identifies discarded electronic devices, used phones, and dry batteries among recyclable streams collected through its facilities.",
+          "That list identifies locations, not a guarantee that every centre will accept every electronic item at the time you arrive. Check the map and current information on the official page, then confirm your device category, size, battery condition, hours, and any quantity limit. Dubai Municipality's published material also identifies discarded electronic devices, used phones, and dry batteries among recyclable streams collected through its facilities. Our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) covers the other materials these centres take.",
         ],
         bulletPoints: [
           "Choose the centre that you can reach without leaving electronics unattended in a vehicle or public area.",
@@ -7715,7 +7738,8 @@ export const blogPosts: BlogPost[] = [
     coverImageAlt:
       "Walk-in wardrobe in a Dubai apartment with hanging clothes, folded knitwear in labelled boxes and shoes on open shelving, city towers visible through the window",
     publishedAt: "2026-09-21",
-    readingTime: "8 min read",
+    modifiedAt: "2026-12-23",
+    readingTime: "9 min read",
     author: defaultAuthor,
     tags: [
       "Clothes Donation Dubai",
@@ -7738,7 +7762,14 @@ export const blogPosts: BlogPost[] = [
         heading: "Where can you donate clothes in Dubai?",
         paragraphs: [
           "Wearable clothing goes to charity collection boxes sited at malls, petrol stations and mosques, to registered charity receiving centres that accept larger quantities, to charity thrift shops, or to municipal recycling centres that take textiles. Condition decides the route more than location does.",
-          "Emirates Red Crescent operates the branded donation boxes most residents recognise, and organisations such as Beit Al Khair Society and Dar Al Ber Society accept household donations directly at their premises. Several Dubai Municipality recycling centres, including the Al Barsha 2 Oasis site, accept textiles alongside paper, plastics and metals. Check current opening hours before driving across town with a boot full of bags.",
+          "Emirates Red Crescent operates the branded donation boxes most residents recognise, and organisations such as Beit Al Khair Society and Dar Al Ber Society accept household donations directly at their premises. Dubai Municipality's Smart Sustainability Oases also list used clothes among the materials they accept. Check current opening hours before driving across town with a boot full of bags.",
+        ],
+      },
+      {
+        heading: "Where are clothes donation boxes in Dubai?",
+        paragraphs: [
+          "Clothes donation boxes in Dubai are usually placed at malls, petrol stations, supermarket car parks and mosques, and many carry Emirates Red Crescent branding. Some Dubai Municipality recycling centres also take used clothes. Locations change, so look for a box near where you already shop, and try another site if one is full.",
+          "If there is no box nearby, charity shops such as Thrift for Good accept clothes, shoes, bags and accessories at their stores, and charities such as Beit Al Khair Society and Dar Al Ber Society take larger donations at their premises. Our guide to [charity shops and donation centres in Dubai](https://www.dubaijunkcollection.com/blog/charity-shops-and-donation-centres-dubai) compares what each accepts, and our [unwanted household items guide](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai) covers everything else coming out of the house.",
         ],
       },
       {
@@ -7834,11 +7865,26 @@ export const blogPosts: BlogPost[] = [
         answer:
           "Unpaired items are waste for donation purposes, though the material can still go to fibre recovery. Tie shoes together at the laces before they go in the bag, and keep curtain sets, duvet covers and their pillowcases packed as complete sets so a sorter does not have to guess what belongs with what.",
       },
+      {
+        question: "Can I donate old shoes in Dubai?",
+        answer:
+          "Yes, if they are wearable. Clean them, check that soles and stitching are intact, and tie each pair together before bagging them. Clothes donation boxes and charity shops usually accept shoes. Shoes with crumbling soles, which is common after a Dubai summer in a hot storeroom, belong in general waste rather than a donation box.",
+      },
+      {
+        question: "Can handbags and backpacks go in a clothes donation box?",
+        answer:
+          "Usually, yes. Clean handbags, backpacks, belts and scarves in good condition are generally accepted with clothing. Empty every pocket first, as people regularly leave cards, keys and documents behind. Designer bags with proof of purchase are worth selling through a consignment service instead of donating.",
+      },
+      {
+        question: "Where can I donate old luggage in Dubai?",
+        answer:
+          "Suitcases are too large for most clothes donation boxes. Offer clean, working luggage with intact wheels, handles and zips to a charity that accepts in-kind donations, a charity shop, or a community giveaway group. Broken suitcases are not donation items; our old luggage guide explains how to dismantle and dispose of them.",
+      },
     ],
     relatedSlugs: [
-      "where-to-donate-furniture-dubai",
+      "charity-shops-and-donation-centres-dubai",
       "what-to-do-with-unwanted-household-items-dubai",
-      "how-to-declutter-your-home-dubai",
+      "how-to-dispose-of-old-luggage-in-dubai",
     ],
     serviceLink: {
       href: "/services/household-junk-removal",
@@ -7852,6 +7898,10 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://www.emiratesrc.ae/",
         label: "Emirates Red Crescent — donations and collection points",
+      },
+      {
+        href: "https://thenationalnews.com/lifestyle/fashion-beauty/2026/04/20/how-thrift-for-good-is-redefining-sustainable-fashion-in-dubai-and-raising-millions-for-charity",
+        label: "The National — How Thrift for Good is raising money for charity in Dubai",
       },
     ],
   },
@@ -11614,7 +11664,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Can I drop old suitcases into Dubai clothes donation bins?",
         answer:
-          "Most roadside textile collection bins in Dubai only accept clothing, shoes, and light linen; hard-shell and oversized luggage jam bin access drawers and should be taken to donation centers directly.",
+          "Most roadside textile collection bins in Dubai only accept clothing, shoes, and light linen; hard-shell and oversized luggage jam bin access drawers and should be taken to donation centers directly. Our guide on [where to donate clothes in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-clothes-in-dubai) explains what those boxes do accept.",
       },
       {
         question: "Is hard-shell luggage recyclable in the UAE?",
@@ -29691,6 +29741,288 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://www.dm.gov.ae/dubai-municipality-designs-recyclable-materials-collection-center-using-cargo-shipping-containers/",
         label: "Dubai Municipality - Recyclable materials collection centres",
+      },
+    ],
+  },
+  {
+    slug: "charity-shops-and-donation-centres-dubai",
+    title: "Charity Shops and Donation Centres in Dubai: What Each Accepts",
+    excerpt:
+      "A one-page guide to Dubai's charity shops, donation boxes and in-kind donation centres: who takes clothes, books, toys and furniture, and how to give so your donation is actually used.",
+    category: "Eco & Recycling",
+    coverImage: blogB31Body,
+    coverImageAlt:
+      "Parent sorting a child's bedroom belongings into labelled donation and recycling boxes in a Dubai apartment",
+    publishedAt: "2026-12-23",
+    readingTime: "8 min read",
+    author: defaultAuthor,
+    tags: ["Charity Shops Dubai", "Donation Centres", "Donation Box", "Thrift Stores", "Donate Used Items"],
+    seoTitle: "Charity Shops & Donation Centres in Dubai: What Each Accepts",
+    seoDescription:
+      "Charity shops and donation centres in Dubai: who accepts clothes, books, toys, furniture and household goods, where the donation boxes are, and how to give.",
+    keyTakeaways: [
+      "Dubai has three kinds of donation route: charity collection boxes for clothes, charity shops that resell donations, and charities that accept in-kind goods for families in need.",
+      "Charity shops such as Thrift for Good take clothes, bags, shoes, accessories and books in good condition and sell them to fund charitable work.",
+      "Registered charities such as Emirates Red Crescent, Beit Al Khair Society and Dar Al Ber Society accept in-kind donations, including some furniture and household goods.",
+      "Every route wants clean, complete, usable items. Damaged goods belong in recycling or disposal, not in a donation box.",
+      "Call or message before you drive across Dubai: accepted items, opening hours and collection options change.",
+    ],
+    sections: [
+      {
+        heading: "Where can you donate used items in Dubai?",
+        paragraphs: [
+          "In Dubai, you can donate clothes and shoes in charity collection boxes, give clothes, bags, books and accessories to charity shops such as Thrift for Good, and offer household goods and furniture to registered charities such as Emirates Red Crescent, Beit Al Khair Society and Dar Al Ber Society. Always check what each currently accepts.",
+          "Most \"where to donate\" questions in Dubai come down to matching an item to the right kind of organisation. A charity shop wants things it can sell quickly; a humanitarian charity wants things a family can use straight away; a collection box only takes what fits through the slot. This guide brings those options together, with links to our item-by-item guides for furniture, clothes, books and more.",
+        ],
+      },
+      {
+        heading: "Charity shops, boxes and donation centres compared",
+        paragraphs: [
+          "The table below summarises the main donation routes in Dubai and what each usually takes. Organisations change their locations, opening hours and accepted items, so treat it as a starting point and confirm on the organisation's official website or social channels before you go.",
+        ],
+        table: {
+          caption: "Donation options in Dubai and what they usually accept",
+          headers: ["Organisation or route", "Type", "Usually accepts", "How to donate"],
+          rows: [
+            ["Emirates Red Crescent", "Humanitarian charity", "Clothes through its donation boxes; other in-kind donations through its programmes", "Use a branded box or contact it through its official website"],
+            ["Beit Al Khair Society", "Dubai charity", "In-kind donations such as clothes, household goods and some furniture", "Contact a branch or its official website first"],
+            ["Dar Al Ber Society", "Dubai charity", "Household goods and some furniture", "Contact it through its official website"],
+            ["Thrift for Good", "Charity thrift shop", "Clothing, bags, shoes, accessories and books", "Drop off at a store; check current locations online"],
+            ["Dubai Charity Shop for Special Needs", "Charity shop", "Clothes and household items for resale", "Ask about current donation hours before visiting"],
+            ["Dubai Public Library branches", "Public library", "Books in good condition, not textbooks or magazines", "Drop off at a branch during opening hours"],
+            ["Community swap and giveaway groups", "Residents' groups", "Almost any usable item, given free", "Post photos and a pickup time; the recipient collects"],
+          ],
+        },
+        callout: {
+          type: "tip",
+          title: "Give charities what they can use",
+          text: "A donation that cannot be used costs the charity time and disposal fees. If you would not hand an item to a friend as it is, send it to recycling instead.",
+        },
+      },
+      {
+        heading: "Clothes, shoes and bags",
+        paragraphs: [
+          "Clothing is the easiest item to donate in Dubai. Charity collection boxes stand at many malls, petrol stations, supermarkets and mosques, and charity shops accept clothes, shoes, bags and accessories at their counters. Wash and dry everything, pair and tie shoes together, and pack items in bags you can lift into a box slot with one hand.",
+          "Do not leave bags beside a full box: they split, spoil in the heat and count as dumping. For a whole wardrobe, a charity shop or receiving centre can take more at once. Our guide on [where to donate clothes in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-clothes-in-dubai) covers what boxes accept, and what to do with textiles that are too worn to donate.",
+        ],
+      },
+      {
+        heading: "Furniture and household goods",
+        paragraphs: [
+          "Furniture and kitchenware usually go to charities that run in-kind donation programmes rather than to collection boxes. Charities such as Emirates Red Crescent, Beit Al Khair and Dar Al Ber accept usable household goods for families in need, but they need items that are clean, complete and ready to use, and they decide from photos before arranging anything.",
+          "Large pieces also need an access plan: the floor, the service lift and parking for the collection vehicle. Our guides on [where to donate furniture in Dubai](https://www.dubaijunkcollection.com/blog/where-to-donate-furniture-dubai) and [what to do with unwanted household items](https://www.dubaijunkcollection.com/blog/what-to-do-with-unwanted-household-items-dubai) explain how to prepare items and what to do with pieces charities turn down.",
+        ],
+        image: blogB57Body,
+        imageAlt:
+          "Volunteers in high-visibility vests inspecting, sorting and boxing donated household goods at a Dubai charity donation sorting centre",
+        imageCaption:
+          "Donations are inspected and sorted by hand, so clean, complete items are far more likely to reach someone who needs them.",
+      },
+      {
+        heading: "Books, toys and children's items",
+        paragraphs: [
+          "Books in good condition can go to Dubai Public Library branches (which do not take textbooks or magazines), charity shops that sell books, school libraries and community book swaps; our [old books guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-books-dubai) has a full table of options. Textbooks are better passed on through school parent groups, as explained in our [school books guide](https://www.dubaijunkcollection.com/blog/what-to-do-with-old-school-books-dubai).",
+          "Toys, prams and children's equipment are welcome at some charities and nurseries, but safety matters more than with other items. Check for recalls, missing parts and loose small pieces, and remove batteries from electronic toys. Soft toys are often refused for hygiene reasons, so read our [soft toys guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-soft-toys-in-dubai) before bagging them.",
+        ],
+      },
+      {
+        heading: "What donation centres cannot take",
+        paragraphs: [
+          "Most donation routes refuse used mattresses and pillows, underwear, broken or incomplete furniture, electrical items without plugs or chargers, anything damp, stained or smelling of smoke, and hazardous products such as paint, chemicals and gas cylinders. These need recycling, specialist collection or licensed disposal instead.",
+          "For recyclable materials, see our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai). If a clear-out leaves you with a mix of donation-grade and unusable items, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take everything in one visit, keeping donation-grade items separate so they still go to reuse.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Where is the nearest clothes donation box in Dubai?",
+        answer:
+          "Clothes donation boxes are usually found at malls, petrol stations, supermarket car parks and mosques, and many carry Emirates Red Crescent branding. Locations change, so look for a box near where you shop or check the charity's website. If the box is full, try another site rather than leaving bags beside it.",
+      },
+      {
+        question: "Do charity shops in Dubai collect donations from home?",
+        answer:
+          "Charity shops generally expect donations to be dropped off at the store. Some charities collect larger donations, such as furniture, by arrangement, usually after seeing photos. Smaller quantities of clothes, books and accessories are best delivered in person or placed in a collection box.",
+      },
+      {
+        question: "Can I donate toys in Dubai?",
+        answer:
+          "Yes, clean and complete toys in good condition are accepted by some charities, charity shops and nurseries, but ask first. Electronic toys should have batteries removed, and soft toys are often refused for hygiene reasons. Broken toys and toys with missing pieces belong in recycling or general waste.",
+      },
+      {
+        question: "Is it better to donate or sell used items in Dubai?",
+        answer:
+          "Sell items that have real resale value and that you have time to photograph, list and hand over. Donate items that are clean and usable but would sell slowly. If you have a deadline, donation or a free community listing is usually faster than waiting for a buyer.",
+      },
+      {
+        question: "Do donation centres accept electronics?",
+        answer:
+          "Some charities and charity shops accept small working electronics with their chargers, but many do not. Broken electronics should go to e-waste recycling. Wipe personal data from phones, laptops and tablets before donating or recycling them, and remove batteries from devices where they are designed to be removed.",
+      },
+    ],
+    relatedSlugs: [
+      "where-to-donate-furniture-dubai",
+      "where-to-donate-clothes-in-dubai",
+      "what-to-do-with-unwanted-household-items-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a household clear-out" },
+    sources: [
+      {
+        href: "https://thenationalnews.com/lifestyle/fashion-beauty/2026/04/20/how-thrift-for-good-is-redefining-sustainable-fashion-in-dubai-and-raising-millions-for-charity",
+        label: "The National - How Thrift for Good is raising money for charity in Dubai",
+      },
+      {
+        href: "https://www.bayut.com/mybayut/places-donate-things-dubai",
+        label: "Bayut - Places to donate things in Dubai",
+      },
+      {
+        href: "https://www.emiratesrc.ae/",
+        label: "Emirates Red Crescent - donations and collection points",
+      },
+    ],
+  },
+  {
+    slug: "recycling-centres-in-dubai",
+    title: "Recycling Centres in Dubai: Where to Take What",
+    excerpt:
+      "Which Dubai recycling points take paper, plastic, glass, metal, clothes, e-waste, batteries, garden waste and bulky items, and what to do with the things recycling bins cannot accept.",
+    category: "Eco & Recycling",
+    coverImage: blogB11Cover,
+    coverImageAlt:
+      "Yellow, blue, red and green wheelie bins lined up against a wall for separated recycling collection",
+    publishedAt: "2026-12-23",
+    readingTime: "8 min read",
+    author: defaultAuthor,
+    tags: ["Recycling Centres Dubai", "Recycling Drop-Off", "E-Waste Recycling", "Smart Sustainability Oasis", "Waste Sorting"],
+    seoTitle: "Recycling Centres in Dubai: Where to Take What",
+    seoDescription:
+      "Recycling centres in Dubai, material by material: where to take paper, plastic, glass, metal, clothes, e-waste, batteries, garden waste and bulky items.",
+    keyTakeaways: [
+      "Dubai Municipality's Smart Sustainability Oases are free recycling centres that accept many materials, including paper, cardboard, plastics, metal, glass, clothes, wood, e-waste and batteries.",
+      "Community recycling bins in residential areas take everyday packaging, but not clothes, electronics, batteries or bulky items.",
+      "E-waste, batteries, garden waste, construction waste and bulky furniture each have their own route, set out in the table below.",
+      "Recycling only works when materials are clean, dry and separated: one greasy box or wet bag can spoil a whole load.",
+      "Check Dubai Municipality's website or app for the nearest centre and its current accepted materials before you go.",
+    ],
+    sections: [
+      {
+        heading: "Where are the recycling centres in Dubai?",
+        paragraphs: [
+          "Dubai's main free recycling drop-offs are Dubai Municipality's Smart Sustainability Oases, located in residential communities and parks, which accept paper, cardboard, plastics, metal, glass, clothes, wood, e-waste and batteries. Community recycling bins take everyday packaging. Check the Municipality's website or app for your nearest site and its current accepted materials.",
+          "Our guide on [how to recycle in Dubai](https://www.dubaijunkcollection.com/blog/how-to-recycle-in-dubai) explains the habits that make recycling work at home. This guide answers the next question: once you have sorted something, where do you actually take it? Different materials go to different places, and the right route depends on what the item is and how much of it you have.",
+        ],
+      },
+      {
+        heading: "Recycling centres and bins: what goes where",
+        paragraphs: [
+          "Use the table below to match each material to its usual route in Dubai. Facilities and accepted materials change over time, so confirm before you load the car, especially for e-waste, batteries and anything bulky.",
+        ],
+        table: {
+          caption: "Where to take each type of waste in Dubai",
+          headers: ["Material", "Examples", "Where to take it", "Preparation"],
+          rows: [
+            ["Paper and cardboard", "Boxes, newspapers, office paper, cartons", "Community recycling bins or a Smart Sustainability Oasis", "Flatten boxes; keep dry and free of food"],
+            ["Plastics and metal cans", "Bottles, food tubs, drink and food cans", "Community recycling bins or a Smart Sustainability Oasis", "Empty and rinse; squash where possible"],
+            ["Glass", "Bottles and jars", "Glass recycling points or a Smart Sustainability Oasis", "Empty, rinse and remove lids; not mirrors or window glass"],
+            ["Clothes and textiles", "Wearable clothes, shoes, linen", "Charity boxes or an Oasis that lists textiles", "Clean, dry and bagged; pair shoes"],
+            ["E-waste", "Phones, laptops, cables, small appliances", "E-waste drop-offs, Oases that accept e-waste, retailer take-back", "Wipe personal data; keep devices whole"],
+            ["Batteries", "AA, button cells, phone and laptop batteries", "Battery bins, Oases or e-waste drop-offs", "Tape terminals; keep damaged ones apart"],
+            ["Garden waste", "Palm fronds, clippings, branches", "Villa green-waste collection or a licensed collector", "Bundle fronds; keep soil and plastic out"],
+            ["Bulky items", "Sofas, mattresses, large appliances", "Dubai Municipality bulky waste service or a licensed collector", "Book a collection; do not leave items by bins"],
+            ["Construction waste", "Tiles, rubble, plasterboard", "Licensed construction waste collector", "Keep separate from household waste"],
+            ["Hazardous waste", "Paint, chemicals, gas cylinders, fluorescent tubes", "Specialist or municipal hazardous waste routes", "Keep in original containers; never mix"],
+          ],
+        },
+      },
+      {
+        heading: "Smart Sustainability Oases and community bins",
+        paragraphs: [
+          "Dubai Municipality's Smart Sustainability Oases are free, solar-powered recycling centres placed in residential areas and public spaces. They accept a wide range of recyclable materials—reports list around 18 types, including paper, cardboard, plastics, metal packaging, glass, used clothes, rubber, leather, wood, electronic waste and batteries. They suit residents bringing a car-boot load of sorted recycling.",
+          "Dubai Municipality's help page lists recycle centres at locations including Mirdif Park, Quranic Park, Al Rashidiya Park, Nadd Al Hamar Park, Al Karama Park, Al Satwa Park, Al Manara Centre, Umm Suqeim Park, Al Barsha 2 Pond Park, Al Tawar Centre, Muhaisnah 1 Park, Al Nahda 2 Pond Park and Hatta Centre. Confirm the current list and accepted materials before you go.",
+          "Many communities and buildings also have recycling bins or colour-coded bins for packaging. Use them only for the materials shown on the bin, and keep clothes, electronics, batteries and bulky items out: these jam sorting lines and contaminate the load. If you are unsure, our guide to [where junk goes after removal](https://www.dubaijunkcollection.com/blog/where-does-junk-go-after-removal-dubai) shows how mixed waste is sorted.",
+        ],
+        callout: {
+          type: "info",
+          title: "Check before you travel",
+          text: "Oasis locations, opening arrangements and accepted materials are updated by Dubai Municipality. Check its website, app or customer service before driving to a centre with a load of recycling.",
+        },
+      },
+      {
+        heading: "Electronics, batteries and specialist waste",
+        paragraphs: [
+          "Electronic waste goes to e-waste drop-offs, Oases that list e-waste, retailer take-back schemes and licensed e-waste recyclers, several of which operate in Dubai's industrial areas. Our guide on [where to recycle electronics in Dubai](https://www.dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai) covers devices, and our [battery recycling guide](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) covers everything from AA cells to car batteries.",
+          "Paint, solvents, chemicals, gas cylinders and fluorescent tubes need specialist handling and should never go in recycling bins. Our [hazardous waste guide](https://www.dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) explains how to store and hand them over safely.",
+        ],
+        image: blogB30Body,
+        imageAlt:
+          "Excavator and trucks sorting broken concrete and rubble into separate piles at a Dubai recycling yard",
+        imageCaption:
+          "Construction and bulky materials go to dedicated recycling and recovery facilities rather than community recycling points.",
+      },
+      {
+        heading: "Garden waste, bulky items and construction waste",
+        paragraphs: [
+          "Garden waste such as palm fronds, grass clippings and branches goes through villa green-waste collections or licensed collectors to composting and shredding facilities. Keep soil, stones and plastic out of the load. Our [garden waste guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-garden-waste-in-dubai) explains the options.",
+          "Bulky items do not go to recycling centres. Dubai Municipality offers a free bulky waste collection for eligible properties, explained in our [bulky waste guide](https://www.dubaijunkcollection.com/blog/bulky-waste-collection-dubai-municipality), and construction waste must go through a licensed collector to approved facilities, as covered in our [construction waste guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-construction-waste-dubai).",
+        ],
+      },
+      {
+        heading: "Making recycling work for a big clear-out",
+        paragraphs: [
+          "A move-out, renovation or storeroom clear-out can produce more recycling in a day than a household makes in a month. Set up boxes for paper and cardboard, plastics and cans, electronics and batteries, and donations from the start, and flatten cardboard as you go so it does not take over the apartment.",
+          "When the volume is too much for the car, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can collect sorted and mixed loads together and route recyclable materials, e-waste and donations to the right facilities. Usable items can also go to charity; see our guide to [charity shops and donation centres in Dubai](https://www.dubaijunkcollection.com/blog/charity-shops-and-donation-centres-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are recycling centres in Dubai free to use?",
+        answer:
+          "Dubai Municipality's Smart Sustainability Oases and community recycling bins are free for residents dropping off household recyclables. Specialist services, such as licensed collection of construction waste, bulky items from properties that are not eligible for the municipal service, or certified data destruction, are usually paid.",
+      },
+      {
+        question: "Can I recycle polystyrene and bubble wrap in Dubai?",
+        answer:
+          "It depends on the collection point. Polystyrene and soft plastics are not accepted by every recycling bin, and contaminated packaging is usually rejected. Check the signs at your nearest centre or bin. Clean packaging foam from a move can sometimes go back to the retailer or be offered to someone who is moving house.",
+      },
+      {
+        question: "Where do I recycle old electronics and cables?",
+        answer:
+          "Take them to an e-waste drop-off point, a Smart Sustainability Oasis that lists e-waste, or a retailer take-back scheme. Keep devices whole, wipe personal data first, and remove batteries only where the device is designed for it. Large appliances need a collection rather than a drop-off.",
+      },
+      {
+        question: "Do recycling centres accept furniture?",
+        answer:
+          "Generally not. Recycling centres are designed for sorted materials, not bulky items. Usable furniture can be donated, and unwanted furniture can go through Dubai Municipality's bulky waste service for eligible properties or a licensed collector, which sends wood, metal and other materials for recycling where possible.",
+      },
+      {
+        question: "What happens if I put the wrong things in a recycling bin?",
+        answer:
+          "Contaminated recycling, such as greasy food boxes, wet paper or bagged general waste, can make a whole load unrecyclable and send it to landfill. Electronics and batteries can damage sorting machines or cause fires. When in doubt, check the bin's signs or leave the item for the correct route.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-recycle-in-dubai",
+      "where-to-recycle-electronics-in-dubai",
+      "where-to-recycle-batteries-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a household clear-out" },
+    sources: [
+      {
+        href: "https://gulfnews.com/living-in-uae/ask-us/reduce-waste-save-money-how-to-use-dubais-free-recycling-centres-for-residents-1.1722951934455",
+        label: "Gulf News - How to use Dubai's free recycling centres",
+      },
+      {
+        href: "https://www.dm.gov.ae/dubai-municipality-designs-recyclable-materials-collection-center-using-cargo-shipping-containers/",
+        label: "Dubai Municipality - Recyclable materials collection centres",
+      },
+      {
+        href: "https://www.dm.gov.ae/help-and-support/",
+        label: "Dubai Municipality - Recycle centres and locations",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
+        label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
       },
     ],
   },

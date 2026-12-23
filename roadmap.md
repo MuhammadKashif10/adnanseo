@@ -1111,6 +1111,16 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B291 differs from B140 (UPS and backup batteries), B260 (ride-on car lead-acid batteries) and the hazardous waste guide through a battery-type routing table for alkaline, button, NiMH, lithium-ion and lead-acid cells, supermarket and municipal battery bins, whole-device e-waste routing for phones and laptops, garage take-back and local lead-acid recycling for car batteries, and safe home storage. B292 differs from the old books guide (general collections, now linking here for textbooks) and B267 (school furniture) through edition and curriculum checks, school parent swap groups and set sales, the Dubai Public Library textbook exclusion, written-in workbook recycling with personal details removed, and June-July timing.
 
+### Track 95: Donation and Recycling Hubs (Day 2 of the 30-day GSC plan, Clusters 13 & 14)
+*Builds two hub pages for the "where to donate…" and "where to recycle…" families flagged in Search Console: a charity shop and donation centre comparison, and a material-by-material recycling centre guide (planned in `keywords.md` rows 94 and 210). Same day: refreshes of `what-to-do-with-unwanted-household-items-dubai` (new "Where can you donate household items in Dubai?" answer, unverified AED fine figures removed, sources) and `where-to-donate-clothes-in-dubai` (donation box locations section, shoes, bags and luggage FAQs).*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B293** | *Charity Shops and Donation Centres in Dubai: What Each Accepts* | `charity shops dubai` | `where to donate used items dubai`, `donation box near me`, `where to donate toys dubai` | Q / L | `/services/household-junk-removal` |
+| **B294** | *Recycling Centres in Dubai: Where to Take What* | `recycling centres in dubai` | `recycling center dubai`, `e-waste recycling centres dubai`, `where to recycle in dubai` | I / L | `/services/household-junk-removal` |
+
+**Overlap check (content-rules section 16):** B293 differs from the item guides it links to (donate furniture, donate clothes, old books, school books, soft toys, unwanted household items) by listing the organisations themselves—charity boxes, charity shops, in-kind donation charities, libraries and swap groups—with what each accepts, rather than covering one item. B294 differs from `how-to-recycle-in-dubai` (habits and how recycling works), the electronics and battery guides (single streams) and `where-does-junk-go-after-removal-dubai` (what happens after collection) by mapping every household material to its drop-off or collection route, including bulky, garden, construction and hazardous waste.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1204,3 +1214,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 89. **Batch 89 (Articles B286–B287):** Household Doors & Shopfront Signboards — **100% Completed (2/2 Live)**.
 90. **Batch 90 (Articles B288–B290):** Villa Outdoor Kitchens, Personal-Care Electricals & Commercial Laundries — **100% Completed (3/3 Live)**.
 91. **Batch 91 (Articles B291–B292):** Battery Recycling & School Books (30-day plan, Day 1) — **100% Completed (2/2 Live)**.
+92. **Batch 92 (Articles B293–B294):** Donation and Recycling Hubs (30-day plan, Day 2) — **100% Completed (2/2 Live)**.

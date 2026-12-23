@@ -179,7 +179,7 @@
 | 91 | e-waste recycling dubai | C | New Service Page (`/services/e-waste-disposal`) |
 | 92 | where to recycle electronics in dubai | Q | Blog Article |
 | 93 | how to dispose of old laptop dubai | Q | Blog Article |
-| 94 | e-waste recycling centres dubai | I | Blog Article |
+| 94 | e-waste recycling centres dubai | I | Blog Article (`/blog/recycling-centres-in-dubai`) |
 | 95 | is it illegal to throw electronics in the bin dubai | Q | Blog Article |
 | 96 | data safe electronics disposal dubai | I | Blog Article |
 | 301 | how to dispose of old tv in dubai | Q | Blog Article |
@@ -377,7 +377,7 @@
 | 199 | where to donate furniture in dubai | Q | Blog Article |
 | 200 | furniture donation pickup dubai | C | Blog Article |
 | 201 | charities that collect furniture dubai | I | Blog Article |
-| 202 | where to donate used items dubai | Q | Blog Article |
+| 202 | where to donate used items dubai | Q | Blog Article (`/blog/charity-shops-and-donation-centres-dubai`) |
 | 203 | free vs paid junk removal dubai | I | Blog Article |
 | 303 | where to donate clothes in dubai | Q | Blog Article |
 | 304 | clothes donation bins dubai | L | Blog Article |
@@ -397,7 +397,7 @@
 | 207 | bulky waste collection dubai municipality | I | Blog Article |
 | 208 | dubai municipality junk removal | I | Blog Article |
 | 209 | how to recycle in dubai | Q | Blog Article |
-| 210 | recycling centres in dubai | I | Blog Article |
+| 210 | recycling centres in dubai | I | Blog Article (`/blog/recycling-centres-in-dubai`) |
 | 211 | what can you recycle in dubai | Q | Blog Article |
 | 212 | eco friendly junk disposal dubai | I | Blog Article |
 | 213 | landfill vs recycling dubai | I | Blog Article |
@@ -1037,3 +1037,12 @@
 | :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
 | 533 | where to recycle batteries in dubai                       | Q / L  | Blog Article (`/blog/where-to-recycle-batteries-in-dubai`)                       |
 | 534 | old school books donation in dubai                        |   Q    | Blog Article (`/blog/what-to-do-with-old-school-books-dubai`)                    |
+
+### New question-intent blog targets (Batch 92 — 30-day plan, Day 2)
+
+Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 535 | charity shops dubai                                       | Q / L  | Blog Article (`/blog/charity-shops-and-donation-centres-dubai`)                  |
+| 536 | recycling center dubai                                    | I / L  | Blog Article (`/blog/recycling-centres-in-dubai`)                                |
