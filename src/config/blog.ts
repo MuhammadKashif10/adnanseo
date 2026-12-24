@@ -7657,7 +7657,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The equipment that leaves before you need it",
         paragraphs: [
-          "Here is the mistake that turns a three-day clearance into a week. The forklift, the pallet trucks, the scissor lift and the spanner sets are the valuable, easily moved assets, so they get sold, returned to the lease company or sent ahead to the new unit first. The racking then has to come down by hand, at height, with no way to move a tonne of steel across the slab.",
+          "Here is the mistake that turns a three-day clearance into a week. The forklift, the pallet trucks, the scissor lift and the spanner sets are the valuable, easily moved assets, so they get sold, returned to the lease company or sent ahead to the new unit first. The racking then has to come down by hand, at height, with no way to move a tonne of steel across the slab. When those machines are finally released, our guide on [disposing of pallet jacks and forklifts](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai) covers hire returns, batteries and resale.",
           "Hold one forklift and a licensed operator until the last beam is on the truck. The same applies to power. If the utility account is closed the week before, you are stripping a high-bay unit with no lighting, no power for grinders and no air-conditioning in the office, working to whatever daylight comes through the open shutter. Time the disconnection after the clearance, not before it.",
         ],
       },
@@ -16082,7 +16082,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an electric scooter in Dubai?",
         paragraphs: [
           "To dispose of an electric scooter in Dubai, switch it off, unplug the charger, inspect the battery for swelling, heat or leakage, and keep the pack sealed inside the frame. Bundle the charger, fold the unit safely and arrange electronics reuse or recycling rather than putting it in a building bin.",
-          "A scooter looks like light sports equipment, but its lithium-ion battery changes how it must be stored and moved. Damage to the pack can lead to heat or fire, so the sensible decision is made before the scooter reaches a corridor, lift or vehicle, not at the kerb.",
+          "A scooter looks like light sports equipment, but its lithium-ion battery changes how it must be stored and moved. Damage to the pack can lead to heat or fire, so the sensible decision is made before the scooter reaches a corridor, lift or vehicle, not at the kerb. Self-balancing boards carry the same battery risk; see our guide on [how to dispose of a hoverboard](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-hoverboard-in-dubai).",
         ],
       },
       {
@@ -25007,7 +25007,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of a garden fountain in Dubai?",
         paragraphs: [
           "To dispose of a garden fountain in Dubai, switch off its power, drain the basin and take out the pump. Sell or give away a fountain in good condition. Otherwise lift it apart tier by tier and send the pump to e-waste, resin to bulky waste and concrete or stone to an inert-waste route.",
-          "Fountains are common in villa gardens and courtyards, from small resin bowls on a patio to three-tier cast-stone pieces set on a plinth in the middle of a lawn. Many were installed by a previous owner, and the question usually comes up when the pump has failed, a landscaping redesign leaves no room for one, or a new tenant does not want to maintain it through the summer.",
+          "Fountains are common in villa gardens and courtyards, from small resin bowls on a patio to three-tier cast-stone pieces set on a plinth in the middle of a lawn. Many were installed by a previous owner, and the question usually comes up when the pump has failed, a landscaping redesign leaves no room for one, or a new tenant does not want to maintain it through the summer. If the water feature is a pond with fish and a liner, see our guide on [disposing of a garden pond](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-pond-in-dubai).",
         ],
       },
       {
@@ -25920,7 +25920,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Separating motors, electronics and fibreglass shells",
         paragraphs: [
           "Once the hardware is out on the patio, sort it into three streams. Cast-iron or bronze-impeller pump motors contain heavy copper windings and aluminium end bells that scrap metal yards in Al Quoz accept readily. Salt-chlorinator power packs, digital timers, ORP/pH dosing controllers and UV ballast boxes must go into certified e-waste rather than general bins.",
-          "Cracked fibreglass filter tanks cannot be melted down in standard municipal plastic bins and are too bulky for villa wheelie bins. If you are clearing an old pump room alongside a [hot tub](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-hot-tub-in-dubai) or a [garden fountain](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-fountain-in-dubai), our [villa garden and outdoor clearance team](https://dubaijunkcollection.com/services/garden-waste-removal) can haul the emptied vessel, bagged sand and sorted motors in one trip across [Arabian Ranches](https://dubaijunkcollection.com/service-areas/arabian-ranches) and all Dubai villa communities.",
+          "Cracked fibreglass filter tanks cannot be melted down in standard municipal plastic bins and are too bulky for villa wheelie bins. If you are clearing an old pump room alongside a [hot tub](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-hot-tub-in-dubai) or a [garden fountain](https://dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-fountain-in-dubai), our [villa garden and outdoor clearance team](https://dubaijunkcollection.com/services/garden-waste-removal) can haul the emptied vessel, bagged sand and sorted motors in one trip across [Arabian Ranches](https://dubaijunkcollection.com/service-areas/arabian-ranches) and all Dubai villa communities. Smaller pumps and UV filters from a koi or ornamental pond follow the same e-waste route, as explained in our [garden pond guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-pond-in-dubai).",
         ],
       },
     ],
@@ -27361,7 +27361,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Clearing a pallet backlog",
         paragraphs: [
-          "If pallets have built up behind a shop, in a loading bay or across a warehouse, clear them in one planned job: pooled pallets returned first, saleable pallets sold, and the rest loaded for timber recycling. For warehouses closing or relocating, our [warehouse clearance guide](https://dubaijunkcollection.com/blog/how-to-clear-a-warehouse-in-dubai) covers the wider process.",
+          "If pallets have built up behind a shop, in a loading bay or across a warehouse, clear them in one planned job: pooled pallets returned first, saleable pallets sold, and the rest loaded for timber recycling. For warehouses closing or relocating, our [warehouse clearance guide](https://dubaijunkcollection.com/blog/how-to-clear-a-warehouse-in-dubai) covers the wider process. For the pallet jacks and forklifts themselves, see our guide on [disposing of pallet jacks and forklifts](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai).",
           "Our [warehouse and commercial clearance team](https://dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can collect broken and surplus pallets along with packaging, racking and other commercial waste, across [Dubai Investment Park](https://dubaijunkcollection.com/service-areas/dubai-investment-park) and all Dubai industrial and business areas. Send a photo and rough count on WhatsApp for a fixed quote.",
         ],
       },
@@ -29535,7 +29535,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Phone, laptop and power-tool lithium batteries",
         paragraphs: [
-          "Lithium-ion batteries in phones, tablets, laptops, power banks, cordless tools and e-scooters store a lot of energy in a small space. For phones and laptops with built-in batteries, recycle the whole device as e-waste rather than trying to remove the battery; prising open a sealed case is the most common way people damage a cell. Wipe your data first, as described in our [old mobile phones guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-mobile-phones-in-dubai).",
+          "Lithium-ion batteries in phones, tablets, laptops, power banks, cordless tools and e-scooters store a lot of energy in a small space. For phones and laptops with built-in batteries, recycle the whole device as e-waste rather than trying to remove the battery; prising open a sealed case is the most common way people damage a cell. Wipe your data first, as described in our [old mobile phones guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-mobile-phones-in-dubai). Hoverboards are covered in our [hoverboard disposal guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-hoverboard-in-dubai).",
           "Removable packs from cordless tools, cameras and e-bikes can be taken to an e-waste drop-off, and some retailers accept old packs when you buy a replacement. Any battery that is swollen, cracked, leaking or hot should not be charged again. Put it in a metal or ceramic container, or on a non-flammable surface outdoors in the shade, away from anything that can burn, and hand it in as soon as possible.",
         ],
         image: blogB61Body,
@@ -30023,6 +30023,394 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
         label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-garden-pond-in-dubai",
+    title: "How to Dispose of a Garden Pond in Dubai: Fish, Liners, Pumps and Filling the Hole",
+    excerpt:
+      "Rehome fish and plants first, drain the water onto the garden rather than into drains, lift the liner or preformed shell, recycle pumps and UV filters as e-waste, and backfill the hole safely.",
+    category: "Villa & Garden",
+    coverImage: blogB17Body,
+    coverImageAlt:
+      "Uniformed crew moving outdoor items across a shaded villa patio beside a pergola and swimming pool in Dubai",
+    publishedAt: "2026-12-24",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Garden Pond Removal", "Koi Pond", "Pond Liner", "Villa Garden"],
+    seoTitle: "How to Dispose of a Garden Pond in Dubai | Villa Guide",
+    seoDescription:
+      "How to dispose of a garden pond in Dubai: rehoming fish, draining safely, removing liners and preformed ponds, recycling pumps and filling in the hole.",
+    keyTakeaways: [
+      "Rehome fish and aquatic plants before draining; never release pond fish into lakes, canals or the sea.",
+      "Drain pond water onto lawns and beds or pump it away gradually, not into storm drains or onto the street.",
+      "Pumps, UV clarifiers and filter controllers are e-waste, while flexible liners and preformed shells go to licensed disposal.",
+      "In a rented villa or managed community, check with the landlord or community before removing a pond or changing the garden levels.",
+      "Backfill the hole in compacted layers so the ground does not sink after the first irrigation cycles.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a garden pond in Dubai?",
+        paragraphs: [
+          "To dispose of a garden pond in Dubai, rehome the fish and plants first, then switch off the pump and drain the water onto lawns or beds rather than into drains. Lift out the liner or preformed shell, send pumps and UV filters to e-waste recycling, and backfill the hole in compacted layers.",
+          "Ornamental ponds and koi ponds are a feature of many older villa gardens in communities such as Emirates Hills, The Springs, Jumeirah and Al Barsha. They are often removed because the pump has failed, algae and evaporation have become hard to manage in summer, a family with small children wants the area made safe, or the owner is redesigning the garden with paving or artificial grass.",
+        ],
+      },
+      {
+        heading: "Rehome fish and plants before anything else",
+        paragraphs: [
+          "Koi and goldfish can live for many years and are usually easy to rehome. Offer them to aquarium and pond shops, koi keepers, friends with ponds, or community groups for fish keepers. Move them in clean containers or oxygenated bags, early in the morning, and keep them out of direct sun during transport.",
+          "Never release pond fish into community lakes, canals, the Creek or the sea. Ornamental fish can carry disease and disrupt local wildlife, and they rarely survive. Water lilies and marginal plants can be offered with the fish or added to green waste once separated from their plastic baskets and gravel.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Ponds are a drowning risk while half-empty",
+          text: "A partly drained pond with steep, slippery sides is especially dangerous for young children and pets. Keep it covered or fenced off until it is fully drained and filled.",
+        },
+      },
+      {
+        heading: "Draining the water safely",
+        paragraphs: [
+          "Switch off and unplug the pump and any UV clarifier before you start, and isolate the outdoor circuit if the equipment is hard-wired. Use the pond pump or a submersible drainage pump to move the water gradually onto lawns, palms and planting beds, which will welcome it. Untreated pond water should not be pumped into storm drains, the street or a neighbour's plot.",
+          "If the pond was treated with algae or parasite chemicals recently, spread the water widely over soil rather than concentrating it in one bed. Remove the last layer of sludge with buckets; it is rich in nutrients and can be mixed into beds in small amounts or bagged as green waste.",
+        ],
+      },
+      {
+        heading: "Removing liners, preformed ponds and concrete ponds",
+        paragraphs: [
+          "Most garden ponds are one of three types. Flexible liners in PVC, rubber or polythene sit on an underlay in a dug hole and can be cut into manageable strips once the pond is empty. Preformed ponds are rigid fibreglass or plastic shells that lift out in one piece once the soil around the rim is loosened. Concrete or block ponds are built in place and have to be broken out or filled.",
+          "Gravel, rocks and edging stones can be washed and reused in the garden or bagged as inert material. Lift heavy edging stones with two people and keep them away from irrigation lines and garden lighting cables, which often run close to the pond edge.",
+        ],
+        table: {
+          caption: "Garden pond types and how each part is cleared",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Flexible liner and underlay", "PVC, EPDM rubber or polythene sheet", "Cut into strips, folded and sent to licensed disposal"],
+            ["Preformed pond shell", "Fibreglass or rigid plastic", "Reuse if uncracked; otherwise licensed disposal"],
+            ["Concrete or block pond", "Concrete, block, render", "Broken out as inert rubble or filled in place"],
+            ["Pump, UV clarifier, controller", "Motor, electronics, cables", "E-waste recycling"],
+            ["Filter boxes and pipework", "Plastic housings, foam media, hoses", "Clean plastics recycled where accepted; media to general waste"],
+            ["Rocks, gravel and edging", "Stone, pebbles, pavers", "Reuse in the garden or inert waste"],
+          ],
+        },
+      },
+      {
+        heading: "Pumps, filters and electrical equipment",
+        paragraphs: [
+          "Pond pumps, UV clarifiers, aerators, filter controllers and outdoor lighting around the pond contain motors and electronics. Once disconnected, they belong in e-waste recycling rather than general waste. Working pumps and filters from good brands can be sold to other pond keepers or offered with the fish.",
+          "If the pond is linked to a waterfall or fountain, see our guide on [disposing of a garden fountain](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-garden-fountain-in-dubai), and for larger pumps in a villa pump room, our [pool pump and sand filter guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai).",
+        ],
+        image: blogB228Body,
+        imageAlt:
+          "Disconnected water pump motor and coiled hoses arranged on a paved villa patio for collection",
+        imageCaption:
+          "Pumps, hoses and filters are drained, disconnected and kept apart from the liner so the electrical parts can be recycled.",
+      },
+      {
+        heading: "Filling the hole and clearing the waste",
+        paragraphs: [
+          "Backfill the empty hole in layers, compacting each one, so the ground does not sink after irrigation. Use clean soil, sand or crushed inert material lower down and topsoil or sweet soil at the surface if you are planting. If paving or artificial grass is going over the area, your installer will advise the depth and base they need. Check with the landlord or community before changing garden levels in a rented or managed villa.",
+          "Our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can carry out cut liners, preformed shells, rubble, plants and disconnected pumps, keeping green waste, inert material and e-waste separate, across [Emirates Hills](https://www.dubaijunkcollection.com/service-areas/emirates-hills) and all villa communities. For spare soil afterwards, see our [garden soil guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-garden-soil-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I turn an old pond into a planter or wildlife area instead?",
+        answer:
+          "Often, yes. A sound preformed or concrete pond can be filled with soil and planted, or converted into a bog garden or sunken seating area. Drill drainage holes in the base first so the planter does not become waterlogged and breed mosquitoes. Leave cracked liners out, as they hold water in the wrong places.",
+      },
+      {
+        question: "Will a pond attract mosquitoes once the pump stops?",
+        answer:
+          "Yes. Still water in Dubai's heat can breed mosquitoes within days. If the pump has failed and you are not ready to remove the pond, drain it or keep water moving. Once removed, make sure no hollows, buckets or planters are left holding water from irrigation.",
+      },
+      {
+        question: "How long does it take to remove a typical garden pond?",
+        answer:
+          "Draining depends on the pond's size and the pump, so many owners drain it over a day or two. Once empty, lifting a liner or preformed shell and backfilling usually takes a small crew a few hours to a day. Concrete ponds take longer because they have to be broken out.",
+      },
+      {
+        question: "What should I do with fish if nobody will take them?",
+        answer:
+          "Ask aquarium and pond shops, koi clubs and online fish-keeping groups, and allow a couple of weeks for replies. Some shops accept fish for rehoming. Do not release them into lakes, canals or the sea. A veterinarian with fish experience can advise if a fish is sick and cannot be rehomed.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-garden-fountain-in-dubai",
+      "how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai",
+      "how-to-dispose-of-garden-soil-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-hoverboard-in-dubai",
+    title: "How to Dispose of a Hoverboard in Dubai: Lithium Batteries, Resale and Safe Recycling",
+    excerpt:
+      "Stop charging a damaged hoverboard, store it away from heat, sell or pass on working boards with their chargers, and take broken ones whole to e-waste or battery recycling.",
+    category: "Eco & Recycling",
+    coverImage: blogB45Cover,
+    coverImageAlt:
+      "Man at a home desk with phones, a laptop and small electronics laid out and boxed for recycling",
+    publishedAt: "2026-12-24",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Hoverboard Disposal", "Lithium Batteries", "E-Waste", "Kids' Electronics"],
+    seoTitle: "How to Dispose of a Hoverboard in Dubai | Safety Guide",
+    seoDescription:
+      "How to dispose of a hoverboard in Dubai: handling lithium batteries safely, selling working boards, recycling broken ones as e-waste and dealing with swelling.",
+    keyTakeaways: [
+      "Hoverboards contain a large lithium-ion battery pack, so they must never go in household bins or bulky waste.",
+      "Do not open the casing to remove the battery; take the whole board to e-waste or battery collection.",
+      "A board that is swollen, cracked, hot or smells of burning should not be charged again and must be kept away from anything flammable.",
+      "Working boards with their original charger sell or pass on easily, especially to families with younger children.",
+      "Store boards you are keeping indoors, out of the summer heat, at partial charge.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a hoverboard in Dubai?",
+        paragraphs: [
+          "To dispose of a hoverboard in Dubai, stop using and charging it if it is damaged, store it indoors away from heat, and take the whole board to an e-waste or battery collection point. Sell or pass on working boards with their original charger, and never put a hoverboard in household bins or bulky waste.",
+          "Self-balancing hoverboards are a common birthday and holiday gift in Dubai, and many families end up with one or two that have been outgrown, damaged or replaced by an e-scooter. They look like toys, but inside each one is a lithium-ion battery pack large enough to cause a serious fire if it is crushed, punctured or overheated.",
+        ],
+      },
+      {
+        heading: "Why hoverboards need careful handling",
+        paragraphs: [
+          "A hoverboard's battery sits inside the plastic casing between the two wheels. If the board has been dropped, ridden through water, left in a hot car or charged with an incompatible charger, the cells can be damaged without visible signs. Damaged lithium cells can overheat and catch fire, sometimes hours after charging.",
+          "That is why hoverboards must stay out of household bins, compactor chutes and bulky waste collections, where they can be crushed. Dubai Municipality treats batteries as a separate waste stream, and the safest route for a whole board is e-waste or battery collection.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Signs a hoverboard battery is unsafe",
+          text: "Stop using and charging the board if the casing bulges, cracks or feels hot, if you smell burning or chemicals, or if it hisses, crackles or will not hold a charge. Move it outdoors to a shaded, non-flammable surface away from the house and anything that can burn.",
+        },
+      },
+      {
+        heading: "Selling or passing on a working hoverboard",
+        paragraphs: [
+          "A hoverboard that rides normally, charges fully and has no damage to the casing can be sold or given away. Include the original charger, mention the brand, wheel size and battery range, and say if it has an attachment such as a hoverkart seat. Buyers are cautious about cheap, unbranded boards, so photos of the safety markings on the base help.",
+          "Charge the board before handing it over and reset any app connection or Bluetooth speaker pairing. Remind the new owner to use the original charger and to supervise young riders with a helmet and pads.",
+        ],
+      },
+      {
+        heading: "Recycling a broken hoverboard",
+        paragraphs: [
+          "Broken boards go to e-waste recycling as a whole unit. Do not unscrew the casing to remove the battery, cut wires or try to repair the cells; that is how most battery accidents during disposal happen. Tape over the charging port, keep the board upright in a box, and take it with the charger to an e-waste drop-off, a Dubai Municipality recycling point that accepts e-waste, or a retailer take-back scheme.",
+          "Our guide on [where to recycle batteries in Dubai](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) lists battery and e-waste drop-off routes, and our [recycling centres guide](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) shows which materials each kind of centre takes.",
+        ],
+        image: blogB207Body,
+        imageAlt:
+          "Gloved hands coiling the cable of a small appliance beside a crate marked for electrical recycling",
+        imageCaption:
+          "Hoverboards and their chargers are handed in whole at e-waste points so the battery is never opened at home.",
+        table: {
+          caption: "What to do with a hoverboard by condition",
+          headers: ["Condition", "What it means", "Best route"],
+          rows: [
+            ["Works normally, casing intact", "Safe to reuse", "Sell or pass on with the original charger"],
+            ["Won't charge, no damage", "Battery or board fault", "Repair by a specialist, or e-waste recycling as a whole unit"],
+            ["Cracked casing, no swelling", "Physical damage risk", "Stop using; e-waste recycling as a whole unit"],
+            ["Swollen, hot or smelling of burning", "Damaged lithium cells", "Isolate outdoors; hand to e-waste or battery collection promptly"],
+            ["Water damage", "Possible internal corrosion", "Do not charge; e-waste recycling"],
+          ],
+        },
+      },
+      {
+        heading: "Storing hoverboards you are keeping",
+        paragraphs: [
+          "Keep hoverboards indoors in an air-conditioned room, not on a balcony, in a car or in a hot storeroom or garage, where summer temperatures can damage the battery. For long storage, leave the battery partly charged and top it up every few months rather than leaving it fully charged or completely flat.",
+          "Charge only with the original charger, on a hard surface, while someone is at home, and unplug it once charging is complete. Never charge a hoverboard overnight in a bedroom or near an escape route.",
+        ],
+      },
+      {
+        heading: "Clearing hoverboards with other toys and electronics",
+        paragraphs: [
+          "Hoverboards often come out during a playroom or garage clear-out along with e-scooters, ride-on cars and other battery toys. Keep all battery-powered items in a separate box from the general load. Our guides on [electric scooter disposal](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-electric-scooter-in-dubai) and [kids' ride-on cars](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-kids-ride-on-car-in-dubai) cover those items.",
+          "Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can collect intact boards, chargers and other electricals with the rest of a clear-out and route them to e-waste recycling, anywhere from [Dubai Marina](https://www.dubaijunkcollection.com/service-areas/dubai-marina) to the villa communities. Swollen or damaged boards should go to a battery or e-waste collection point instead.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I throw a hoverboard away with bulky waste?",
+        answer:
+          "No. Hoverboards contain lithium-ion batteries that can catch fire if crushed in a collection truck or compactor. Keep them out of household bins, chutes and bulky waste collections, and take the whole board to an e-waste or battery collection point instead.",
+      },
+      {
+        question: "Is it worth replacing a hoverboard battery?",
+        answer:
+          "Sometimes, for branded boards with available replacement packs fitted by a repair shop. For cheap, unbranded boards, a new battery can cost close to the price of a new board, and poor-quality packs are a fire risk. If the board is otherwise worn, recycling it is usually the safer choice.",
+      },
+      {
+        question: "Can hoverboards be donated to charities?",
+        answer:
+          "Rarely. Many charities do not accept battery-powered ride-on items because of safety concerns. Passing a working board directly to a family you know, with its charger and safety equipment, is usually easier than donating it to an organisation.",
+      },
+      {
+        question: "What should I do if a hoverboard starts smoking while charging?",
+        answer:
+          "Unplug the charger only if it is safe to do so, leave the area, close the door and call the emergency services. Do not try to move a burning board or put it out with water. Once the area is safe, the damaged board must be handled as hazardous battery waste.",
+      },
+      {
+        question: "Can I take a hoverboard on a flight when moving abroad?",
+        answer:
+          "Usually not. Most airlines do not allow hoverboards in checked or cabin baggage because of the size of their lithium batteries. If you are relocating, sell or recycle the board before you leave rather than packing it in your shipment, and check your shipping company's rules on battery-powered items.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-electric-scooter-in-dubai",
+      "where-to-recycle-batteries-in-dubai",
+      "how-to-dispose-of-a-kids-ride-on-car-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household collection" },
+    sources: [
+      {
+        href: "https://dmpmedia.dm.gov.ae/uploads/2026/06/5-Battery-Recyling.pdf",
+        label: "Dubai Municipality - Technical guidelines on battery recycling",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai",
+    title: "How to Dispose of Pallet Jacks and Forklifts in Dubai: Hire Returns, Batteries and Resale",
+    excerpt:
+      "Return rented and leased trucks first, sell working pallet jacks, stackers and forklifts to dealers, handle traction batteries and LPG cylinders separately, and scrap what cannot be reused.",
+    category: "Commercial & Office",
+    coverImage: warehouseImg,
+    coverImageAlt:
+      "Dubai warehouse interior with racking, stacks of wooden pallets and a worker moving goods on a pallet truck",
+    publishedAt: "2026-12-24",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Forklift Disposal", "Pallet Jacks", "Warehouse Equipment", "Commercial Clearance"],
+    seoTitle: "How to Dispose of Pallet Jacks & Forklifts in Dubai | Guide",
+    seoDescription:
+      "How to dispose of pallet jacks and forklifts in Dubai: returning hired trucks, selling to dealers, traction battery and LPG cylinder handling, and scrap.",
+    keyTakeaways: [
+      "Many forklifts and electric pallet trucks in Dubai are rented or leased, so check contracts and return them to the supplier before anything else.",
+      "Working material-handling equipment has a strong resale market among dealers and other warehouses, even when it is several years old.",
+      "Traction batteries are heavy lead-acid or lithium packs that need specialist handling and recycling; LPG cylinders go back to the gas supplier.",
+      "Manual pallet jacks are mostly steel with a small hydraulic unit, so broken ones are scrapped once leaking oil is contained.",
+      "Keep at least one working forklift or pallet truck on site until the last heavy items are loaded.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of pallet jacks and forklifts in Dubai?",
+        paragraphs: [
+          "To dispose of pallet jacks and forklifts in Dubai, return rented or leased trucks to the supplier first, then sell working equipment to material-handling dealers or other businesses. Have traction batteries handled by a battery specialist, return LPG cylinders to the gas supplier, contain any hydraulic oil leaks, and scrap broken steel frames.",
+          "Warehouses in Al Quoz, Dubai Investment Park, Jebel Ali and Dubai Industrial City rely on manual pallet jacks, electric pallet trucks, stackers and counterbalance forklifts. When a business closes, downsizes, moves to a new unit or upgrades its fleet, these machines are among the heaviest and most valuable items to deal with, and some of the most hazardous if handled carelessly.",
+        ],
+      },
+      {
+        heading: "Check hire and lease agreements first",
+        paragraphs: [
+          "Forklifts and powered pallet trucks are frequently rented on short-term hire or long-term lease, often with servicing included. These belong to the supplier and must be returned under the contract, usually with an inspection for damage and missing parts. Check asset registers and supplier invoices before advertising any machine for sale.",
+          "Owned equipment can be sold, but make sure any finance has been settled and that the machine's paperwork, service records and keys are together. Buyers pay more for trucks with documented servicing and recent inspections.",
+        ],
+      },
+      {
+        heading: "Selling working equipment",
+        paragraphs: [
+          "There is a steady second-hand market in Dubai and across the UAE for material-handling equipment. Dealers buy, refurbish and resell forklifts and powered pallet trucks, and other warehouses and logistics firms often look for good used machines. List the make, model, year, operating hours, lift capacity, mast height, fuel or battery type and service history.",
+          "Manual pallet jacks, hand trucks, platform trolleys and stackers in working order are easy to sell or pass on to small businesses, shops and workshops. Selling the fleet as one lot to a dealer is usually quickest when you have a deadline.",
+        ],
+        table: {
+          caption: "Material-handling equipment and the usual disposal route",
+          headers: ["Equipment", "Main hazards", "Best route"],
+          rows: [
+            ["Manual pallet jack", "Hydraulic oil leaks, heavy steel", "Sell or pass on; scrap steel if broken"],
+            ["Electric pallet truck or stacker", "Traction battery, electronics", "Return if hired; sell to dealer; battery to specialist recycling"],
+            ["Electric counterbalance forklift", "Large traction battery, hydraulic oil", "Return if leased; sell to dealer; battery recycled separately"],
+            ["LPG forklift", "Gas cylinder, engine fluids", "Return cylinder to gas supplier; sell or scrap truck"],
+            ["Diesel forklift", "Fuel, engine oil, coolant", "Sell to dealer; fluids drained by a workshop before scrap"],
+            ["Chargers and spare batteries", "Electrical and battery hazards", "Sell with trucks or recycle as e-waste and batteries"],
+          ],
+        },
+      },
+      {
+        heading: "Traction batteries, LPG cylinders and fluids",
+        paragraphs: [
+          "Electric forklifts and pallet trucks run on traction batteries that weigh hundreds of kilograms and contain lead and sulphuric acid, or lithium-ion cells in newer models. Never tip, drop or puncture them, and never try to drain a lead-acid battery. Have the supplier or a battery specialist remove and collect them; lead-acid batteries can now be recycled locally at a dedicated plant in Dubai Industrial City.",
+          "LPG forklift cylinders belong to the gas supplier and must be returned to them, never placed in a scrap or waste load. Diesel trucks should have fuel, oil and coolant drained by a workshop before scrapping. Our guides to [gas cylinders](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-gas-cylinders-in-dubai) and [battery recycling](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) cover these hazards in more detail.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Only trained operators should move forklifts",
+          text: "Driving or towing a forklift to a loading bay should be done by a trained, authorised operator. Lower the forks fully, apply the parking brake and remove the key whenever a truck is left unattended during a clear-out.",
+        },
+      },
+      {
+        heading: "Scrapping broken pallet jacks and trucks",
+        paragraphs: [
+          "Pallet jacks and forklift frames are mostly steel, with hydraulic cylinders, wheels, chains and some electronics. Once batteries, cylinders and fluids have been removed, broken machines can go to scrap metal recycling. Contain hydraulic oil leaks with trays and absorbent pads so oil does not stain the warehouse floor or leak in the vehicle.",
+          "Polyurethane and nylon wheels, seats and plastic covers are separated where possible. Electronic controllers, displays and chargers go to e-waste recycling.",
+        ],
+        image: blogB98Cover,
+        imageAlt:
+          "Crew in hard hats moving equipment on pallets across a Dubai recycling warehouse floor",
+        imageCaption:
+          "Heavy equipment is moved on pallets and sorted so steel, batteries and electronics each go to the right recycler.",
+      },
+      {
+        heading: "Planning around a warehouse clear-out",
+        paragraphs: [
+          "Material-handling equipment is usually the last thing to leave a warehouse, because it is needed to load everything else. Keep one forklift and one pallet truck, with an operator, until the racking, pallets and heavy stock are gone, then return or sell them last. Our [warehouse clearance guide](https://www.dubaijunkcollection.com/blog/how-to-clear-a-warehouse-in-dubai) explains how to sequence the whole job, and our guide to [wooden pallets](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-wooden-pallets-in-dubai) covers the pallet backlog.",
+          "Our [commercial and warehouse clearance team](https://www.dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can remove manual pallet jacks, trolleys, broken equipment, racking and packaging, keeping batteries and fluids separate for specialist handling, across [Dubai Investment Park](https://www.dubaijunkcollection.com/service-areas/dubai-investment-park) and all Dubai industrial areas. Send an equipment list and photos on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are old forklifts worth anything in Dubai?",
+        answer:
+          "Often, yes. Even older forklifts and powered pallet trucks have value to dealers who refurbish them, and the steel has scrap value when they cannot be repaired. Machines with documented servicing, working batteries and reasonable operating hours fetch the best prices. Get quotes from more than one dealer before selling.",
+      },
+      {
+        question: "Can I put a broken pallet jack in a skip?",
+        answer:
+          "It is better not to. A pallet jack is heavy steel with hydraulic oil inside, so it belongs in scrap metal recycling once leaks are contained. Scrap dealers often collect steel items for free or pay for them, which is better than paying to put a pallet jack in a skip.",
+      },
+      {
+        question: "Who removes forklift batteries?",
+        answer:
+          "The equipment supplier, a battery specialist or a licensed battery recycler should remove and collect traction batteries. They are too heavy and hazardous to lift by hand, and lead-acid batteries contain acid. Arrange collection before the truck is sold or scrapped, unless the buyer is taking the truck with the battery.",
+      },
+      {
+        question: "What happens to hire trucks that are damaged when returned?",
+        answer:
+          "Hire companies usually inspect returned trucks and charge for damage beyond normal wear, according to the contract. Photograph each truck before return, report faults during the hire, and return all keys, chargers and attachments. Check your agreement for the return conditions and notice period.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-clear-a-warehouse-in-dubai",
+      "how-to-dispose-of-wooden-pallets-in-dubai",
+      "where-to-recycle-batteries-in-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book warehouse clearance" },
+    sources: [
+      {
+        href: "https://www.mediaoffice.ae/en/news/2024/february/07-02/uae-first-integrated-battery",
+        label: "Dubai Media Office - UAE's first integrated battery recycling plant opens in Dubai Industrial City",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
       },
     ],
   },

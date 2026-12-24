@@ -1121,6 +1121,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B293 differs from the item guides it links to (donate furniture, donate clothes, old books, school books, soft toys, unwanted household items) by listing the organisations themselves—charity boxes, charity shops, in-kind donation charities, libraries and swap groups—with what each accepts, rather than covering one item. B294 differs from `how-to-recycle-in-dubai` (habits and how recycling works), the electronics and battery guides (single streams) and `where-does-junk-go-after-removal-dubai` (what happens after collection) by mapping every household material to its drop-off or collection route, including bulky, garden, construction and hazardous waste.
 
+### Track 96: Villa Ponds, Self-Balancing Boards & Warehouse Material Handling (Clusters 7, 5 & 9)
+*Continues the villa, e-waste and warehouse item sequence outside the 30-day plan's scheduled topics, written to the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in): fish rehoming, safe draining and liner removal on garden ponds; whole-unit lithium battery recycling and swelling checks on hoverboards; and hire returns, traction batteries, LPG cylinders and dealer resale on pallet jacks and forklifts.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B295** | *How to Dispose of a Garden Pond in Dubai: Fish, Liners, Pumps and Filling the Hole* | `how to dispose of a garden pond in dubai` | `koi pond removal dubai`, `pond liner disposal dubai`, `fill in garden pond dubai` | Q | `/services/garden-waste-removal` |
+| **B296** | *How to Dispose of a Hoverboard in Dubai: Lithium Batteries, Resale and Safe Recycling* | `how to dispose of a hoverboard in dubai` | `hoverboard recycling dubai`, `swollen hoverboard battery`, `sell used hoverboard dubai` | Q | `/services/household-junk-removal` |
+| **B297** | *How to Dispose of Pallet Jacks and Forklifts in Dubai: Hire Returns, Batteries and Resale* | `how to dispose of a forklift in dubai` | `sell used forklift dubai`, `pallet jack disposal dubai`, `forklift battery recycling dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B295 differs from B247 (garden fountains), B256 (pool pumps) and B268 (garden soil) through fish and aquatic plant rehoming, the ban on releasing ornamental fish, draining onto planting rather than storm drains, flexible liner versus preformed versus concrete pond removal, mosquito risk and layered backfilling. B296 differs from the electric scooter guide, B260 (ride-on cars) and B291 (batteries) through self-balancing board battery placement, swelling and water-damage checks, whole-unit recycling without opening the casing, hoverkart attachments, charging and storage rules. B297 differs from the warehouse clearance guide, B270 (wooden pallets) and B284 (gas cylinders) through rented and leased truck returns, dealer resale data (hours, capacity, mast), traction battery removal by specialists, LPG forklift cylinder returns, diesel fluid draining and hydraulic oil containment when scrapping pallet jacks.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1215,3 +1226,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 90. **Batch 90 (Articles B288–B290):** Villa Outdoor Kitchens, Personal-Care Electricals & Commercial Laundries — **100% Completed (3/3 Live)**.
 91. **Batch 91 (Articles B291–B292):** Battery Recycling & School Books (30-day plan, Day 1) — **100% Completed (2/2 Live)**.
 92. **Batch 92 (Articles B293–B294):** Donation and Recycling Hubs (30-day plan, Day 2) — **100% Completed (2/2 Live)**.
+93. **Batch 93 (Articles B295–B297):** Villa Ponds, Self-Balancing Boards & Warehouse Material Handling — **100% Completed (3/3 Live)**.

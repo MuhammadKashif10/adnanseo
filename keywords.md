@@ -1046,3 +1046,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
 | 535 | charity shops dubai                                       | Q / L  | Blog Article (`/blog/charity-shops-and-donation-centres-dubai`)                  |
 | 536 | recycling center dubai                                    | I / L  | Blog Article (`/blog/recycling-centres-in-dubai`)                                |
+
+### New question-intent blog targets (Batch 93)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 537 | how to dispose of a garden pond in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garden-pond-in-dubai`)                  |
+| 538 | how to dispose of a hoverboard in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-hoverboard-in-dubai`)                   |
+| 539 | how to dispose of a forklift in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai`)     |
