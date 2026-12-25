@@ -1132,6 +1132,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B295 differs from B247 (garden fountains), B256 (pool pumps) and B268 (garden soil) through fish and aquatic plant rehoming, the ban on releasing ornamental fish, draining onto planting rather than storm drains, flexible liner versus preformed versus concrete pond removal, mosquito risk and layered backfilling. B296 differs from the electric scooter guide, B260 (ride-on cars) and B291 (batteries) through self-balancing board battery placement, swelling and water-damage checks, whole-unit recycling without opening the casing, hoverkart attachments, charging and storage rules. B297 differs from the warehouse clearance guide, B270 (wooden pallets) and B284 (gas cylinders) through rented and leased truck returns, dealer resale data (hours, capacity, mast), traction battery removal by specialists, LPG forklift cylinder returns, diesel fluid draining and hydraulic oil containment when scrapping pallet jacks.
 
+### Track 97: Villa Bird Housing, Household Cable Drawers & Venue Seating (Clusters 7, 5 & 6)
+*Continues the extra villa, e-waste and commercial item batches outside the 30-day plan's scheduled topics, in the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in): responsible bird rehoming, hygienic clean-out and mesh and frame separation on aviaries and chicken coops; keep-test-pass-on sorting and copper e-waste routing on old cables and chargers; and ownership checks, bulk row resale, seat power isolation and row-by-row unbolting on auditorium and cinema seating.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B298** | *How to Dispose of an Aviary or Chicken Coop in Dubai: Rehoming Birds, Mesh and Timber* | `how to dispose of an aviary in dubai` | `chicken coop removal dubai`, `bird cage disposal dubai`, `rehome pet birds dubai` | Q | `/services/garden-waste-removal` |
+| **B299** | *How to Dispose of Old Cables and Chargers in Dubai: Sort, Reuse and Recycle the Drawer* | `how to dispose of old cables in dubai` | `old chargers recycling dubai`, `cable recycling dubai`, `power strip disposal dubai` | Q | `/services/household-junk-removal` |
+| **B300** | *How to Dispose of Auditorium and Cinema Seating in Dubai: Fixed Rows, Bolts and Bulk Resale* | `how to dispose of auditorium seating in dubai` | `cinema seat removal dubai`, `sell used theatre seats dubai`, `fixed seating removal dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B298 differs from B87 (garden sheds), B274 (garden fencing) and B251 (dog crates and kennels) through bird and hen rehoming without release, droppings and bedding clean-out with dust protection, roof-sheet and mesh-panel dismantling from the top down, and the mesh, frame, roofing and organic waste routing table. B299 differs from the electronics recycling guide, the mobile phones guide and B184 (office computer peripherals) through cable-drawer sorting by device, USB-C consolidation, passing on certified spares, damaged charger and burnt power strip warnings, and the advice against stripping copper at home. B300 differs from B267 (school furniture), B212 (folding chairs), B264 (hotel furniture) and B273 (exhibition stands) through fixed floor, riser and beam-mounted seating, landlord-versus-operator ownership, fire-safety layout sign-off, bulk row resale with spares, recliner power isolation and floor anchor make-good.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1227,3 +1238,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 91. **Batch 91 (Articles B291–B292):** Battery Recycling & School Books (30-day plan, Day 1) — **100% Completed (2/2 Live)**.
 92. **Batch 92 (Articles B293–B294):** Donation and Recycling Hubs (30-day plan, Day 2) — **100% Completed (2/2 Live)**.
 93. **Batch 93 (Articles B295–B297):** Villa Ponds, Self-Balancing Boards & Warehouse Material Handling — **100% Completed (3/3 Live)**.
+94. **Batch 94 (Articles B298–B300):** Villa Bird Housing, Household Cable Drawers & Venue Seating — **100% Completed (3/3 Live)**.

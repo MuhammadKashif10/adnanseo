@@ -1054,3 +1054,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 537 | how to dispose of a garden pond in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-a-garden-pond-in-dubai`)                  |
 | 538 | how to dispose of a hoverboard in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-hoverboard-in-dubai`)                   |
 | 539 | how to dispose of a forklift in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai`)     |
+
+### New question-intent blog targets (Batch 94)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 540 | how to dispose of an aviary in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-an-aviary-or-chicken-coop-in-dubai`)      |
+| 541 | how to dispose of old cables in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-old-cables-and-chargers-in-dubai`)        |
+| 542 | how to dispose of auditorium seating in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-auditorium-and-cinema-seating-in-dubai`)  |
