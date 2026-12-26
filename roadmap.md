@@ -1143,6 +1143,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B298 differs from B87 (garden sheds), B274 (garden fencing) and B251 (dog crates and kennels) through bird and hen rehoming without release, droppings and bedding clean-out with dust protection, roof-sheet and mesh-panel dismantling from the top down, and the mesh, frame, roofing and organic waste routing table. B299 differs from the electronics recycling guide, the mobile phones guide and B184 (office computer peripherals) through cable-drawer sorting by device, USB-C consolidation, passing on certified spares, damaged charger and burnt power strip warnings, and the advice against stripping copper at home. B300 differs from B267 (school furniture), B212 (folding chairs), B264 (hotel furniture) and B273 (exhibition stands) through fixed floor, riser and beam-mounted seating, landlord-versus-operator ownership, fire-safety layout sign-off, bulk row resale with spares, recliner power isolation and floor anchor make-good.
 
+### Track 98: Villa Fire Features, Kitchen Sharps & Grocery Store Fit-Outs (Clusters 7, 2 & 6)
+*Continues the extra villa, household and commercial item batches outside the 30-day plan's scheduled topics, in the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in): cold-ash handling, gas cylinder returns and masonry breakdown on fire pits; sharpen-first decisions, blade wrapping and scrap metal on kitchen knives; and supplier-owned stand returns, complete-run resale and bay-by-bay dismantling on supermarket gondola shelving.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B301** | *How to Dispose of a Fire Pit in Dubai: Gas Burners, Ash and Masonry Surrounds* | `how to dispose of a fire pit in dubai` | `gas fire pit removal dubai`, `chiminea disposal dubai`, `fire pit ash disposal` | Q | `/services/garden-waste-removal` |
+| **B302** | *How to Dispose of Old Kitchen Knives in Dubai: Wrapping, Sharpening, Donating and Scrap Metal* | `how to dispose of old kitchen knives in dubai` | `knife recycling dubai`, `donate kitchen knives dubai`, `knife sharpening dubai` | Q | `/services/household-junk-removal` |
+| **B303** | *How to Dispose of Supermarket Shelving in Dubai: Gondola Runs, Checkouts and Store Closures* | `how to dispose of supermarket shelving in dubai` | `sell gondola shelving dubai`, `grocery store closure clearance dubai`, `shop shelving removal dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B301 differs from B114 (patio heaters), B288 (outdoor kitchens), the old barbecue guide and B237 (indoor electric fireplaces) through cold-ash and ember safety, gas fire table cylinders and fixed lines, steel bowl and chiminea routing, reuse of fire glass and lava rock, and breaking out masonry fire pit rings. B302 differs from the pots and pans guide (cookware), B219 (electric knives) and the kitchen cabinets guide through sharpening versus replacement, cardboard blade wrapping and sharp labelling, charity limits on knives, ceramic blades and knife blocks and strips. B303 differs from B255 (retail display cases and mannequins), B196 (POS systems), B287 (shop signboards) and B258 (commercial kitchens) through modular gondola runs, supplier-owned chillers and branded stands, complete-system resale data (bay width, base depth, shelf depth), top-down bay dismantling with fixings bagged by bay, and reuse as warehouse storage.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1239,3 +1250,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 92. **Batch 92 (Articles B293–B294):** Donation and Recycling Hubs (30-day plan, Day 2) — **100% Completed (2/2 Live)**.
 93. **Batch 93 (Articles B295–B297):** Villa Ponds, Self-Balancing Boards & Warehouse Material Handling — **100% Completed (3/3 Live)**.
 94. **Batch 94 (Articles B298–B300):** Villa Bird Housing, Household Cable Drawers & Venue Seating — **100% Completed (3/3 Live)**.
+95. **Batch 95 (Articles B301–B303):** Villa Fire Features, Kitchen Sharps & Grocery Store Fit-Outs — **100% Completed (3/3 Live)**.

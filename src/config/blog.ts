@@ -13655,7 +13655,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of old pots and pans in Dubai?",
         paragraphs: [
           "Start with condition. Clean, undamaged pots, pans and baking trays can go to a registered charity or a resale group. Pans with worn or flaking non-stick, warped bases or broken handles should go to scrap metal recycling, because aluminium, stainless steel and cast iron are all recoverable. Oven glass and ceramics are kept separate from glass-bottle recycling.",
-          "Cookware is the part of a kitchen clear-out that people tend to leave until last. It is heavy, it rattles, and it is hard to tell what anyone else would still want. Most cupboards in Dubai flats hold a mix of three things: a decent set bought on arrival, a few cheap replacements from a supermarket run, and items inherited from the previous tenant. Each of those usually ends up in a different place.",
+          "Cookware is the part of a kitchen clear-out that people tend to leave until last. It is heavy, it rattles, and it is hard to tell what anyone else would still want. Most cupboards in Dubai flats hold a mix of three things: a decent set bought on arrival, a few cheap replacements from a supermarket run, and items inherited from the previous tenant. Each of those usually ends up in a different place. Knives need extra care before they leave the house; see our guide on [how to dispose of old kitchen knives](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-kitchen-knives-in-dubai).",
         ],
       },
       {
@@ -14496,7 +14496,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of a patio heater in Dubai?",
         paragraphs: [
           "To dispose of a patio heater in Dubai, disconnect and return the LPG cylinder to a gas distributor, remove fragile quartz glass tubes, and unbolt the reflector hood. Working units can be sold before winter; broken stainless steel and aluminium frames should be collected for certified scrap metal recycling.",
-          "Outdoor gas and electric heaters are essential fixtures for winter dining on Palm Jumeirah terraces, Arabian Ranches backyards and Downtown penthouses between November and March. However, after enduring months of 45°C summer heat, sun degradation, and coastal salt humidity, pilot valves seize, hoses dry rot, and stainless shells develop stubborn surface rust.",
+          "Outdoor gas and electric heaters are essential fixtures for winter dining on Palm Jumeirah terraces, Arabian Ranches backyards and Downtown penthouses between November and March. However, after enduring months of 45°C summer heat, sun degradation, and coastal salt humidity, pilot valves seize, hoses dry rot, and stainless shells develop stubborn surface rust. If a fire pit sits alongside the heater, our [fire pit guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-fire-pit-in-dubai) covers ash, gas burners and masonry surrounds.",
         ],
       },
       {
@@ -22242,7 +22242,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an electric knife in Dubai?",
         paragraphs: [
           "To dispose of an electric knife in Dubai, unplug it, let the motor cool and eject the paired blades while holding their guards. Clean and dry the blades, lock them in a rigid sleeve, coil the cord loosely, disclose faults, then route the motor handle as e-waste and sharp metal separately.",
-          "An electric carving knife is two waste types joined for use: a powered handle with a motor and a long reciprocating blade set. Dropping the complete tool into a small-appliance crate leaves an unseen cutting edge beside cables and hands. Separation and rigid blade protection are the essential steps.",
+          "An electric carving knife is two waste types joined for use: a powered handle with a motor and a long reciprocating blade set. Dropping the complete tool into a small-appliance crate leaves an unseen cutting edge beside cables and hands. Separation and rigid blade protection are the essential steps. For ordinary kitchen knives, see our guide on [disposing of old kitchen knives](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-kitchen-knives-in-dubai).",
         ],
       },
       {
@@ -25791,7 +25791,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of retail display cases and mannequins in Dubai?",
         paragraphs: [
           "To dispose of retail display cases and mannequins in Dubai, first secure your mall or building's after-hours work permit and loading-bay slot. Disconnect LED showcase drivers as e-waste, wrap tempered glass panels upright on padded trolleys, offer intact mannequins to pop-up stores, and clear the unit back to handover spec.",
-          "Closing or refitting a shop unit in a Dubai mall or podium retail strip is very different from clearing a residential flat. Display cases are tall, top-heavy and wired with low-voltage lighting, mannequins are awkward to stack without snapping wrists or ankles, and mall operations teams enforce strict rules on when trolleys can enter common corridors.",
+          "Closing or refitting a shop unit in a Dubai mall or podium retail strip is very different from clearing a residential flat. Display cases are tall, top-heavy and wired with low-voltage lighting, mannequins are awkward to stack without snapping wrists or ankles, and mall operations teams enforce strict rules on when trolleys can enter common corridors. Grocery and pharmacy fit-outs with aisle shelving are covered in our [supermarket shelving guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-supermarket-shelving-in-dubai).",
         ],
       },
       {
@@ -29085,7 +29085,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of a shop signboard in Dubai?",
         paragraphs: [
           "To dispose of a shop signboard in Dubai, confirm the landlord's handover terms and the status of the sign permit, then have an electrician isolate the supply and a sign contractor lower it. Separate aluminium and steel, acrylic faces, LED modules and power supplies, and book collection before the unit is returned.",
-          "The sign is easy to forget in a shop closure. Stock, counters and shelving get the attention, and then someone looks up on the last day. By that stage there may be no access equipment booked, no electrician on site and a landlord waiting for a clean facade.",
+          "The sign is easy to forget in a shop closure. Stock, counters and shelving get the attention, and then someone looks up on the last day. By that stage there may be no access equipment booked, no electrician on site and a landlord waiting for a clean facade. For a grocery or convenience store, our guide on [disposing of supermarket shelving](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-supermarket-shelving-in-dubai) covers the gondola runs and checkouts.",
         ],
       },
       {
@@ -29197,7 +29197,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an outdoor kitchen in Dubai?",
         paragraphs: [
           "To dispose of an outdoor kitchen in Dubai, have a qualified tradesperson isolate and cap its gas, water and electricity first. Remove the built-in grill, fridge, sink and burners as separate units for resale or recycling, then break the block or concrete counter into liftable pieces and route stone, steel and rubble to licensed disposal.",
-          "Outdoor kitchens are a popular upgrade in Dubai villas, from a simple built-in barbecue on a patio to full kitchens with fridges, sinks, pizza ovens and pergolas around the pool. After years in the sun and salty air, stainless steel grills rust and stone tops crack, and owners remove them during a garden redesign or before selling or handing back a villa.",
+          "Outdoor kitchens are a popular upgrade in Dubai villas, from a simple built-in barbecue on a patio to full kitchens with fridges, sinks, pizza ovens and pergolas around the pool. After years in the sun and salty air, stainless steel grills rust and stone tops crack, and owners remove them during a garden redesign or before selling or handing back a villa. Built-in fire pits beside the kitchen are covered in our guide on [disposing of a fire pit](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-fire-pit-in-dubai).",
         ],
       },
       {
@@ -30797,6 +30797,401 @@ export const blogPosts: BlogPost[] = [
       "how-to-dispose-of-exhibition-stands-in-dubai",
     ],
     serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book seating removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-fire-pit-in-dubai",
+    title: "How to Dispose of a Fire Pit in Dubai: Gas Burners, Ash and Masonry Surrounds",
+    excerpt:
+      "Let it cool fully, return gas cylinders to the supplier, bag cold ash, sell or scrap steel bowls, and break masonry surrounds into inert rubble once gas lines are capped.",
+    category: "Villa & Garden",
+    coverImage: blogB30Cover,
+    coverImageAlt:
+      "Two workers in hi-vis vests carrying a bulk bag of rubble across a villa driveway towards a waste truck in Dubai",
+    publishedAt: "2026-12-26",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Fire Pit Disposal", "Gas Fire Pit", "Villa Garden", "Outdoor Living"],
+    seoTitle: "How to Dispose of a Fire Pit in Dubai | Villa Garden Guide",
+    seoDescription:
+      "How to dispose of a fire pit in Dubai: cooling and ash disposal, gas cylinders and fixed gas lines, selling or scrapping steel bowls, and masonry surrounds.",
+    keyTakeaways: [
+      "Never move or bag a fire pit, ash or embers until everything is completely cold, ideally the day after the last fire.",
+      "Gas cylinders go back to the gas supplier, and fixed gas lines must be isolated and capped by a qualified gas technician.",
+      "Portable steel and cast-iron fire pits can be sold or recycled as scrap metal once cleaned of ash.",
+      "Built-in masonry fire pits are broken down as inert rubble, kept separate from soil and green waste.",
+      "Fire glass, lava rock and ceramic logs from gas fire pits can often be reused or sold.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a fire pit in Dubai?",
+        paragraphs: [
+          "To dispose of a fire pit in Dubai, wait until it and the ash are completely cold, then bag the ash and remove any gas cylinder for return to the supplier. Have fixed gas lines capped by a qualified technician, sell or scrap steel bowls, and break masonry surrounds into rubble for licensed inert-waste disposal.",
+          "Fire pits are a winter favourite in Dubai villa gardens, rooftop terraces and majlis seating areas, from simple steel bowls burning wood or charcoal to built-in gas fire tables with glass beads and stone surrounds. They are removed when the bowl rusts through after years of sun and humidity, when a garden is redesigned, or before a villa is handed back.",
+        ],
+      },
+      {
+        heading: "Make sure everything is cold",
+        paragraphs: [
+          "Wood and charcoal embers can stay hot inside a bed of ash for many hours. Leave a wood-burning fire pit to cool overnight, then stir the ash with a metal shovel and check by hand from a distance for any warmth. Damping with a little water helps, but never pour large amounts of cold water onto a hot cast-iron bowl, which can crack.",
+          "Scoop cold ash into a metal bucket or a strong bag inside a bucket and dispose of it with general waste. Small amounts of plain wood ash can be scattered thinly on garden beds; ash from charcoal briquettes, lighter fluid or treated wood should not.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Never bag warm ash",
+          text: "Ash that feels cool on top can hide live embers. Putting it in a plastic bag, bin or vehicle too soon can start a fire. If in doubt, leave it another day.",
+        },
+      },
+      {
+        heading: "Gas fire pits, cylinders and fixed gas lines",
+        paragraphs: [
+          "Gas fire pits run either from a cylinder hidden in the base or from a fixed gas line connected to the villa's supply. Close the cylinder valve, disconnect the regulator outdoors and return the cylinder through your gas supplier; it never goes in a clearance or scrap load. Our [gas cylinder guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-gas-cylinders-in-dubai) explains the return options.",
+          "Fixed gas lines must be isolated and capped by a qualified gas technician before the burner is disconnected, especially when the fire pit is part of a built-in seating area or an [outdoor kitchen](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-outdoor-kitchen-in-dubai). In rented villas and managed communities, check with the landlord or community before removing a fixed installation.",
+        ],
+        image: blogB46Body,
+        imageAlt:
+          "Worker in protective clothing loading crates of household containers into a specialist collection van outside a villa",
+        imageCaption:
+          "Gas cylinders and other specialist items are kept out of general clearance loads and returned through the right channel.",
+      },
+      {
+        heading: "Portable bowls, chimineas and fire tables",
+        paragraphs: [
+          "Freestanding steel, cast-iron and copper fire pits are mostly metal and have scrap value once emptied and cleaned. Bowls in good condition, decorative fire tables and gas fire pits with working burners can be sold or given away, especially before the cooler months when demand rises.",
+          "Clay chimineas and ceramic fire bowls cannot go in metal recycling; if they are cracked, wrap them and dispose of them as general bulky waste. Fire glass, lava rock and ceramic logs from gas fire pits are reusable and can be sold with the burner or kept for a new fire feature.",
+        ],
+        table: {
+          caption: "Fire pit types and where each part goes",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Steel or cast-iron bowl", "Mild steel, cast iron, corten", "Sell if sound; otherwise scrap metal"],
+            ["Gas burner and controls", "Stainless steel, brass, igniter electronics", "Sell with the fire pit, or scrap metal and e-waste"],
+            ["Gas cylinder", "Pressurised steel cylinder", "Return to the gas supplier, never in a waste load"],
+            ["Fire glass, lava rock, ceramic logs", "Tempered glass, volcanic rock, ceramic", "Reuse or sell; otherwise inert or general waste"],
+            ["Clay chiminea", "Fired clay or terracotta", "Sell if intact; wrapped as general waste if cracked"],
+            ["Masonry surround", "Block, brick, stone, render", "Broken down as inert rubble"],
+            ["Cold ash", "Wood or charcoal ash", "Bagged with general waste once fully cold"],
+          ],
+        },
+      },
+      {
+        heading: "Removing a built-in masonry fire pit",
+        paragraphs: [
+          "Built-in fire pits are usually a ring of block, brick or stone, sometimes with a steel insert and a stone cap, set on a concrete base or directly into the paving. Once any gas line is capped and the pit is cold, lift off the cap stones, take out the steel insert for scrap, and break the walls down with a hammer and chisel or a breaker into pieces that can be carried.",
+          "Bag the rubble and keep it separate from soil, sand and garden waste so it can go to inert recycling. If the surrounding paving is coming up too, see our guide to [old paving and interlock tiles](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-paving-and-interlock-tiles-in-dubai).",
+        ],
+      },
+      {
+        heading: "Clearing the area and booking a collection",
+        paragraphs: [
+          "Once the fire pit is gone, fill the base with soil or sand and level it before replanting, laying turf or extending the paving. Check the area for stray screws, glass beads or sharp stone fragments, especially if children play in the garden. Patio heaters, which often sit beside fire pits, are covered in our [patio heater guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-patio-heater-in-dubai).",
+          "Our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect cold steel fire pits, chimineas and bagged rubble from built-in pits, keeping metal and inert waste separate, across [Jumeirah Golf Estates](https://www.dubaijunkcollection.com/service-areas/jumeirah-golf-estates) and all villa communities. We collect after gas cylinders have been removed and any fixed gas line has been capped.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a rusty fire pit be restored instead of thrown away?",
+        answer:
+          "Sometimes. Surface rust on a thick steel or cast-iron bowl can be wire-brushed and treated with high-temperature paint. A bowl that has rusted through, split at the welds or warped badly should be scrapped, as holes let embers fall out and make it unsafe to use.",
+      },
+      {
+        question: "Where can I dispose of firewood and charcoal leftovers?",
+        answer:
+          "Dry, unused firewood and sealed charcoal can be given away or kept for next season. Damp or mouldy wood can go with green waste if it is untreated. Never put hot or warm charcoal in any bin, and keep lighter fluid and fire starters with household hazardous items rather than general waste.",
+      },
+      {
+        question: "Do I need permission to remove a built-in fire pit?",
+        answer:
+          "In a rented villa, the fire pit is usually part of the property, so ask the landlord first. In managed communities, changes to built structures or gas installations may need approval. Gas lines must always be capped by a qualified technician before any removal work starts.",
+      },
+      {
+        question: "Can fire glass from a gas fire pit be recycled?",
+        answer:
+          "Fire glass is tempered glass made to withstand heat, so it is not usually accepted with bottle and jar recycling. It is easy to reuse in a new fire feature or to sell, as it is expensive to buy new. If it is dirty or mixed with debris, rinse it and bag it before offering it.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-patio-heater-in-dubai",
+      "how-to-dispose-of-an-outdoor-kitchen-in-dubai",
+      "how-to-dispose-of-gas-cylinders-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-old-kitchen-knives-in-dubai",
+    title: "How to Dispose of Old Kitchen Knives in Dubai: Wrapping, Sharpening, Donating and Scrap Metal",
+    excerpt:
+      "Sharpen or pass on knives that still cut well, wrap blades safely before they leave the house, and send broken or worn-out knives to metal recycling rather than loose into a bin bag.",
+    category: "Guides & Tips",
+    coverImage: blogB150Body,
+    coverImageAlt:
+      "Gloved hands sorting food processor parts and blades into separate trays on a kitchen counter",
+    publishedAt: "2026-12-26",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Kitchen Knives", "Sharp Objects", "Kitchen Declutter", "Scrap Metal"],
+    seoTitle: "How to Dispose of Old Kitchen Knives in Dubai | Safety Guide",
+    seoDescription:
+      "How to dispose of old kitchen knives in Dubai: sharpening or donating good knives, wrapping blades safely, and recycling broken knives as scrap metal.",
+    keyTakeaways: [
+      "Never put a loose knife in a bin bag: it can cut you, family members, building staff or waste collectors.",
+      "Many dull knives only need sharpening; good-quality knives are worth keeping, selling or passing on.",
+      "Wrap blades in cardboard and tape before donating, recycling or disposing of them, and label the package.",
+      "Stainless steel blades are scrap metal; knives with wooden or plastic handles can still go to metal recycling.",
+      "Knife blocks, magnetic strips and sharpeners need their own routes once the knives are gone.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of old kitchen knives in Dubai?",
+        paragraphs: [
+          "To dispose of old kitchen knives in Dubai, sharpen or pass on knives that still work, then wrap the rest in thick cardboard secured with tape and label the package as sharp. Take worn-out or broken knives to metal recycling, or put the wrapped package in general waste, never loose in a bag.",
+          "Most Dubai kitchens collect more knives than they need: a block that came with the apartment, a cheap set bought on arrival, a chef's knife picked up later, and a drawer of serrated knives from takeaway orders. When families downsize, move or upgrade, the old knives are one of the few kitchen items that can injure someone on the way out, so a little care matters.",
+        ],
+      },
+      {
+        heading: "Decide whether the knife is really finished",
+        paragraphs: [
+          "A knife that no longer cuts well is usually just dull, not broken. Many kitchenware shops, knife specialists and some markets in Dubai offer sharpening, and a good whetstone or pull-through sharpener can restore everyday knives at home. Chips along the edge can often be ground out by a professional sharpener.",
+          "A knife is finished when the blade is snapped, deeply chipped or badly bent, the tip has broken off, the handle is cracked or loose, or rust has pitted the blade. These are safety problems and should not be passed on.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Keep one good knife",
+          text: "A single well-sharpened chef's knife, a small paring knife and a serrated bread knife cover most home cooking. Keeping those and letting the rest go saves drawer space and makes kitchen moves easier.",
+        },
+      },
+      {
+        heading: "Selling, donating or passing on good knives",
+        paragraphs: [
+          "Quality knives from recognised brands, and complete knife sets in good condition, can be sold or given to friends, students, new arrivals setting up a kitchen, or community groups. Clean and dry them, wrap the blades, and mention the brand and any sharpening needed. Some charities and charity shops accept kitchenware but may not take knives, so ask first.",
+          "Never leave knives loose in a donation bag or box, where a sorter could be cut. Use a blade guard, a knife roll, or cardboard sleeves taped closed, and write \"sharp\" on the outside.",
+        ],
+      },
+      {
+        heading: "Wrapping knives safely",
+        paragraphs: [
+          "Cut two pieces of thick cardboard slightly larger than the blade, sandwich the blade between them and tape around the whole package several times so the edge and tip cannot cut through. Several knives can be wrapped together in one bundle if each blade is separated by cardboard. Mark the package clearly as sharp.",
+          "If you are moving rather than disposing, the same method works for packing, or use the original box or knife roll. Our [pots and pans guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-pots-and-pans-in-dubai) covers the rest of the kitchen clear-out.",
+        ],
+        image: blogB154Body,
+        imageAlt:
+          "Gloved hands lifting a blender jug next to separated blade parts and a motor base packed in trays",
+        imageCaption:
+          "Blades are separated, wrapped and packed apart from other parts so nobody is cut during handling.",
+        table: {
+          caption: "What to do with each kind of kitchen knife or accessory",
+          headers: ["Item", "If still good", "If finished"],
+          rows: [
+            ["Chef's and paring knives", "Sharpen, keep, sell or pass on", "Wrap and take to metal recycling"],
+            ["Serrated and bread knives", "Keep or pass on", "Wrap and take to metal recycling or general waste"],
+            ["Ceramic knives", "Keep or pass on", "Wrap well; general waste, as ceramic blades are not metal"],
+            ["Knife block", "Pass on with a set or keep", "Wood to timber recycling where accepted, otherwise general waste"],
+            ["Magnetic knife strip", "Reuse in another kitchen", "Metal recycling once screws and magnets are removed"],
+            ["Electric knife or sharpener", "Pass on with blades wrapped", "E-waste recycling"],
+          ],
+        },
+      },
+      {
+        heading: "Recycling knives as scrap metal",
+        paragraphs: [
+          "Most kitchen knives are stainless or carbon steel, which scrap metal dealers and metal recycling points accept. Wrapped knives can go in with other scrap such as old pans, cutlery and tools. Handles in wood or plastic are usually accepted on the blade, as recyclers separate them during processing.",
+          "If you only have one or two knives and no metal recycling nearby, a securely wrapped and labelled package can go in general waste. Electric knives and powered sharpeners are e-waste; see our [electric knife guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-electric-knife-in-dubai).",
+        ],
+      },
+      {
+        heading: "Knives during a kitchen or home clear-out",
+        paragraphs: [
+          "When a whole kitchen is being cleared before a move or handover, gather all knives, scissors, graters and mandolines in one place first and wrap them before anything else is packed. Tell anyone helping with the clear-out where the sharp items are.",
+          "Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take wrapped knives with old cookware, small appliances and other kitchen clutter, keeping metal for recycling, across [Jumeirah Village Circle](https://www.dubaijunkcollection.com/service-areas/jumeirah-village-circle) and the rest of Dubai. Please make sure blades are wrapped before collection.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I put old knives in the recycling bin?",
+        answer:
+          "Not in community packaging recycling bins, which are for paper, plastic, cans and glass. Knives go to metal recycling or scrap metal dealers, wrapped so they cannot cut anyone. If no metal recycling is available, a wrapped and labelled package can go in general waste.",
+      },
+      {
+        question: "Do charity shops in Dubai accept kitchen knives?",
+        answer:
+          "Some accept kitchenware but not knives, for safety reasons, and policies vary. Ask before donating. If they accept knives, wrap each blade or use blade guards, and label the bag. Passing good knives directly to a friend or community group is often easier.",
+      },
+      {
+        question: "How do I dispose of a ceramic knife?",
+        answer:
+          "Ceramic blades are not metal, so they cannot go to scrap metal recycling. Wrap the blade thickly in cardboard and tape, label the package as sharp, and put it in general waste. Ceramic knives that are only dull can be sharpened by a specialist with diamond tools.",
+      },
+      {
+        question: "Is it worth paying to have old knives sharpened?",
+        answer:
+          "For good-quality knives, usually yes. Professional sharpening costs far less than replacing a quality chef's knife and can remove small chips. For very cheap knives with soft steel or loose handles, replacing them may make more sense than sharpening.",
+      },
+      {
+        question: "What should I do with old scissors, graters and mandolines?",
+        answer:
+          "Treat them like knives. Wrap blades and grating surfaces in cardboard, tape them closed and label the package as sharp. Metal scissors and graters can go to metal recycling; mandolines with plastic bodies usually go to general waste once the blade is wrapped or removed.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-pots-and-pans-in-dubai",
+      "how-to-dispose-of-an-electric-knife-in-dubai",
+      "how-to-dispose-of-old-kitchen-cabinets-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a kitchen clear-out" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
+        label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-supermarket-shelving-in-dubai",
+    title: "How to Dispose of Supermarket Shelving in Dubai: Gondola Runs, Checkouts and Store Closures",
+    excerpt:
+      "Empty and count gondola runs, sell complete shelving systems to fit-out dealers, return supplier-owned stands and chillers, dismantle bays from the top down, and scrap damaged steel.",
+    category: "Commercial & Office",
+    coverImage: blogB164Body,
+    coverImageAlt:
+      "Wrapped glass shelves strapped on a padded trolley beside a bag of fixings near a building service lift",
+    publishedAt: "2026-12-26",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Supermarket Shelving", "Gondola Shelving", "Store Closure", "Retail Fit-Out"],
+    seoTitle: "How to Dispose of Supermarket Shelving in Dubai | Guide",
+    seoDescription:
+      "How to dispose of supermarket shelving in Dubai: gondola runs, supplier-owned stands, checkouts and chillers, resale to fit-out dealers and scrap steel.",
+    keyTakeaways: [
+      "Gondola shelving is modular steel, so complete runs in good condition sell well to fit-out dealers and new grocery stores.",
+      "Supplier-branded stands, display units and chillers often belong to the brand and must be returned, not sold.",
+      "Checkouts, scales and POS hardware go to resale or e-waste, while refrigerated units need refrigerant handling.",
+      "Count bays, shelf depths and accessories before dismantling, and bag fixings by bay if the shelving is being sold.",
+      "Mall and tower units usually need a permit and an off-hours loading slot for store clearances.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of supermarket shelving in Dubai?",
+        paragraphs: [
+          "To dispose of supermarket shelving in Dubai, empty and count the gondola runs, return supplier-owned stands and chillers, and offer complete shelving systems to fit-out dealers or new stores. Dismantle bays from the top down, bag fixings by bay, and send damaged steel to scrap and electronics such as POS hardware to e-waste recycling.",
+          "Supermarkets, mini-marts, pharmacies and convenience stores across Dubai use gondola shelving: modular steel uprights, bases and shelves arranged in aisles, with end bays, wall bays and accessories such as price strips, dividers and hooks. When a store closes, changes format or is refitted, hundreds of shelf components need to leave the unit in a short window before handover.",
+        ],
+      },
+      {
+        heading: "Check what belongs to whom",
+        paragraphs: [
+          "Not everything on the shop floor belongs to the store. Branded display stands, promotional units, beverage and ice-cream chillers, and sometimes coffee machines and vending units are provided by suppliers under agreements and must be returned to them. Photograph and list these items, contact the suppliers, and keep them separate from the shelving being sold or cleared.",
+          "If the store is being sold as a going concern, check which fixtures are included in the sale before dismantling anything. For leased units, the lease will say what must be removed to return the unit to shell condition.",
+        ],
+        callout: {
+          type: "info",
+          title: "Mall and tower units need permits",
+          text: "Malls and mixed-use towers usually require a work permit or NOC, crew and vehicle details, and an off-hours loading bay booking for store clearances. Arrange these with the landlord or mall management before setting the date.",
+        },
+      },
+      {
+        heading: "Selling gondola shelving and fixtures",
+        paragraphs: [
+          "Gondola shelving is standardised and durable, so complete runs in good condition have a ready market among shopfitting dealers, new grocery and pharmacy operators, and warehouses that use it for storage. Count the bays and record the height, bay width, base depth, shelf depths, colour, brand and accessories, and photograph a typical run.",
+          "Sell runs as complete systems where possible: buyers want matching uprights, bases and shelves rather than odd pieces. Checkout counters, baskets, trolleys, wire displays and back-office racking can usually be included in the same sale.",
+        ],
+        table: {
+          caption: "Supermarket fixtures and the usual disposal route",
+          headers: ["Fixture", "Typical material", "Best route"],
+          rows: [
+            ["Gondola uprights, bases and shelves", "Powder-coated steel", "Sell as complete runs; scrap if damaged"],
+            ["Price strips, dividers and hooks", "Plastic and wire", "Sell with the shelving; otherwise recycle by material"],
+            ["Supplier-branded stands and chillers", "Steel, plastic, refrigeration", "Return to the supplier"],
+            ["Store-owned chillers and freezers", "Steel, insulation, refrigerant", "Sell, or recycle with refrigerant recovery"],
+            ["Checkouts, scales and POS hardware", "Laminate counters, electronics", "Sell, or counters to disposal and electronics to e-waste"],
+            ["Baskets and trolleys", "Plastic or steel wire", "Sell or recycle by material"],
+          ],
+        },
+      },
+      {
+        heading: "Dismantling the shelving",
+        paragraphs: [
+          "Empty every shelf first, including stock in back rooms and under base decks. Then work bay by bay from the top down: remove price strips and accessories, lift out shelves, take off back panels, and finally unbolt uprights and bases. Bag fixings by bay and stack shelves of the same depth together, banded or strapped, so the system can be rebuilt.",
+          "Keep aisles clear as you go, wear gloves against sharp edges, and never climb on shelving to reach top shelves. Long uprights and base decks should be carried by two people and moved on trolleys through service corridors to the loading bay.",
+        ],
+        image: blogB38Cover,
+        imageAlt:
+          "Two crew members moving office chairs and boxes on trolleys through a bright commercial floor towards the exit",
+        imageCaption:
+          "Dismantled components are moved on trolleys through service routes so the loading bay stays organised.",
+      },
+      {
+        heading: "Chillers, POS hardware and what is left",
+        paragraphs: [
+          "Store-owned refrigerated cabinets, freezers and cold rooms need to be disconnected by a refrigeration technician and recycled through facilities that recover refrigerants, or sold to dealers. POS terminals, scanners, scales and CCTV are electronic equipment; wipe or remove any stored data and recycle them as e-waste. Our guides to [POS systems and cash registers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-pos-systems-and-cash-registers-in-dubai) and [commercial kitchen appliances](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-commercial-kitchen-appliances-in-dubai) cover these items.",
+          "Damaged shelving, bent uprights and broken accessories go to scrap metal and licensed disposal. Signage and shopfront fixtures are covered in our [shop signboard guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-shop-signboard-in-dubai).",
+        ],
+      },
+      {
+        heading: "Planning the store clearance",
+        paragraphs: [
+          "Plan the clearance backwards from the handover date: supplier returns and stock removal first, then resale collections, then dismantling and waste removal, then any fit-out strip-out the lease requires. Leave time for buyers to collect, and keep a contingency day in case a collection falls through.",
+          "Our [commercial and warehouse clearance team](https://www.dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can dismantle and remove shelving, checkouts and fixtures within mall and building rules, keeping resaleable runs separate from scrap, across [Al Barsha](https://www.dubaijunkcollection.com/service-areas/al-barsha) and all Dubai communities. For smaller shop fit-outs, see our guide to [retail display cases and mannequins](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-retail-display-cases-and-mannequins-in-dubai). Send photos and a bay count on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is used gondola shelving worth anything?",
+        answer:
+          "Often, yes. Complete runs in good condition, especially from common brands and in standard sizes and colours, sell to shopfitting dealers and new stores. Damaged or incomplete shelving is worth less but still has scrap steel value. Get quotes from more than one dealer before selling.",
+      },
+      {
+        question: "Can supermarket shelving be reused in a warehouse or garage?",
+        answer:
+          "Yes. Gondola wall bays and single-sided runs make sturdy storage shelving for warehouses, stockrooms, garages and workshops. Check the load rating for each shelf, fix tall bays to the wall where required, and avoid overloading shelves designed for retail display rather than heavy storage.",
+      },
+      {
+        question: "Who removes branded chillers and display stands?",
+        answer:
+          "The supplier that provided them usually collects them under its agreement with the store. Contact each supplier early with the closure date and the location of their equipment. Do not sell or scrap supplier-owned units, as the store may be charged for them.",
+      },
+      {
+        question: "How long does a supermarket shelving clearance take?",
+        answer:
+          "A small convenience store can often be dismantled and cleared in a day once stock is out. A large supermarket with long gondola runs, chillers and back-of-house racking may take several nights, especially where loading is limited to off-hours. A bay count and photos help plan the crew and vehicles.",
+      },
+      {
+        question: "What happens to unsold stock when a store closes?",
+        answer:
+          "Stock is usually returned to suppliers where agreements allow, sold off, transferred to another branch, or donated where it is safe and permitted. Expired food, damaged goods and chemicals need licensed disposal. Clear all stock before shelving is dismantled so nothing is mixed into fixture or scrap loads.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-retail-display-cases-and-mannequins-in-dubai",
+      "how-to-dispose-of-pos-systems-and-cash-registers-in-dubai",
+      "how-to-dispose-of-a-shop-signboard-in-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book store clearance" },
     sources: [
       {
         href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",

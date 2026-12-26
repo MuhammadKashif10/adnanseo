@@ -1062,3 +1062,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 540 | how to dispose of an aviary in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-an-aviary-or-chicken-coop-in-dubai`)      |
 | 541 | how to dispose of old cables in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-old-cables-and-chargers-in-dubai`)        |
 | 542 | how to dispose of auditorium seating in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-auditorium-and-cinema-seating-in-dubai`)  |
+
+### New question-intent blog targets (Batch 95)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 543 | how to dispose of a fire pit in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-a-fire-pit-in-dubai`)                     |
+| 544 | how to dispose of old kitchen knives in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-old-kitchen-knives-in-dubai`)             |
+| 545 | how to dispose of supermarket shelving in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-supermarket-shelving-in-dubai`)           |
