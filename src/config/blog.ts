@@ -11243,7 +11243,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of pool chemicals in Dubai?",
         paragraphs: [
           "Keep every product in its original labelled container, closed and separate, and never mix leftovers or combine old and fresh chlorine. Offer sealed, in-date products to a pool service company or neighbour, then send expired, damaged or unidentified chemicals to a licensed hazardous-waste route rather than the bin, drain or sand.",
-          "Knowing how to dispose of pool chemicals in Dubai matters most in a villa pump room. These are hot, enclosed spaces, and the US Centers for Disease Control and Prevention advises storing pool chemicals below 35°C, dry and out of direct sun. Months of summer in a pump room are hard on chlorine products, and a move-out is often the first time anyone looks at what has built up.",
+          "Knowing how to dispose of pool chemicals in Dubai matters most in a villa pump room. These are hot, enclosed spaces, and the US Centers for Disease Control and Prevention advises storing pool chemicals below 35°C, dry and out of direct sun. Months of summer in a pump room are hard on chlorine products, and a move-out is often the first time anyone looks at what has built up. If the pool itself is a removable frame pool, see our [above-ground pool guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-above-ground-pool-in-dubai) for draining and dismantling it.",
         ],
       },
       {
@@ -16213,7 +16213,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an inflatable pool in Dubai?",
         paragraphs: [
           "To dispose of an inflatable pool in Dubai, drain it to an approved drain or garden area, scrub away algae, dry the vinyl in the shade, deflate and fold it, and separate the pump and accessories. Reuse it if undamaged; otherwise arrange collection with other bulky outdoor waste.",
-          "A paddling pool seems harmless until it is full, split or green. Water weight, sun-baked vinyl and the community's drainage rules are the real difficulties. Doing the draining and drying properly first usually turns a messy job into a single manageable bundle.",
+          "A paddling pool seems harmless until it is full, split or green. Water weight, sun-baked vinyl and the community's drainage rules are the real difficulties. Doing the draining and drying properly first usually turns a messy job into a single manageable bundle. Larger steel-frame pools are covered in our guide on [disposing of an above-ground pool](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-above-ground-pool-in-dubai).",
         ],
       },
       {
@@ -16475,7 +16475,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of old power tools in Dubai?",
         paragraphs: [
           "To dispose of old power tools in Dubai, remove battery packs and blades, empty dust or debris, and keep each accessory with its tool. Reuse safe working equipment; otherwise send batteries through a dedicated battery route and tool bodies through accepted electronics or metal collection.",
-          "A garage box marked “tools” can contain three different risks: stored electrical energy, sharp cutting parts and fine construction dust. Sorting those parts before collection protects handlers and also preserves the useful metal, motors and battery materials that a mixed household load can lose.",
+          "A garage box marked “tools” can contain three different risks: stored electrical energy, sharp cutting parts and fine construction dust. Sorting those parts before collection protects handlers and also preserves the useful metal, motors and battery materials that a mixed household load can lose. Closing a full garage or workshop is covered in our guide on [disposing of car workshop equipment](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-car-workshop-equipment-in-dubai).",
         ],
       },
       {
@@ -26905,7 +26905,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of old car tyres in Dubai?",
         paragraphs: [
           "To dispose of old car tyres in Dubai, leave them with the tyre shop fitting your replacements, as most collect worn tyres for recycling. For tyres stored at home, use a licensed waste collector. Remove steel or alloy rims for scrap, and never put tyres in household bins or dump them on open land.",
-          "Spare sets build up in villa garages and building parking bays for familiar reasons: winter or off-road tyres bought for desert trips, a spare set kept after selling a car, or tyres left behind by a previous tenant. They take up space, collect dust and, in a closed garage, add to the fire load—so it is worth clearing them once they are no longer needed.",
+          "Spare sets build up in villa garages and building parking bays for familiar reasons: winter or off-road tyres bought for desert trips, a spare set kept after selling a car, or tyres left behind by a previous tenant. They take up space, collect dust and, in a closed garage, add to the fire load—so it is worth clearing them once they are no longer needed. Workshops clearing tyres along with lifts, compressors and waste oil can follow our [car workshop equipment guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-car-workshop-equipment-in-dubai).",
         ],
       },
       {
@@ -27528,7 +27528,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of soft toys in Dubai?",
         paragraphs: [
           "To dispose of soft toys in Dubai, wash clean, undamaged toys and offer them to friends, nurseries or charities that confirm they accept plush toys. Remove batteries from talking or musical toys and send them to battery recycling. Bag worn, stained or damaged soft toys as general waste, as clothing banks rarely take them.",
-          "Soft toys collect quietly in Dubai homes—from birthdays, holidays, airport shops and claw machines in the malls. They tend to surface during a bedroom clear-out, a move to a smaller apartment or a relocation abroad, when it becomes clear that a box of plush animals is not worth shipping. Because children are attached to them and they are hard to recycle, they are often the last thing families decide on.",
+          "Soft toys collect quietly in Dubai homes—from birthdays, holidays, airport shops and claw machines in the malls. They tend to surface during a bedroom clear-out, a move to a smaller apartment or a relocation abroad, when it becomes clear that a box of plush animals is not worth shipping. Because children are attached to them and they are hard to recycle, they are often the last thing families decide on. For the rest of the toy box, see our guide on [how to dispose of old toys](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-toys-in-dubai).",
         ],
       },
       {
@@ -29822,7 +29822,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Books, toys and children's items",
         paragraphs: [
           "Books in good condition can go to Dubai Public Library branches (which do not take textbooks or magazines), charity shops that sell books, school libraries and community book swaps; our [old books guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-books-dubai) has a full table of options. Textbooks are better passed on through school parent groups, as explained in our [school books guide](https://www.dubaijunkcollection.com/blog/what-to-do-with-old-school-books-dubai).",
-          "Toys, prams and children's equipment are welcome at some charities and nurseries, but safety matters more than with other items. Check for recalls, missing parts and loose small pieces, and remove batteries from electronic toys. Soft toys are often refused for hygiene reasons, so read our [soft toys guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-soft-toys-in-dubai) before bagging them.",
+          "Toys, prams and children's equipment are welcome at some charities and nurseries, but safety matters more than with other items. Check for recalls, missing parts and loose small pieces, and remove batteries from electronic toys. Soft toys are often refused for hygiene reasons, so read our [soft toys guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-soft-toys-in-dubai) before bagging them. Our guide on [disposing of old toys](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-toys-in-dubai) covers swaps, safety checks and recycling.",
         ],
       },
       {
@@ -31192,6 +31192,405 @@ export const blogPosts: BlogPost[] = [
       "how-to-dispose-of-a-shop-signboard-in-dubai",
     ],
     serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book store clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-an-above-ground-pool-in-dubai",
+    title: "How to Dispose of an Above-Ground Pool in Dubai: Draining, Steel Frames, Liners and Filter Pumps",
+    excerpt:
+      "Drain thousands of litres gradually onto the garden, dry and fold or cut the liner, dismantle the steel frame for scrap, and send the filter pump to e-waste recycling.",
+    category: "Villa & Garden",
+    coverImage: blogB139Cover,
+    coverImageAlt:
+      "Crew member cutting a large flexible sheet into manageable sections on a sunlit Dubai lawn",
+    publishedAt: "2026-12-28",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Above-Ground Pool", "Frame Pool", "Villa Garden", "Pool Removal"],
+    seoTitle: "How to Dispose of an Above-Ground Pool in Dubai | Guide",
+    seoDescription:
+      "How to dispose of an above-ground pool in Dubai: draining safely, removing the liner, dismantling steel frames for scrap and recycling the filter pump.",
+    keyTakeaways: [
+      "An above-ground frame pool can hold many thousands of litres; drain it gradually onto lawns and beds, never all at once into drains or the street.",
+      "Treated pool water should be left to stand for a few days without chlorine before being spread on the garden.",
+      "Steel and aluminium frames, uprights and ladders go to scrap metal; the PVC liner and ground sheet go to licensed disposal.",
+      "Filter pumps, timers and chlorinators are e-waste, and leftover pool chemicals need their own safe route.",
+      "A sound, clean frame pool sells easily before summer, so check it before you cut anything.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an above-ground pool in Dubai?",
+        paragraphs: [
+          "To dispose of an above-ground pool in Dubai, stop adding chlorine and drain the water gradually onto lawns and beds. Clean and dry the liner, then fold it for resale or cut it into strips for disposal. Unclip the steel frame for scrap metal, and recycle the filter pump and timer as e-waste.",
+          "Steel-frame and rectangular above-ground pools are a popular way to add a pool to a villa garden or large terrace without construction. After a few summers, liners fade, seams leak and frames rust at the joints, or the family moves to a villa with a built-in pool. Unlike a small inflatable paddling pool, a frame pool is a large structure holding several tonnes of water, so taking it down needs a plan.",
+        ],
+      },
+      {
+        heading: "Draining the water safely",
+        paragraphs: [
+          "Stop adding chlorine or other chemicals a few days before draining, and leave the pool uncovered in the sun so free chlorine levels fall. Then drain it through the drain valve with a garden hose, or with a submersible pump, spreading the water over lawns, palms and planting beds rather than in one spot.",
+          "Do not empty the pool all at once onto paving, the street, a neighbour's plot or storm drains. A full frame pool can flood a garden, undermine paving and wash soil and chemicals into the drainage system. In apartments and roof terraces, check with building management before draining anything large, as roof and balcony drains are not designed for sudden volumes.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Keep children away while the pool is part-full",
+          text: "A partly drained pool with sagging walls and a slippery floor is still a drowning risk. Remove ladders, keep the area supervised or fenced off, and finish draining in one go where possible.",
+        },
+      },
+      {
+        heading: "Taking down the liner and frame",
+        paragraphs: [
+          "Once the pool is empty, sweep out sand and debris and let the liner dry completely in the sun; a damp liner grows mould quickly once folded. Remove the ladder, skimmer and hoses, then unclip the top rails and uprights in the order shown in the manufacturer's manual, keeping pins and clips in labelled bags if the pool is being sold.",
+          "A liner that is being reused should be folded loosely when dry and stored out of the sun. A torn or sun-cracked liner can be cut into strips that are easier to bag and carry. Remove the ground sheet and any foam pads underneath, then rake and level the area where the pool stood.",
+        ],
+        image: blogB98Body,
+        imageAlt:
+          "Technician at a Dubai recycling bench with trays of sorted copper tubing and brass fittings",
+        imageCaption:
+          "Metal parts such as frames, fittings and pump components are separated from the vinyl so they can be recovered.",
+      },
+      {
+        heading: "Filter pumps, chlorinators and chemicals",
+        paragraphs: [
+          "Above-ground pools usually come with a cartridge or sand filter pump, and some have salt chlorinators or timers. Working pumps sell well with the pool or on their own. Failed pumps, chlorinators and timers are electrical equipment and belong in e-waste recycling. Empty sand filters into bags; clean filter sand can be reused in the garden.",
+          "Unused pool chemicals—chlorine tablets, shock, pH adjusters and algaecides—should be kept in their original containers and never mixed. Our [pool chemicals guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-pool-chemicals-dubai) explains how to store and hand them over, and larger in-ground systems are covered in our [pool pump and sand filter guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai).",
+        ],
+      },
+      {
+        heading: "Sorting the parts",
+        paragraphs: [
+          "Separating the pool into material streams keeps metal out of landfill and makes the clear-out quicker. Use the table below as a guide.",
+        ],
+        table: {
+          caption: "What happens to each part of an above-ground pool",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Top rails and uprights", "Powder-coated steel or aluminium", "Sell with the pool, or scrap metal recycling"],
+            ["Liner", "Reinforced PVC", "Fold and sell if sound; otherwise cut and send to licensed disposal"],
+            ["Ground sheet and foam pads", "Polyethylene, foam", "Reuse in the garden or licensed disposal"],
+            ["Ladder", "Steel or plastic", "Sell or reuse; steel ladders to scrap"],
+            ["Filter pump, timer, chlorinator", "Motor, plastics, electronics", "Sell if working; otherwise e-waste recycling"],
+            ["Hoses, skimmer, covers", "PVC and plastic", "Reuse, or general waste if worn"],
+          ],
+        },
+      },
+      {
+        heading: "Selling the pool or booking a collection",
+        paragraphs: [
+          "Complete frame pools in good condition are easy to sell in Dubai, especially in spring before the summer heat. List the brand, size, depth, pump type and age, mention any repairs, and include all clips and the manual. Smaller paddling pools and inflatables are covered in our [inflatable pool guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-inflatable-pool-in-dubai).",
+          "If the pool is past reuse, our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect the drained and dismantled frame, liner and pump, keeping metal and e-waste separate, across [Arabian Ranches 2](https://www.dubaijunkcollection.com/service-areas/arabian-ranches-2) and all villa communities. Please drain the pool before the crew arrives.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How long does it take to drain an above-ground pool?",
+        answer:
+          "Through a garden hose on the drain valve, a large frame pool can take a day or more to drain. A submersible pump is much faster. Spreading the water across the garden as you go prevents flooding, so many owners drain over an afternoon and evening while moving the hose between beds.",
+      },
+      {
+        question: "Can I reuse the water from my pool in the garden?",
+        answer:
+          "Yes, once chlorine levels have dropped. Stop adding chemicals for a few days and leave the pool uncovered so chlorine breaks down in the sun. Then spread the water over lawns and established plants rather than seedlings, and do not use water from a pool recently shocked or treated with algaecide.",
+      },
+      {
+        question: "Is a leaking liner worth repairing?",
+        answer:
+          "Small holes and seam leaks can often be fixed with a vinyl repair kit, even underwater with the right patches. Replacement liners are available for many popular frame pool models. If the liner is brittle, faded and leaking in several places after years of sun, replacing the whole pool may be simpler.",
+      },
+      {
+        question: "Do I need permission to put up or remove an above-ground pool?",
+        answer:
+          "In rented villas and managed communities, check your tenancy agreement and community rules, which may restrict large pools, their location or their weight on roof terraces. Removal rarely needs approval, but draining must not affect neighbours or communal drains.",
+      },
+      {
+        question: "How should I store a frame pool I want to keep for next summer?",
+        answer:
+          "Drain, clean and dry every part completely, including the liner, hoses and filter housing. Fold the liner loosely without sharp creases, bag the clips and pins, and store everything indoors in a cool, dry room. Liners left in a hot garage or on a balcony through a Dubai summer often crack or stick together.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-inflatable-pool-in-dubai",
+      "how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai",
+      "how-to-dispose-of-pool-chemicals-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-old-toys-in-dubai",
+    title: "How to Dispose of Old Toys in Dubai: Donate, Swap, Recycle or Bin",
+    excerpt:
+      "Sort toys by condition and safety, donate or swap complete ones, take batteries out of electronic toys, and recycle or bin what is broken, so the playroom gets cleared without waste.",
+    category: "Guides & Tips",
+    coverImage: blogB67Cover,
+    coverImageAlt:
+      "Family sorting books, toys and electronics into labelled storage boxes in a Dubai Marina apartment living room",
+    publishedAt: "2026-12-28",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Old Toys", "Toy Donation", "Playroom Declutter", "Kids' Items"],
+    seoTitle: "How to Dispose of Old Toys in Dubai: Donate, Swap or Recycle",
+    seoDescription:
+      "How to dispose of old toys in Dubai: where to donate or swap toys, safety checks, removing batteries from electronic toys, and recycling broken toys.",
+    keyTakeaways: [
+      "Sort toys into donate, swap or sell, recycle and bin before you start contacting anyone.",
+      "Only complete, clean and safe toys should be donated; check for recalls, missing pieces and loose small parts.",
+      "Remove batteries from electronic toys and send the toys and batteries to e-waste and battery collection when they no longer work.",
+      "Plastic toys are often made of mixed materials that recycling bins cannot take, so reuse is usually the better route.",
+      "Involve children in choosing what goes, and do the clear-out before birthdays and holidays rather than after.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of old toys in Dubai?",
+        paragraphs: [
+          "To dispose of old toys in Dubai, sort them by condition first. Donate or swap complete, clean and safe toys through charities, nurseries or community groups, and sell collectable sets. Take batteries out of electronic toys and recycle them as e-waste, and put broken toys made of mixed plastics in general waste.",
+          "Toys build up quickly in Dubai homes: birthday parties, holiday gifts, school events and visits from relatives all add to the pile, and apartments rarely have a spare room to store them. A clear-out before a move, a new baby or the end of the school year is the easiest moment to decide what stays and what goes.",
+        ],
+      },
+      {
+        heading: "Sort toys before you contact anyone",
+        paragraphs: [
+          "Empty the toy boxes onto the floor and make four piles: toys to keep, toys good enough to donate, swap or sell, toys that only need recycling, and toys that are broken beyond use. Put loose pieces back into their sets as you go—a puzzle or board game missing pieces is rarely wanted by anyone else.",
+          "Let children choose a set number of favourites to keep, and explain where the others are going. Many families find children let go more easily when toys go to a named friend, cousin or nursery rather than into a bag.",
+        ],
+        table: {
+          caption: "Where different kinds of toys usually go",
+          headers: ["Type of toy", "If complete and clean", "If broken or incomplete"],
+          rows: [
+            ["Building sets and construction toys", "Sell or donate as complete sets", "Loose bricks to friends or schools; damaged parts to general waste"],
+            ["Board games and puzzles", "Donate or swap with all pieces", "Recycle the cardboard box and board; general waste for the rest"],
+            ["Electronic and battery toys", "Donate with batteries removed and tested", "Batteries to battery collection; toy to e-waste"],
+            ["Dolls, figures and plastic toys", "Donate or pass on", "General waste, as mixed plastics are rarely recyclable"],
+            ["Soft toys", "Wash and pass on where accepted", "General waste"],
+            ["Large outdoor and ride-on toys", "Sell or pass on", "Bulky collection; batteries removed first"],
+          ],
+        },
+      },
+      {
+        heading: "Safety checks before donating",
+        paragraphs: [
+          "Toys are used by young children, so donated toys must be safe. Check for loose small parts, cracks and sharp edges, flaking paint, frayed cords and broken battery covers. Search the brand and model online for any safety recall before passing on older toys, cot toys or baby items.",
+          "Clean toys before they leave the house: wipe hard toys with mild soapy water, wash fabric items where the label allows, and dry everything fully. Our guides to [baby items](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-baby-items-dubai) and [soft toys](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-soft-toys-in-dubai) cover the stricter checks for those categories.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Button batteries are dangerous",
+          text: "Coin and button batteries in small toys, remote controls and greeting cards can cause serious injury if swallowed. Remove them before passing toys on, tape both sides, and keep them out of children's reach until you recycle them.",
+        },
+      },
+      {
+        heading: "Where to donate, swap or sell toys",
+        paragraphs: [
+          "Complete, clean toys can go to some charities and charity shops, nurseries, schools, children's hospitals' play programmes, community centres and residents' swap groups, but each has its own rules and many ask donors to call first. Our guide to [charity shops and donation centres in Dubai](https://www.dubaijunkcollection.com/blog/charity-shops-and-donation-centres-dubai) compares the main options.",
+          "Collectable and branded toys—complete building sets, popular figures, wooden toys and outdoor equipment—sell well through local classifieds and parent groups. Toy swap events at schools and community centres are another way to refresh a playroom without buying more.",
+        ],
+        image: blogB57Body,
+        imageAlt:
+          "Volunteers in high-visibility vests inspecting, sorting and boxing donated household goods at a Dubai charity donation sorting centre",
+        imageCaption:
+          "Donated toys are sorted by hand, so clean, complete and safe toys are the ones that reach another family.",
+      },
+      {
+        heading: "Recycling and disposing of broken toys",
+        paragraphs: [
+          "Most plastic toys are made from several types of plastic, often with metal screws, electronics or paint, so community recycling bins cannot take them. Cardboard boxes, game boards and paper instructions can go with paper recycling. Electronic toys go to e-waste collection once the batteries are out; our [battery recycling guide](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) explains where.",
+          "Broken toys with no reusable parts go in general waste. Large items such as playhouses, slides and ride-ons are bulky waste and need a collection; see our guides to [outdoor play equipment](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-outdoor-play-equipment-in-dubai) and [kids' ride-on cars](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-kids-ride-on-car-in-dubai).",
+        ],
+      },
+      {
+        heading: "Clearing a playroom or nursery",
+        paragraphs: [
+          "If a playroom clear-out also includes shelving, toy chests, a cot or children's furniture, do it in one go. Bag donations separately and label them, keep batteries and electronics in their own box, and leave broken toys and bulky items together for collection.",
+          "Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can collect bulky toys, children's furniture and bagged items in one visit, keeping donations and e-waste separate, anywhere from [Dubai Silicon Oasis](https://www.dubaijunkcollection.com/service-areas/dubai-silicon-oasis) to the villa communities.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do charities in Dubai accept used toys?",
+        answer:
+          "Some do, usually for clean, complete and safe toys, but policies vary and some do not accept toys at all. Contact the charity first and describe what you have. Soft toys and electronic toys are the categories most often refused, so ask about them specifically.",
+      },
+      {
+        question: "Can I recycle plastic toys in Dubai?",
+        answer:
+          "Rarely through community recycling bins, because toys are made from mixed plastics with metal and electronic parts. Reuse is the better route for toys in good condition. Broken plastic toys usually go in general waste, while electronic toys go to e-waste collection once batteries are removed.",
+      },
+      {
+        question: "What should I do with toys that have missing pieces?",
+        answer:
+          "Try to reunite pieces first; sets are often only missing one or two parts. Loose building bricks are still welcome at many schools, nurseries and craft groups. Puzzles and board games with missing pieces are generally not worth donating, so recycle the cardboard and bin the rest.",
+      },
+      {
+        question: "How often should we clear out the toy box?",
+        answer:
+          "Many families do a quick sort two or three times a year, typically before birthdays, Eid or the winter holidays when new toys arrive, and at the end of the school year. Short, regular clear-outs are easier for children than one big purge before a move.",
+      },
+      {
+        question: "What should I do with toys from fast-food meals and party bags?",
+        answer:
+          "These small toys are rarely wanted by charities and are hard to recycle. Keep a few favourites, pass any unopened ones to a school or nursery craft box if they accept them, and put the rest in general waste. Remove any button batteries first and recycle them separately.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-soft-toys-in-dubai",
+      "charity-shops-and-donation-centres-dubai",
+      "how-to-dispose-of-baby-items-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a playroom clear-out" },
+    sources: [
+      {
+        href: "https://www.bayut.com/mybayut/places-donate-things-dubai",
+        label: "Bayut - Places to donate things in Dubai",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-car-workshop-equipment-in-dubai",
+    title: "How to Dispose of Car Workshop Equipment in Dubai: Lifts, Compressors, Waste Oil and Closures",
+    excerpt:
+      "Drain and contain oils and fluids, have lifts and compressors disconnected by qualified technicians, return leased diagnostic kit, sell working equipment to garages, and scrap the rest.",
+    category: "Commercial & Office",
+    coverImage: blogB143Cover,
+    coverImageAlt:
+      "Technician in work gloves holding a cordless drill at a garage workbench with power tools and batteries laid out",
+    publishedAt: "2026-12-28",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Workshop Equipment", "Car Lift Removal", "Waste Oil", "Garage Closure"],
+    seoTitle: "How to Dispose of Car Workshop Equipment in Dubai | Guide",
+    seoDescription:
+      "How to dispose of car workshop equipment in Dubai: vehicle lifts, compressors, tyre machines, waste oil and fluids, leased diagnostic kit and resale.",
+    keyTakeaways: [
+      "Waste oil, coolant, brake fluid, used filters and batteries must go to licensed collectors, never into drains or general waste.",
+      "Vehicle lifts, compressors and tyre machines are wired, plumbed or anchored, so qualified technicians should disconnect them first.",
+      "Leased diagnostic equipment, gas bottles and supplier-owned dispensers must be returned before anything is sold.",
+      "Working workshop equipment has a strong resale market among garages and dealers in Dubai's industrial areas.",
+      "Clean the floor and pits of oil before handover, as landlords inspect for contamination.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of car workshop equipment in Dubai?",
+        paragraphs: [
+          "To dispose of car workshop equipment in Dubai, hand waste oil, coolant, filters and batteries to licensed collectors first. Have vehicle lifts, compressors and tyre machines disconnected by qualified technicians, return leased diagnostic kit and gas bottles, then sell working equipment to garages or dealers and scrap the rest.",
+          "Garages and workshops in Al Quoz, Ras Al Khor, Al Qusais and other industrial areas of Dubai use heavy, specialised equipment: two-post and four-post lifts, compressors, tyre changers and balancers, alignment rigs, diagnostic scanners, welding sets and parts washers. When a workshop closes, moves or upgrades, these items need careful handling because of their weight, their connections and the fluids that come with them.",
+        ],
+      },
+      {
+        heading: "Deal with waste oil and fluids first",
+        paragraphs: [
+          "Used engine oil, gearbox oil, coolant, brake fluid, solvents, parts-washer fluid, oily rags, used filters and old batteries are hazardous wastes. Keep them in sealed, labelled containers and hand them over to a licensed waste oil or hazardous waste collector, keeping any documentation for your records. Never pour them into drains, onto the ground or into general waste.",
+          "Drain fluids from equipment such as compressors, parts washers and hydraulic lifts before they move, and contain any leaks with trays and absorbent pads. Our [hazardous waste guide](https://www.dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) explains how household-scale chemicals are handled; workshop volumes need a specialist collector.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Oil in drains and on the floor is a serious problem",
+          text: "Oil and fluids washed into drains or left on the floor can contaminate soil and water and lead to penalties and handover disputes. Clean pits, floors and interceptors before handing back the unit.",
+        },
+      },
+      {
+        heading: "Disconnecting lifts, compressors and machines",
+        paragraphs: [
+          "Vehicle lifts are anchored to the floor and connected to hydraulic and electrical systems; they should be lowered fully, isolated and dismantled by a lift technician who can release hydraulic pressure safely. Compressors are wired and piped to air lines, and their tanks must be fully depressurised and drained before moving. Tyre changers, balancers and alignment systems may also be wired in.",
+          "An electrician should isolate and terminate three-phase supplies, and anchors left in the floor should be removed or cut flush as the landlord requires. Welding gas and refrigerant bottles belong to the gas supplier and must be returned, never put in a scrap load.",
+        ],
+        image: blogB143Body,
+        imageAlt:
+          "Gloved hands sorting cordless power tools, batteries and blades on a workbench beside a parked car",
+        imageCaption:
+          "Tools, batteries and attachments are sorted before collection so resaleable kit is kept apart from scrap and e-waste.",
+      },
+      {
+        heading: "Leased kit, resale and what has value",
+        paragraphs: [
+          "Diagnostic scanners, wheel alignment systems and some lifts are leased or financed, and oil and fluid dispensers may be provided by lubricant suppliers. Check contracts and return these items first. Owned equipment in working order sells well to other garages, tyre shops and dealers, often in bulk.",
+          "List the make, model, capacity, power supply, age and service history of each machine, and photograph it in place before dismantling. Hand tools, tool chests, workbenches and storage racking are usually included in the sale or sold to individual mechanics.",
+        ],
+        table: {
+          caption: "Workshop equipment and the usual disposal route",
+          headers: ["Equipment", "Main hazards", "Best route"],
+          rows: [
+            ["Two-post and four-post lifts", "Heavy steel, hydraulic oil, floor anchors", "Technician dismantles; sell or scrap steel"],
+            ["Air compressors", "Pressurised tank, oil", "Depressurise and drain; sell or scrap"],
+            ["Tyre changers and balancers", "Electrics, compressed air", "Sell; otherwise scrap and e-waste"],
+            ["Diagnostic scanners and alignment rigs", "Electronics, stored data, leases", "Return if leased; sell or e-waste"],
+            ["Waste oil, coolant, filters", "Hazardous fluids", "Licensed waste oil or hazardous waste collector"],
+            ["Vehicle batteries", "Lead and acid", "Battery recycler or supplier take-back"],
+            ["Gas and welding bottles", "Pressurised gas", "Return to the gas supplier"],
+          ],
+        },
+      },
+      {
+        heading: "Scrap metal and e-waste",
+        paragraphs: [
+          "Broken lifts, compressors, benches and racking are mostly steel, which scrap metal dealers in Dubai's industrial areas accept once fluids are drained and electrics removed. Motors, control panels, diagnostic computers and chargers go to e-waste recycling. Old tyres go to tyre recyclers, as explained in our [car tyres guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-car-tyres-in-dubai).",
+          "Our guides to [old power tools](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-power-tools-in-dubai) and [battery recycling](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) cover smaller items that come out during the clear-out.",
+        ],
+      },
+      {
+        heading: "Planning the workshop clearance",
+        paragraphs: [
+          "Plan the clearance in order: fluids and hazardous waste first, then leased and supplier-owned equipment, then resale collections, then dismantling by technicians, and finally scrap, waste and floor cleaning before handover. Keep one lift or jack and basic tools until the last heavy items are out.",
+          "Our [commercial and warehouse clearance team](https://www.dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can remove disconnected equipment, benches, racking, scrap and general waste, keeping metal and e-waste separate, across [Al Quoz](https://www.dubaijunkcollection.com/service-areas/al-quoz) and all Dubai industrial areas. Oils and hazardous fluids must go to a licensed specialist collector before we load. Send photos and an equipment list on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Who collects waste oil from workshops in Dubai?",
+        answer:
+          "Licensed waste oil and hazardous waste collectors collect used oil, coolant, filters and similar wastes from workshops. Ask for documentation of each collection and keep it on file. Your landlord, free zone or industrial area authority may also have specific requirements, so check them before the clearance.",
+      },
+      {
+        question: "Can a vehicle lift be moved to a new workshop?",
+        answer:
+          "Often, yes, if it is in good condition and suits the new floor. A lift technician should dismantle it, inspect it and reinstall it on a suitable slab with new anchors, then test and certify it before use. Moving a lift without proper reinstallation and inspection is a serious safety risk.",
+      },
+      {
+        question: "Is used workshop equipment worth selling?",
+        answer:
+          "Usually. Lifts, compressors, tyre machines and quality tools from established brands hold their value well, and dealers and other garages often buy in bulk. Equipment with service records and recent inspections sells fastest. Get offers from more than one buyer before deciding.",
+      },
+      {
+        question: "What do landlords check when a workshop is handed back?",
+        answer:
+          "Landlords commonly check that equipment and anchors are removed, floors and pits are cleaned of oil, drains and interceptors are clear, and any fit-out the lease requires to be removed has gone. Read the lease's reinstatement clause and agree the handover condition before the final inspection.",
+      },
+      {
+        question: "What happens to oily rags, absorbent pads and used filters?",
+        answer:
+          "Oily rags, absorbent pads, used oil filters and contaminated packaging are hazardous waste. Keep them in sealed, labelled metal containers away from heat, and hand them to a licensed hazardous waste collector with the waste oil. Never put them in general waste or leave them in piles, as oily rags can self-heat.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-power-tools-in-dubai",
+      "how-to-dispose-of-old-car-tyres-in-dubai",
+      "hazardous-waste-disposal-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book workshop clearance" },
     sources: [
       {
         href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",

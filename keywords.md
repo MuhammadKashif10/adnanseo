@@ -1070,3 +1070,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 543 | how to dispose of a fire pit in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-a-fire-pit-in-dubai`)                     |
 | 544 | how to dispose of old kitchen knives in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-old-kitchen-knives-in-dubai`)             |
 | 545 | how to dispose of supermarket shelving in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-supermarket-shelving-in-dubai`)           |
+
+### New question-intent blog targets (Batch 96)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 546 | how to dispose of an above-ground pool in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-an-above-ground-pool-in-dubai`)           |
+| 547 | how to dispose of old toys in dubai                       |   Q    | Blog Article (`/blog/how-to-dispose-of-old-toys-in-dubai`)                       |
+| 548 | how to dispose of car workshop equipment in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-car-workshop-equipment-in-dubai`)         |

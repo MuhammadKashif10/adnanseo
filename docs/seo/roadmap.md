@@ -1154,6 +1154,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B301 differs from B114 (patio heaters), B288 (outdoor kitchens), the old barbecue guide and B237 (indoor electric fireplaces) through cold-ash and ember safety, gas fire table cylinders and fixed lines, steel bowl and chiminea routing, reuse of fire glass and lava rock, and breaking out masonry fire pit rings. B302 differs from the pots and pans guide (cookware), B219 (electric knives) and the kitchen cabinets guide through sharpening versus replacement, cardboard blade wrapping and sharp labelling, charity limits on knives, ceramic blades and knife blocks and strips. B303 differs from B255 (retail display cases and mannequins), B196 (POS systems), B287 (shop signboards) and B258 (commercial kitchens) through modular gondola runs, supplier-owned chillers and branded stands, complete-system resale data (bay width, base depth, shelf depth), top-down bay dismantling with fixings bagged by bay, and reuse as warehouse storage.
 
+### Track 99: Villa Frame Pools, Household Toy Boxes & Automotive Workshops (Clusters 7, 2 & 6)
+*Continues the extra villa, household and commercial item batches outside the 30-day plan's scheduled topics, in the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in): de-chlorinated gradual draining, liner and steel frame separation on above-ground pools; condition sorting, toy safety checks and battery removal on old toys; and licensed waste oil handling, technician disconnection of lifts and compressors, and leased diagnostic kit on car workshop equipment.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B304** | *How to Dispose of an Above-Ground Pool in Dubai: Draining, Steel Frames, Liners and Filter Pumps* | `how to dispose of an above-ground pool in dubai` | `frame pool removal dubai`, `drain above ground pool dubai`, `pool liner disposal dubai` | Q | `/services/garden-waste-removal` |
+| **B305** | *How to Dispose of Old Toys in Dubai: Donate, Swap, Recycle or Bin* | `how to dispose of old toys in dubai` | `where to donate toys dubai`, `toy recycling dubai`, `toy swap dubai` | Q | `/services/household-junk-removal` |
+| **B306** | *How to Dispose of Car Workshop Equipment in Dubai: Lifts, Compressors, Waste Oil and Closures* | `how to dispose of car workshop equipment in dubai` | `garage closure clearance dubai`, `car lift removal dubai`, `workshop waste oil disposal dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B304 differs from B139 (inflatable paddling pools), B256 (in-ground pool pumps) and the pool chemicals guide through multi-tonne frame pool volumes, de-chlorinating before gradual garden draining, rail and upright dismantling for resale or scrap, PVC liner and ground sheet routing, and roof-terrace drainage limits. B305 differs from B272 (soft toys), B260 (ride-on cars), the baby items guide and the outdoor play equipment guide through four-way toy box sorting, complete-set and missing-piece rules, recall and button battery checks, mixed-plastic recycling limits and toy swaps. B306 differs from the power tools guide, B266 (car tyres), the hazardous waste guide and B297 (forklifts) through licensed waste oil and fluid collection, technician dismantling of vehicle lifts, compressor depressurising, leased diagnostic and alignment equipment, gas bottle returns and oil-free floor handover.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1251,3 +1262,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 93. **Batch 93 (Articles B295–B297):** Villa Ponds, Self-Balancing Boards & Warehouse Material Handling — **100% Completed (3/3 Live)**.
 94. **Batch 94 (Articles B298–B300):** Villa Bird Housing, Household Cable Drawers & Venue Seating — **100% Completed (3/3 Live)**.
 95. **Batch 95 (Articles B301–B303):** Villa Fire Features, Kitchen Sharps & Grocery Store Fit-Outs — **100% Completed (3/3 Live)**.
+96. **Batch 96 (Articles B304–B306):** Villa Frame Pools, Household Toy Boxes & Automotive Workshops — **100% Completed (3/3 Live)**.
