@@ -1078,3 +1078,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 546 | how to dispose of an above-ground pool in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-an-above-ground-pool-in-dubai`)           |
 | 547 | how to dispose of old toys in dubai                       |   Q    | Blog Article (`/blog/how-to-dispose-of-old-toys-in-dubai`)                       |
 | 548 | how to dispose of car workshop equipment in dubai         |   Q    | Blog Article (`/blog/how-to-dispose-of-car-workshop-equipment-in-dubai`)         |
+
+### New question-intent blog targets (Batch 97)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 549 | how to dispose of a pool fence in dubai                   |   Q    | Blog Article (`/blog/how-to-dispose-of-a-pool-safety-fence-in-dubai`)            |
+| 550 | how to dispose of old makeup in dubai                     |   Q    | Blog Article (`/blog/how-to-dispose-of-old-makeup-and-cosmetics-in-dubai`)       |
+| 551 | how to dispose of print shop equipment in dubai           |   Q    | Blog Article (`/blog/how-to-dispose-of-print-shop-equipment-in-dubai`)           |

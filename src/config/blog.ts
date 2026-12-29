@@ -6100,7 +6100,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Which household items may need a specialist route?",
         paragraphs: [
-          "A familiar retail product is not automatically suitable for a general bin once it is unwanted. Read the original label and safety warnings without opening the container. When the identity or condition is uncertain, describe it as unknown rather than guessing; a wrong label can expose the collector and receiving facility to an incompatible material.",
+          "A familiar retail product is not automatically suitable for a general bin once it is unwanted. Read the original label and safety warnings without opening the container. When the identity or condition is uncertain, describe it as unknown rather than guessing; a wrong label can expose the collector and receiving facility to an incompatible material. Nail polish, removers and cosmetic aerosols are covered in our guide on [how to dispose of old makeup and cosmetics](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-makeup-and-cosmetics-in-dubai).",
         ],
         table: {
           caption: "Household materials to separate for route confirmation",
@@ -15892,7 +15892,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Check ownership and clear the contents first",
         paragraphs: [
           "Compare the table with the tenancy inventory before dismantling it. A wall-fixed mirror, fitted vanity shelf or matching unit supplied with the bedroom may belong to the landlord. Photograph its condition and obtain written direction where ownership is uncertain so the Ejari handover does not end with a replacement deduction.",
-          "Empty drawers completely, including removable liners, jewellery, medicines and personal papers. Cosmetics, perfume bottles, aerosol products and powered beauty tools need their own keep, donation or disposal decision; leaving them inside creates spills and hidden sharp items during lifting. Clean the empty surfaces so a reuse recipient can assess the furniture honestly.",
+          "Empty drawers completely, including removable liners, jewellery, medicines and personal papers. Cosmetics, perfume bottles, aerosol products and powered beauty tools need their own keep, donation or disposal decision; leaving them inside creates spills and hidden sharp items during lifting. Clean the empty surfaces so a reuse recipient can assess the furniture honestly. Our guide on [old makeup and cosmetics](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-makeup-and-cosmetics-in-dubai) explains what to do with the contents.",
         ],
         callout: { type: "tip", title: "Photograph the complete set before taking it apart", text: "A clear front, rear and fixing photo records condition, shows how the mirror was mounted and gives a buyer or collection crew the information needed to plan the route." },
       },
@@ -17795,7 +17795,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an office photocopier in Dubai?",
         paragraphs: [
           "To dispose of an office photocopier in Dubai, verify ownership and lease-return terms, then have IT or the supplier export required settings and sanitize supported storage. Remove toner and accessories as directed, inventory every module, disconnect the released machine, and arrange upright transport through a booked service lift to an approved reuse or e-waste route.",
-          "A floor-standing multifunction device is a networked information asset as well as a heavy machine. It may store address books, scan destinations, credentials, job images and configuration data. It can also belong to a leasing company and contain supplier-managed meters or consumables. Clearance should begin with records, not a trolley.",
+          "A floor-standing multifunction device is a networked information asset as well as a heavy machine. It may store address books, scan destinations, credentials, job images and configuration data. It can also belong to a leasing company and contain supplier-managed meters or consumables. Clearance should begin with records, not a trolley. Full print shops with presses, guillotines and inks are covered in our [print shop equipment guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-print-shop-equipment-in-dubai).",
         ],
       },
       {
@@ -23856,7 +23856,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an office plotter in Dubai?",
         paragraphs: [
           "To dispose of an office plotter in Dubai, check whether it is leased, erase or remove its internal hard drive, take out ink cartridges, printheads and the maintenance cartridge, and lift off the roll spindle. Detach the stand, keep the printer level on a trolley, and route it to tracked commercial e-waste.",
-          "Wide-format plotters are the workhorses of architecture, engineering, interior fit-out and signage offices, printing drawings and posters from 24-, 36- or 44-inch rolls. They are long, top-heavy on their stands, full of liquid ink, and often hold more confidential material than any other printer in the building.",
+          "Wide-format plotters are the workhorses of architecture, engineering, interior fit-out and signage offices, printing drawings and posters from 24-, 36- or 44-inch rolls. They are long, top-heavy on their stands, full of liquid ink, and often hold more confidential material than any other printer in the building. For a whole print business, see our guide on [disposing of print shop equipment](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-print-shop-equipment-in-dubai).",
         ],
       },
       {
@@ -27732,7 +27732,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of garden fencing in Dubai?",
         paragraphs: [
           "To dispose of garden fencing in Dubai, check landlord and community rules first, then unscrew panels and brackets from the boundary wall instead of prising them off. Sort timber, composite, reed or bamboo and metal into separate piles, reuse or sell sound panels, and send the rest to timber, metal or licensed general waste.",
-          "Most Dubai villas are separated by block walls rather than fences, so garden \"fencing\" usually means privacy screens added on top of or along those walls: slatted timber, composite boards, rolled reed and bamboo, artificial hedge panels, and aluminium or steel louvres. After a few summers the sun bleaches and splits timber, reed screens shed and sag, and owners replace them or remove them before a handover.",
+          "Most Dubai villas are separated by block walls rather than fences, so garden \"fencing\" usually means privacy screens added on top of or along those walls: slatted timber, composite boards, rolled reed and bamboo, artificial hedge panels, and aluminium or steel louvres. After a few summers the sun bleaches and splits timber, reed screens shed and sag, and owners replace them or remove them before a handover. Removable mesh barriers around swimming pools are a separate case, covered in our [pool safety fence guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-pool-safety-fence-in-dubai).",
         ],
       },
       {
@@ -31231,7 +31231,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an above-ground pool in Dubai?",
         paragraphs: [
           "To dispose of an above-ground pool in Dubai, stop adding chlorine and drain the water gradually onto lawns and beds. Clean and dry the liner, then fold it for resale or cut it into strips for disposal. Unclip the steel frame for scrap metal, and recycle the filter pump and timer as e-waste.",
-          "Steel-frame and rectangular above-ground pools are a popular way to add a pool to a villa garden or large terrace without construction. After a few summers, liners fade, seams leak and frames rust at the joints, or the family moves to a villa with a built-in pool. Unlike a small inflatable paddling pool, a frame pool is a large structure holding several tonnes of water, so taking it down needs a plan.",
+          "Steel-frame and rectangular above-ground pools are a popular way to add a pool to a villa garden or large terrace without construction. After a few summers, liners fade, seams leak and frames rust at the joints, or the family moves to a villa with a built-in pool. Unlike a small inflatable paddling pool, a frame pool is a large structure holding several tonnes of water, so taking it down needs a plan. If a removable safety fence surrounds the pool, see our guide on [disposing of a pool safety fence](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-pool-safety-fence-in-dubai).",
         ],
       },
       {
@@ -31591,6 +31591,395 @@ export const blogPosts: BlogPost[] = [
       "hazardous-waste-disposal-dubai",
     ],
     serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book workshop clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-pool-safety-fence-in-dubai",
+    title: "How to Dispose of a Pool Safety Fence in Dubai: Mesh Panels, Poles, Deck Sleeves and Gates",
+    excerpt:
+      "Only remove a pool fence once the pool is safe another way, lift out mesh panels and poles, cap or fill the deck sleeves, and recycle aluminium while reusing sound panels.",
+    category: "Villa & Garden",
+    coverImage: blogB17Body,
+    coverImageAlt:
+      "Uniformed crew moving outdoor items across a shaded villa patio beside a pergola and swimming pool in Dubai",
+    publishedAt: "2026-12-29",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Pool Fence Removal", "Child Safety", "Villa Pool", "Garden Clearance"],
+    seoTitle: "How to Dispose of a Pool Safety Fence in Dubai | Villa Guide",
+    seoDescription:
+      "How to dispose of a pool safety fence in Dubai: when it is safe to remove it, lifting mesh panels and poles, capping deck sleeves, and reuse or recycling.",
+    keyTakeaways: [
+      "Do not remove a pool fence while young children still live in or visit the villa unless another barrier or cover is in place.",
+      "Removable mesh fences lift out in sections; poles slide out of sleeves drilled into the deck.",
+      "Cap, plug or fill the deck sleeves so they do not become trip hazards or collect water.",
+      "Sound mesh fences sell or pass on easily to families with toddlers; worn ones are separated into aluminium and mesh.",
+      "In a rented villa, check with the landlord before removing a fence that came with the property.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a pool safety fence in Dubai?",
+        paragraphs: [
+          "To dispose of a pool safety fence in Dubai, first make sure the pool is safe without it. Unlatch the gate, release the tension and lift each panel and pole out of its deck sleeve, then cap the sleeves. Sell or pass on sound panels, and recycle aluminium poles and frames as scrap metal.",
+          "Removable mesh pool fences and glass or aluminium pool barriers are common in Dubai villas with young children, in communities such as Arabian Ranches, The Springs, Dubai Hills Estate and Jumeirah Park. They are usually removed when children grow up and learn to swim, when the family moves, or when a landlord or new owner wants the pool area opened up.",
+        ],
+      },
+      {
+        heading: "Make sure the pool is safe first",
+        paragraphs: [
+          "A pool fence is a safety barrier, and drowning is a leading cause of accidental death among young children worldwide. Before removing it, think about who uses or visits the villa: grandchildren, neighbours' children and young guests are at risk even if your own children are older. If young children still visit, keep the fence or replace it with another barrier or a safety cover.",
+          "In a rented villa, a fence fitted by the landlord belongs to the property and should not be removed without written approval. If you installed a fence yourself, check whether the tenancy requires it to be removed and the deck repaired before handover.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Supervision is not optional",
+          text: "Without a fence, children need constant adult supervision whenever they are near the pool. Keep the back door to the pool locked, remove toys from the water and poolside, and store ladders and pool furniture away from the edge.",
+        },
+      },
+      {
+        heading: "Taking the fence down",
+        paragraphs: [
+          "Most removable mesh fences are made of tensioned mesh panels attached to aluminium or fibreglass poles that slot into sleeves drilled into the pool deck. Unlatch the gate, release the tension clips between panels, and lift each section straight up out of its sleeves. Roll the panels loosely with the mesh on the inside and secure them with ties.",
+          "Glass pool barriers and fixed aluminium railings are bolted or core-drilled into the deck and need a contractor to remove them safely. Glass panels are heavy and must be carried upright with suction lifters and edge protection, as described in our guide to [large mirrors and glass](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-large-mirror-glass-dubai).",
+        ],
+        image: blogB253Body,
+        imageAlt:
+          "Stack of composite and timber boards beside a bucket of rusty screws on a villa driveway, with a removal truck behind",
+        imageCaption:
+          "Poles, panels and old fixings are sorted on the driveway so metal can be recycled and reusable parts kept together.",
+      },
+      {
+        heading: "Capping or filling the deck sleeves",
+        paragraphs: [
+          "Once the poles are out, the empty sleeves in the deck are small holes that can trip people, trap small toys and collect water and debris. Most fence suppliers sell flush caps that fit the sleeves; these keep the option of reinstalling the fence later and look neat on stone or tiled decks.",
+          "If the fence will never go back, the sleeves can be filled and sealed by a tiler or pool contractor to match the surrounding deck. Do this before a villa handover, as open sleeves around a pool are often noted at the final inspection.",
+        ],
+      },
+      {
+        heading: "Reuse, resale and recycling",
+        paragraphs: [
+          "Pool fences are expensive to buy new, so a sound removable fence with its gate, poles and caps is easy to sell or pass on to families with toddlers. Measure the total length, count the panels and note the height and colour. Mesh faded or brittle from Dubai's sun is less attractive, but the poles and gate hardware may still be useful.",
+          "Worn fences are separated by material. The table below shows the usual route for each part.",
+        ],
+        table: {
+          caption: "What happens to each part of a pool safety fence",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Mesh panels", "PVC-coated polyester mesh", "Sell or reuse if sound; otherwise licensed disposal"],
+            ["Poles and frames", "Aluminium or fibreglass", "Aluminium to scrap metal; fibreglass to licensed disposal"],
+            ["Self-closing gate and latch", "Aluminium, stainless steel, plastic", "Sell with the fence or scrap the metal parts"],
+            ["Glass barrier panels", "Toughened glass", "Contractor removal; reuse or licensed glass disposal"],
+            ["Deck sleeves and caps", "Plastic or brass", "Keep caps for reinstallation; otherwise recycle by material"],
+            ["Tension clips and fixings", "Stainless steel, plastic", "Bag and scrap the metal"],
+          ],
+        },
+      },
+      {
+        heading: "Clearing the pool area",
+        paragraphs: [
+          "Removing a fence is often part of a wider pool-area refresh with new furniture, lighting or landscaping. Other pool equipment is covered in our guides to [pool pumps and sand filters](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai), [above-ground pools](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-above-ground-pool-in-dubai) and [garden fencing](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-garden-fencing-in-dubai).",
+          "Our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect dismantled fence panels, poles and other poolside items, keeping metal separate for recycling, across [Dubai Hills Estate](https://www.dubaijunkcollection.com/service-areas/dubai-hills-estate) and all villa communities. Glass barriers should be removed by a contractor before collection.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "At what age is it safe to remove a pool fence?",
+        answer:
+          "There is no single age. It depends on whether every child who lives in or visits the villa can swim confidently and understands pool rules, and on how closely the pool is supervised. Many families keep the fence until the youngest child is a strong swimmer, and some reinstall it when young visitors stay.",
+      },
+      {
+        question: "Can a removable pool fence be put back later?",
+        answer:
+          "Yes, if the deck sleeves are capped rather than filled. Store the rolled panels, poles and gate somewhere cool and out of the sun, and keep the caps, clips and instructions together. Check the mesh and latches before reinstalling, as sun-damaged mesh and weak latches reduce its effectiveness.",
+      },
+      {
+        question: "Is a pool cover a substitute for a fence?",
+        answer:
+          "A properly fitted safety cover designed to bear weight can add protection, but lightweight solar or debris covers are not safety devices and can be dangerous if a child gets underneath. Adult supervision remains essential whatever barrier is used. Ask a pool specialist which option suits your pool.",
+      },
+      {
+        question: "Who repairs the deck after a glass pool barrier is removed?",
+        answer:
+          "Usually the contractor who removes the barrier, or a tiler or pool contractor afterwards. Core-drilled holes and base channels need filling and finishing to match the deck. In a rented villa, agree with the landlord who pays for the repair before removal.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-garden-fencing-in-dubai",
+      "how-to-dispose-of-an-above-ground-pool-in-dubai",
+      "how-to-dispose-of-a-pool-pump-and-sand-filter-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book poolside clearance" },
+    sources: [
+      {
+        href: "https://www.who.int/news-room/fact-sheets/detail/drowning",
+        label: "World Health Organization - Drowning fact sheet",
+      },
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-old-makeup-and-cosmetics-in-dubai",
+    title: "How to Dispose of Old Makeup and Cosmetics in Dubai: Expiry, Nail Polish, Aerosols and Packaging",
+    excerpt:
+      "Check expiry symbols, empty products into general waste rather than down the sink, keep nail polish, remover and aerosols apart, and recycle clean glass and plastic packaging.",
+    category: "Eco & Recycling",
+    coverImage: blogB221Body,
+    coverImageAlt:
+      "Hands opening the empty drawers and compartments of a wooden jewellery and accessories armoire",
+    publishedAt: "2026-12-29",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Makeup Disposal", "Cosmetics", "Nail Polish", "Bathroom Declutter"],
+    seoTitle: "How to Dispose of Old Makeup and Cosmetics in Dubai | Guide",
+    seoDescription:
+      "How to dispose of old makeup and cosmetics in Dubai: checking expiry, emptying products safely, nail polish and aerosols, and recycling the packaging.",
+    keyTakeaways: [
+      "Most cosmetics show a period-after-opening symbol, such as 6M or 12M; heat and humidity in Dubai can shorten their life.",
+      "Do not pour liquid makeup, oils or nail products down sinks or drains; wipe or scrape products into general waste instead.",
+      "Nail polish, polish remover and aerosols are flammable and should be kept apart and handled as household hazardous items.",
+      "Clean glass jars, plastic bottles and cardboard boxes can often be recycled once emptied; pumps, droppers and mixed-material compacts usually cannot.",
+      "Unopened, in-date products can be given to friends or to charities that accept sealed toiletries.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of old makeup and cosmetics in Dubai?",
+        paragraphs: [
+          "To dispose of old makeup and cosmetics in Dubai, check expiry dates, then wipe or scrape leftover product into general waste rather than washing it down the sink. Keep nail polish, remover and aerosols apart as hazardous items, recycle clean glass and plastic containers, and give unopened, in-date products to friends or charities.",
+          "Bathroom drawers and dressing tables in Dubai fill up quickly: travel minis, duty-free purchases, gift sets, half-used foundations and sun creams. Heat and humidity make many products separate, smell or change texture faster than the same product would in a cooler climate, so a regular clear-out keeps the drawer usable and avoids using products that may irritate the skin.",
+        ],
+      },
+      {
+        heading: "Check what has expired",
+        paragraphs: [
+          "Most cosmetics carry a small open-jar symbol with a number and the letter M, such as 6M, 12M or 24M, showing how many months the product should be used after opening. Some also have a printed expiry date. Mascara and liquid eyeliner are usually the shortest-lived, while powders last longer.",
+          "Throw away products that have changed colour, smell or texture, separated, or been stored somewhere hot such as a car or a sunny windowsill, whatever the date says. Sun cream that has passed its date or been left in heat may not protect properly.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Write the opening date on products",
+          text: "A small dot of marker with the month you opened a product makes it easy to see when the period-after-opening has passed, especially for mascara, liquid foundation and sun cream.",
+        },
+      },
+      {
+        heading: "Emptying products without blocking drains",
+        paragraphs: [
+          "Do not rinse foundations, creams, oils, balms or nail products down the sink. Oily and waxy products build up in pipes, and chemicals end up in wastewater. Instead, wipe or scrape leftover product onto paper towels or into a bag and put it in general waste, then rinse the empty container lightly if it is going to recycling.",
+          "Powders and pressed palettes can be emptied into general waste. Lipsticks can be twisted out and binned. Products in pumps and droppers are difficult to empty fully, so many end up in general waste whole.",
+        ],
+        image: blogB46Cover,
+        imageAlt:
+          "Man in gloves sorting household chemicals, containers and small items into separate trays on a villa terrace",
+        imageCaption:
+          "Flammable items such as nail polish, remover and aerosols are kept apart from ordinary cosmetics and packaging.",
+      },
+      {
+        heading: "Nail polish, removers, perfumes and aerosols",
+        paragraphs: [
+          "Nail polish, acetone and other removers, nail glue and gel products are flammable solvents. Keep them in their original, tightly closed bottles, away from heat, and treat them as household hazardous items rather than ordinary waste; our [hazardous waste guide](https://www.dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) explains how to store and hand them over. Never mix them or pour them down drains.",
+          "Aerosols such as hairspray, dry shampoo and deodorant should be used up or emptied by spraying outdoors before disposal; never puncture, crush or burn them. Perfumes contain alcohol and are flammable, so keep full or part-full bottles away from heat, and give away perfumes you no longer wear rather than tipping them out.",
+        ],
+        table: {
+          caption: "How to dispose of common cosmetics and their packaging",
+          headers: ["Product", "Leftover product", "Container"],
+          rows: [
+            ["Foundation, creams and lotions", "Wipe or scrape into general waste", "Recycle clean glass or plastic where accepted"],
+            ["Powders, eyeshadows and blushers", "General waste", "Compacts and palettes usually general waste"],
+            ["Mascara and liquid eyeliner", "General waste", "General waste; wands can go to some take-back schemes"],
+            ["Nail polish and remover", "Keep closed; hazardous household item", "Do not recycle with glass while product remains"],
+            ["Perfume", "Give away if wanted; keep away from heat", "Empty glass bottles recycled where accepted"],
+            ["Aerosols", "Use up or empty outdoors", "Empty cans with metal recycling where accepted"],
+          ],
+        },
+      },
+      {
+        heading: "Recycling packaging and giving away unused products",
+        paragraphs: [
+          "Clean, empty glass jars and bottles, rigid plastic bottles and tubs, cardboard boxes and paper inserts can often go into recycling bins or to a recycling centre; our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) lists the routes. Pumps, droppers, mirrored compacts and mixed-material packaging usually cannot be recycled and go in general waste.",
+          "Unopened, in-date products and gift sets can go to friends, family or charities that accept sealed toiletries, but opened makeup should not be donated for hygiene reasons. Some beauty retailers run packaging take-back schemes, so check with the shops where you buy.",
+        ],
+      },
+      {
+        heading: "Clearing a dressing table or bathroom",
+        paragraphs: [
+          "When a dressing table, bathroom cabinet or vanity unit is being cleared for a move, sort cosmetics before the furniture goes. Our guides to [dressing tables](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-dressing-table-in-dubai) and [bathroom vanity units](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-bathroom-vanity-unit-in-dubai) explain how to empty and remove them.",
+          "Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can collect the furniture and bagged general waste in one visit, across [Dubai Marina](https://www.dubaijunkcollection.com/service-areas/dubai-marina) and the rest of Dubai. Keep nail polish, removers and aerosols apart from the general bags so they can be handled safely.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I donate opened makeup in Dubai?",
+        answer:
+          "No. Opened makeup can carry bacteria from previous use, so charities and donation centres do not accept it. Unopened, sealed and in-date products are a different matter: some charities, shelters and community groups accept them, so ask first. Friends and family are usually the easiest recipients.",
+      },
+      {
+        question: "Can empty nail polish bottles be recycled?",
+        answer:
+          "Only if they are completely empty and clean, which is hard to achieve with polish. Bottles with dried polish inside are usually not accepted with glass recycling. Keep part-full bottles closed and treat them as household hazardous items, and put fully dried empty bottles in general waste if recycling is not accepted.",
+      },
+      {
+        question: "How long does makeup last in Dubai's heat?",
+        answer:
+          "Follow the period-after-opening symbol on the pack, but expect products stored in hot cars, bathrooms without air conditioning or sunny windowsills to deteriorate sooner. Liquid and cream products are most affected. Store makeup in a cool, dry drawer in an air-conditioned room to make it last.",
+      },
+      {
+        question: "What should I do with old makeup brushes and sponges?",
+        answer:
+          "Makeup sponges are hygiene items that should be replaced regularly and go in general waste. Good-quality brushes can be washed and reused for years. Worn brushes with mixed handles, metal ferrules and synthetic bristles usually go in general waste, as they are hard to recycle.",
+      },
+    ],
+    relatedSlugs: [
+      "hazardous-waste-disposal-dubai",
+      "how-to-dispose-of-a-dressing-table-in-dubai",
+      "recycling-centres-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a household clear-out" },
+    sources: [
+      {
+        href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
+        label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-print-shop-equipment-in-dubai",
+    title: "How to Dispose of Print Shop Equipment in Dubai: Presses, Guillotines, Inks and Closures",
+    excerpt:
+      "Return leased digital presses, hand inks, solvents and toner to specialist routes, have heavy presses and guillotines dismantled by technicians, sell working kit and scrap the rest.",
+    category: "Commercial & Office",
+    coverImage: blogB163Cover,
+    coverImageAlt:
+      "Technician kneeling beside a large office printer while a colleague takes notes on a tablet in a Dubai office",
+    publishedAt: "2026-12-29",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Print Shop Equipment", "Printing Press", "Commercial Clearance", "E-Waste"],
+    seoTitle: "How to Dispose of Print Shop Equipment in Dubai | Guide",
+    seoDescription:
+      "How to dispose of print shop equipment in Dubai: leased presses, inks and solvents, guillotines and finishing machines, resale, scrap and e-waste.",
+    keyTakeaways: [
+      "Production printers and digital presses are often leased or on service contracts, so return them through the supplier first.",
+      "Inks, solvents, toner, developer and cleaning chemicals are hazardous and need specialist collection, never drains or general waste.",
+      "Offset presses, guillotines and large finishing machines are very heavy and should be dismantled and moved by specialist technicians.",
+      "Working equipment sells to other print shops and dealers; broken machines are mostly steel scrap and e-waste.",
+      "Wipe hard drives in digital presses and print servers, which can hold customer files.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of print shop equipment in Dubai?",
+        paragraphs: [
+          "To dispose of print shop equipment in Dubai, return leased digital presses and wide-format printers to the supplier first. Hand inks, solvents, toner and chemicals to specialist collectors, have presses and guillotines dismantled by technicians, wipe any stored customer files, then sell working equipment and send broken machines to scrap and e-waste recycling.",
+          "Print shops in Al Quoz, Deira, Al Qusais and Dubai's free zones run a mix of equipment: production digital presses, wide-format printers, offset presses, paper guillotines, folders, binders, laminators and plate-making equipment. When a print business closes, moves or upgrades, much of this equipment is too heavy, too specialised or too chemically involved for an ordinary clearance.",
+        ],
+      },
+      {
+        heading: "Leases, service contracts and stored data",
+        paragraphs: [
+          "Production digital presses, high-volume copiers and wide-format printers are frequently leased or supplied under managed print contracts. Check agreements, give notice, and arrange collection with the supplier, who will usually inspect the machine and take back toner, developer and spare parts. Do not sell or scrap leased equipment.",
+          "Digital presses, print servers and RIP workstations store customer artwork, documents and job histories on internal drives. Have the supplier or your IT team wipe or remove the drives before machines leave, and keep a record. Our guide to [office photocopiers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-photocopier-in-dubai) explains drive removal in more detail.",
+        ],
+      },
+      {
+        heading: "Inks, solvents, toner and chemicals",
+        paragraphs: [
+          "Printing inks, solvent and eco-solvent inks, cleaning solvents, fountain solutions, plate chemicals, toner and developer are hazardous materials. Keep them in sealed, labelled original containers, never mix them, and hand them to a licensed hazardous waste collector or back to the supplier. Rags and wipes soaked in solvent are a fire risk and must be stored in closed metal containers until collection.",
+          "Never pour inks or chemicals down sinks or drains, and do not include them in a furniture or scrap load. Our [hazardous waste guide](https://www.dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) covers smaller quantities, but commercial volumes need a specialist.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Guillotines and presses are dangerous to move",
+          text: "Paper guillotines have heavy, extremely sharp blades and offset presses can weigh several tonnes. Blades should be removed or locked by a technician, and heavy machines moved only with suitable lifting equipment and trained crews.",
+        },
+      },
+      {
+        heading: "Selling and moving heavy equipment",
+        paragraphs: [
+          "There is a regional second-hand market for printing equipment, and dealers buy offset presses, guillotines, folders and finishing machines for refurbishment and export. List the make, model, year, impression count or usage, sheet size and service history, and keep manuals and spare parts with each machine.",
+          "Heavy machines often need to be partly dismantled, crated or skated out of the building by specialist riggers, especially where they sit on upper floors or in tight units. Plan access, floor loading and loading bay bookings with the landlord before the move.",
+        ],
+        image: blogB163Body,
+        imageAlt:
+          "Two crew members in hi-vis vests moving a large office printer on a trolley beside crates near a service lift",
+        imageCaption:
+          "Printers and finishing machines are moved on trolleys and crated where needed, after consumables and drives are dealt with.",
+        table: {
+          caption: "Print shop equipment and the usual disposal route",
+          headers: ["Equipment", "Main hazards", "Best route"],
+          rows: [
+            ["Production digital press or copier", "Leases, stored files, toner", "Return to supplier if leased; wipe drives; sell or e-waste"],
+            ["Wide-format printer", "Ink systems, stored files", "Return if leased; flush or remove inks; sell or e-waste"],
+            ["Offset press", "Weight, inks, solvents", "Dealer or rigger removal; sell or scrap steel"],
+            ["Paper guillotine", "Sharp blade, weight", "Technician secures blade; sell or scrap"],
+            ["Folders, binders and laminators", "Moving parts, electronics", "Sell; otherwise scrap and e-waste"],
+            ["Inks, solvents and chemicals", "Flammable and toxic", "Licensed hazardous waste collector or supplier take-back"],
+          ],
+        },
+      },
+      {
+        heading: "Scrap, e-waste and paper waste",
+        paragraphs: [
+          "Machines that cannot be sold are mostly steel and aluminium with motors, electronics and rollers. Once inks, toner and chemicals have been removed, frames go to scrap metal recycling and control panels, computers and electronics go to e-waste. Smaller office machines are covered in our guides to [office plotters](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-plotter-in-dubai), [laminators](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-laminator-in-dubai) and [paper cutters](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-paper-cutter-in-dubai).",
+          "Paper offcuts, spoiled sheets and cardboard are recyclable if kept clean and dry. Printed material containing customer data should be shredded or sent for secure destruction rather than recycled loose.",
+        ],
+      },
+      {
+        heading: "Planning the clearance",
+        paragraphs: [
+          "Plan the job in stages: finish or transfer customer work and files, return leased equipment, arrange hazardous waste collection, sell machines and let buyers collect, then bring in riggers or technicians for heavy items, and finally clear furniture, racking, paper and general waste before handover.",
+          "Our [commercial and warehouse clearance team](https://www.dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can remove disconnected equipment, furniture, racking, paper and general waste, keeping metal and e-waste separate, across [Al Quoz](https://www.dubaijunkcollection.com/service-areas/al-quoz) and all Dubai business areas. Inks and chemicals must go to a licensed collector before we load. Send an equipment list and photos on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a print shop sell its used presses abroad?",
+        answer:
+          "Often, yes. Dealers buy used presses and finishing equipment for markets in the region and beyond, and handle dismantling and shipping. Export involves documentation and customs procedures, so working through an experienced dealer is usually simpler than arranging it yourself.",
+      },
+      {
+        question: "What should we do with unused ink cartridges and toner?",
+        answer:
+          "Unopened, in-date consumables can often be sold, returned to the supplier or given to another print shop using the same machines. Used cartridges and waste toner should go back through supplier take-back schemes or to a specialist recycler, not into general waste.",
+      },
+      {
+        question: "How long does it take to clear a print shop?",
+        answer:
+          "A small digital print shop can often be cleared in a day or two once leased machines are collected. A larger operation with offset presses and finishing lines can take a week or more because of rigging, dealer collections and hazardous waste pickups. An equipment list helps plan the order of work.",
+      },
+      {
+        question: "Do we need to clean the unit before handover?",
+        answer:
+          "Usually, yes. Landlords expect ink stains, chemical residues, paper dust and machine anchors to be dealt with according to the lease. Check the reinstatement clause, arrange specialist cleaning for ink and solvent stains, and agree the handover condition before the final inspection.",
+      },
+      {
+        question: "Who takes away waste paper and offcuts from a print shop?",
+        answer:
+          "Clean paper offcuts, spoiled sheets and cardboard can go to paper recyclers, and many collect regularly from print businesses. Keep paper dry and free of plastic, foil and laminated material. Printed customer documents should be shredded or securely destroyed rather than recycled loose.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-an-office-photocopier-in-dubai",
+      "how-to-dispose-of-an-office-plotter-in-dubai",
+      "hazardous-waste-disposal-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book print shop clearance" },
     sources: [
       {
         href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
