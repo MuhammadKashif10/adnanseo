@@ -1548,7 +1548,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How to recycle in Dubai: the resident overview",
         paragraphs: [
           "Recycling in Dubai is organized through municipal color-coded community bins, 24/7 Smart Sustainability Oasis drop-off centers, certified electronic waste facilities, and licensed private collection fleets. Residents can recycle paper, cardboard, plastics, metals, glass, e-waste, and large appliances across designated neighborhood facilities.",
-          "Under the Dubai Integrated Waste Management Strategy 2041, the emirate aims to divert over 75% of municipal solid waste away from landfills, encouraging residents to adopt structured sorting and recycling habits.",
+          "Under the Dubai Integrated Waste Management Strategy 2041, the emirate aims to divert over 75% of municipal solid waste away from landfills, encouraging residents to adopt structured sorting and recycling habits. For everyday kitchen plastics, see our guide on [how to dispose of plastic food containers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-plastic-food-containers-in-dubai).",
         ],
       },
       {
@@ -3838,7 +3838,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How to clear an office in Dubai",
         paragraphs: [
           "To clear an office in Dubai, start by reading the lease to establish what condition the unit must be handed back in, then secure building management approval and a service lift booking for the removal dates. Work outwards from storage and unused areas, handle IT and records separately, and leave occupied desks until last so the business keeps operating.",
-          "The clearance itself is rarely the constraint. Approvals, access windows, and the reinstatement scope are what set the timeline, and all three are decided by other people.",
+          "The clearance itself is rarely the constraint. Approvals, access windows, and the reinstatement scope are what set the timeline, and all three are decided by other people. The kitchen often needs its own plan; see our guide on [disposing of an office pantry](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-pantry-in-dubai).",
         ],
       },
       {
@@ -13222,7 +13222,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "To dispose of a gazebo or pergola in Dubai, detach sun-rotted canvas covers, dismantle overhead beams and rafters systematically, and unbolt ground footings from patio pavers. Separate recyclable aluminum and structural timber from general waste, then arrange licensed private bulky collection to haul oversized beams to approved municipal recovery facilities.",
           "In private villa communities across Dubai—such as Arabian Ranches, Dubai Hills Estate, The Springs, and Damac Hills—backyard shade structures are essential for surviving blistering summer heat. However, after three to five years of relentless ultraviolet radiation, intense humidity, and seasonal shamal dust storms, shade structures deteriorate dramatically. Canvas canopies tear into ribbons, timber rafters crack and bow, and metal pop-up frames seize with sand and surface corrosion.",
-          "When it is time to move home, refresh landscaping, or prepare a property for handover, disposing of a large pergola or gazebo presents unique physical and logistical hurdles. These bulky assemblies cannot simply be tossed into community trash bins or left on pavements, where municipal enforcement officers issue instant environmental fines.",
+          "When it is time to move home, refresh landscaping, or prepare a property for handover, disposing of a large pergola or gazebo presents unique physical and logistical hurdles. These bulky assemblies cannot simply be tossed into community trash bins or left on pavements, where municipal enforcement officers issue instant environmental fines. Larger seasonal tents are covered in our guide on [disposing of a majlis tent](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-majlis-tent-in-dubai).",
         ],
       },
       {
@@ -13661,7 +13661,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Sort by condition before material",
         paragraphs: [
-          "Lay everything out on the counter and make three piles. The first is cookware someone could use tomorrow: flat bases, intact handles, lids that fit and coatings without scratches. The second is metal that has had its day. The third is anything that is not metal at all, such as glass bakeware, ceramic dishes, stoneware and crockery.",
+          "Lay everything out on the counter and make three piles. The first is cookware someone could use tomorrow: flat bases, intact handles, lids that fit and coatings without scratches. The second is metal that has had its day. The third is anything that is not metal at all, such as glass bakeware, ceramic dishes, stoneware and crockery. Plastic tubs and lunch boxes are covered in our guide on [plastic food containers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-plastic-food-containers-in-dubai).",
           "Be honest about the first pile. Donation centres sort through large volumes of kitchenware and set aside items that are scorched, sticky with old grease or missing parts. A wash and a scrub with a paste of baking soda takes ten minutes and makes the difference between a pan that is used and one that is thrown away at the sorting table.",
         ],
         table: {
@@ -14862,7 +14862,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Cool, depressurize and drain it before collection",
         paragraphs: [
-          "Switch the machine off after its final cycle and leave it unplugged until every metal surface is cold. Empty the reservoir, drip tray, capsule drawer and used-ground container. On a manual espresso machine, release the portafilter only after the pressure gauge returns to zero; never force a locked group head or loosen a boiler fitting.",
+          "Switch the machine off after its final cycle and leave it unplugged until every metal surface is cold. Empty the reservoir, drip tray, capsule drawer and used-ground container. On a manual espresso machine, release the portafilter only after the pressure gauge returns to zero; never force a locked group head or loosen a boiler fitting. Clearing a whole office kitchen is covered in our [office pantry guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-pantry-in-dubai).",
           "Do not run another cleaning cycle if the fault involves leaking, tripping power or a burning smell. Wipe the exterior, stand the machine upright on an absorbent towel and tell the collector what failed. Follow only the manufacturer’s user-cleaning instructions; do not open the electrical casing.",
         ],
         callout: { type: "warning", title: "A boiler is not a DIY dismantling job", text: "Espresso boilers, capacitors and heating circuits can remain hazardous after unplugging. Remove only user-serviceable trays, tanks and brew parts; leave sealed electrical and pressure components intact." },
@@ -20138,7 +20138,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Count the pieces before you decide anything",
         paragraphs: [
-          "Lay the set out and count it by type: seat cushions, back cushions, armrests and corners. Note the length of the seat runs, since custom majlis is usually made to the wall measurements of one particular room. A buyer furnishing a room of a similar size will ask for the run length before anything else, and a set with two cushions missing is far harder to place.",
+          "Lay the set out and count it by type: seat cushions, back cushions, armrests and corners. Note the length of the seat runs, since custom majlis is usually made to the wall measurements of one particular room. A buyer furnishing a room of a similar size will ask for the run length before anything else, and a set with two cushions missing is far harder to place. If the seating comes from an outdoor majlis tent, our [majlis tent guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-majlis-tent-in-dubai) covers taking down the canvas and frame.",
           "Check the condition piece by piece. Majlis rooms get heavy use when guests visit and very little the rest of the year, so one end of a set is often faded by the window while the corner nobody sits in looks new. Sort the good pieces from the tired ones now, because that split decides whether the set goes for reuse as one lot or in two directions.",
         ],
       },
@@ -31980,6 +31980,406 @@ export const blogPosts: BlogPost[] = [
       "hazardous-waste-disposal-dubai",
     ],
     serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book print shop clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-majlis-tent-in-dubai",
+    title: "How to Dispose of a Majlis Tent in Dubai: Canvas, Steel Frames, Carpets and Lighting",
+    excerpt:
+      "Take down lighting and AC first, dry and fold or cut the canvas, dismantle the steel frame for scrap, reuse or donate carpets and cushions, and fill anchor holes in the garden.",
+    category: "Villa & Garden",
+    coverImage: blogB197Cover,
+    coverImageAlt:
+      "Traditional majlis floor seating with red patterned cushions and partly dismantled frame pieces on the floor of a Dubai villa room",
+    publishedAt: "2026-12-30",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Majlis Tent", "Outdoor Tent", "Villa Garden", "Winter Majlis"],
+    seoTitle: "How to Dispose of a Majlis Tent in Dubai | Garden Guide",
+    seoDescription:
+      "How to dispose of a majlis tent in Dubai: removing lighting and AC safely, drying and folding canvas, dismantling the frame, and reusing carpets and cushions.",
+    keyTakeaways: [
+      "Have an electrician disconnect lights, sockets, fans and portable AC units before the tent comes down.",
+      "Never fold or bag damp canvas; dry it fully in the sun first so it can be stored, sold or reused.",
+      "Galvanised steel and aluminium frames go to scrap metal or resale; canvas and PVC covers go to reuse or licensed disposal.",
+      "Majlis carpets, floor cushions and low tables can be reused, sold or donated separately from the tent.",
+      "In managed communities, check rules on temporary structures and remove ground anchors and pegs completely.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a majlis tent in Dubai?",
+        paragraphs: [
+          "To dispose of a majlis tent in Dubai, have an electrician disconnect lights, fans and air conditioning first. Clear out carpets and cushions, dry the canvas fully before folding or cutting it, then dismantle the steel or aluminium frame for resale or scrap and remove every peg and ground anchor from the garden.",
+          "Many Emirati and expat families put up a majlis tent in the villa garden or on a large terrace for the cooler months, for Ramadan gatherings, weddings and family events. Some are rented and taken down by the supplier; others are bought and left up for several seasons until the canvas fades, the frame rusts or the family moves. Taking one down properly avoids damaged canvas, injuries from heavy frame sections and holes left in lawns and paving.",
+        ],
+      },
+      {
+        heading: "Check whether the tent is rented",
+        paragraphs: [
+          "Event and majlis tents are often rented from tent companies that install and remove them. If yours is rented, contact the supplier to arrange collection; do not dismantle or dispose of it yourself. Rented carpets, chairs, heaters and AC units usually go back with the tent.",
+          "For tents you own, check whether your community or landlord has rules on temporary structures in gardens or on roof terraces, particularly in managed villa communities. Removal is usually straightforward, but gardens and paving should be returned to their original condition.",
+        ],
+      },
+      {
+        heading: "Disconnect lighting, fans and air conditioning",
+        paragraphs: [
+          "Majlis tents often have string lights, chandeliers, sockets, fans, heaters or portable air conditioners powered from the villa through outdoor cables. Switch these off and have an electrician disconnect any hard-wired circuits before dismantling begins. Never leave cut or exposed cables in the garden.",
+          "Portable AC units and heaters can be reused, sold or recycled; refrigerant-based AC units need proper recycling, as covered in our [portable air conditioner guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-portable-air-conditioner-in-dubai). Lighting and cables go to e-waste if they are not being kept.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Large frame sections need several people",
+          text: "Steel majlis tent frames are heavy and can swing or collapse when bolts are removed. Work with enough people, take the canvas off before the frame, and dismantle from the top down with each section supported.",
+        },
+      },
+      {
+        heading: "Taking down the canvas and frame",
+        paragraphs: [
+          "Remove carpets, cushions, low tables and decorations first so nothing is damaged. Then unlace or unclip the side walls and roof canvas. Let the canvas dry completely in the sun before folding; damp canvas left folded in a store will mildew and smell within days in Dubai's humidity.",
+          "Unbolt the frame from the top down: ridge and roof members first, then rafters, then uprights and base plates. Bag bolts and connectors by section if the tent is being sold, and pull every peg, stake and ground anchor out of the lawn or paving.",
+        ],
+        image: blogB224Cover,
+        imageAlt:
+          "Two crew members carrying a long folding table across a villa driveway towards a removal truck",
+        imageCaption:
+          "Frame sections, tables and furniture are carried out in pieces so the garden and driveway stay undamaged.",
+      },
+      {
+        heading: "Sorting canvas, frames and furnishings",
+        paragraphs: [
+          "A complete tent in good condition, with its canvas, frame and fittings, sells well before the winter season and Ramadan. Worn tents are separated by material: steel and aluminium frames are scrap metal, while canvas and PVC covers can be reused as ground sheets, shade or covers, or sent to licensed disposal.",
+          "The furnishings are often worth more than the tent. Majlis carpets, floor cushions and low tables can be reused indoors, sold or donated; our [majlis seating guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-majlis-seating-in-dubai) and [old rugs guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-rugs-in-dubai) explain the options.",
+        ],
+        table: {
+          caption: "What happens to each part of a majlis tent",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Frame, rafters and uprights", "Galvanised steel or aluminium", "Sell with the tent, or scrap metal recycling"],
+            ["Roof and side canvas", "Canvas, polyester or PVC", "Dry and sell or reuse; otherwise licensed disposal"],
+            ["Pegs, stakes and ground anchors", "Steel", "Scrap metal recycling"],
+            ["Lights, cables and sockets", "Electrical and electronic", "Keep or e-waste recycling"],
+            ["Portable AC units and heaters", "Appliances, refrigerant", "Reuse, sell, or appliance recycling"],
+            ["Carpets, cushions and low tables", "Textiles, foam, timber", "Reuse, sell or donate; worn items to disposal"],
+          ],
+        },
+      },
+      {
+        heading: "Restoring the garden and booking a collection",
+        paragraphs: [
+          "Once the tent is gone, fill peg and anchor holes in lawns, water and reseed or patch the grass, and repair or replace any paving disturbed by base plates. Check for stray screws, cable ties and peg fragments before children and pets use the area again.",
+          "Our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect dismantled frames, canvas, carpets and furnishings, keeping metal and e-waste separate, across [Al Barsha](https://www.dubaijunkcollection.com/service-areas/al-barsha) and all villa communities. Smaller pop-up structures are covered in our [gazebo guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-gazebo-in-dubai).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How should I store a majlis tent between seasons?",
+        answer:
+          "Clean and dry every part before storage. Fold canvas loosely and store it in breathable bags off the floor, ideally in an air-conditioned room, as heat and humidity cause mildew and weaken fabric. Bag and label frame connectors by section, and keep a photo of the assembled tent to make the next set-up easier.",
+      },
+      {
+        question: "Can old tent canvas be reused?",
+        answer:
+          "Often. Sound canvas can be cut and reused as ground sheets, shade covers, car or furniture covers, or garden tarpaulins. Canvas that is torn, mouldy or brittle from sun exposure has little reuse value and is better sent to licensed disposal.",
+      },
+      {
+        question: "Who takes down a rented majlis tent?",
+        answer:
+          "The rental company normally dismantles and collects the tent, furnishings and any equipment it supplied, according to the rental agreement. Confirm the collection date, keep the area clear, and check that nothing of yours, such as personal carpets or cushions, is taken by mistake.",
+      },
+      {
+        question: "Do I need permission to put up or remove a majlis tent?",
+        answer:
+          "Rules depend on your community, landlord and the tent's size and duration. Some managed communities and landlords restrict temporary structures or require notice. Check before installation, and remove the tent and restore the garden when required.",
+      },
+      {
+        question: "Can a majlis tent be sold after one season?",
+        answer:
+          "Yes. Complete tents in good condition, with all frame parts, canvas and fixings, sell well before winter and Ramadan, when demand peaks. Photograph the tent assembled, list its dimensions, frame material and any included lighting or furnishings, and keep the parts bagged and labelled so the buyer can rebuild it easily.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-majlis-seating-in-dubai",
+      "how-to-dispose-of-a-gazebo-in-dubai",
+      "how-to-dispose-of-old-rugs-in-dubai",
+    ],
+    serviceLink: { href: "/services/garden-waste-removal", label: "Book garden clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-plastic-food-containers-in-dubai",
+    title: "How to Dispose of Plastic Food Containers in Dubai: Reuse, Recycling Codes and Stained Tubs",
+    excerpt:
+      "Keep a matched set with lids, reuse sound tubs for storage, recycle clean containers where the recycling code is accepted, and bin cracked, stained or greasy plastic.",
+    category: "Eco & Recycling",
+    coverImage: blogB142Body,
+    coverImageAlt:
+      "Gloved hands cleaning a removable plastic basket and tray on a kitchen counter beside a cardboard box",
+    publishedAt: "2026-12-30",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Plastic Containers", "Food Storage", "Recycling", "Kitchen Declutter"],
+    seoTitle: "How to Dispose of Plastic Food Containers in Dubai | Guide",
+    seoDescription:
+      "How to dispose of plastic food containers in Dubai: what to keep, reusing tubs, recycling codes, takeaway tubs, and when stained plastic goes in the bin.",
+    keyTakeaways: [
+      "Match every container to a lid first; containers without lids are the main source of clutter.",
+      "Clean, rigid plastic tubs can often go into recycling bins, but greasy or food-soiled containers contaminate the load.",
+      "The number inside the recycling triangle shows the plastic type; check what your local bins accept.",
+      "Cracked, warped, stained or smelly containers should not be used for food and usually go in general waste.",
+      "Sound containers make useful storage for garages, crafts and toys long after they stop being used for food.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of plastic food containers in Dubai?",
+        paragraphs: [
+          "To dispose of plastic food containers in Dubai, match every container to its lid and keep a usable set. Reuse spare tubs for non-food storage, rinse clean containers and put them in recycling where the plastic type is accepted, and put cracked, warped, stained or greasy containers in general waste.",
+          "Most Dubai kitchens have a cupboard that falls out every time it is opened: takeaway tubs from food delivery, mismatched storage boxes, lunch boxes, and lids with no partner. Delivery culture means new containers arrive every week, so a regular clear-out keeps the cupboard usable and stops stained, worn plastic being used for food.",
+        ],
+      },
+      {
+        heading: "Sort what to keep",
+        paragraphs: [
+          "Empty the cupboard and match every container to a lid. Set aside anything without a partner, anything cracked, warped by the dishwasher or microwave, deeply stained, scratched inside or holding a smell that will not wash out. These are no longer good for food.",
+          "Keep a sensible set in a few sizes that stack, and favour containers that are labelled as food-safe, microwave-safe and dishwasher-safe. Glass containers with lids are a durable alternative for leftovers and reheating. Before buying more, count how many containers your household actually uses in a typical week; for most families that number is far smaller than the cupboard suggests.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Store lids standing up",
+          text: "Keep lids upright in a file sorter or a separate box and nest containers by size. It makes missing lids obvious and stops the cupboard filling up again.",
+        },
+      },
+      {
+        heading: "Reuse spare containers",
+        paragraphs: [
+          "Containers that are no longer ideal for food can still be useful around the home: storing screws and hardware, craft supplies, toys, seeds, sewing kits, or sorting small items in drawers. Schools, nurseries and community craft groups sometimes welcome clean tubs, so ask before dropping them off.",
+          "Takeaway containers are usually thinner and designed for single or limited use. Reuse them a few times for non-food storage if you like, but do not keep reheating food in them.",
+        ],
+      },
+      {
+        heading: "Recycling codes and what Dubai bins accept",
+        paragraphs: [
+          "Most plastic containers carry a recycling triangle with a number from 1 to 7 showing the plastic type. Clean, rigid containers in common plastics are often accepted in community recycling bins and at recycling centres, while some types are not. Check the signage on your local bins, and see our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) for drop-off routes.",
+          "Recycling only works when containers are empty, rinsed and dry. Grease and food residue contaminate paper and plastic in the same bin and can send a whole load to landfill. Black plastic trays and mixed-material containers are often difficult to sort and may not be accepted.",
+        ],
+        image: blogB49Body,
+        imageAlt:
+          "Sorted items, flattened boxes, crates and bags staged outside a Dubai villa for separate collection",
+        imageCaption:
+          "Clean, sorted recycling is far more likely to be recycled than mixed bags of food-soiled packaging.",
+        table: {
+          caption: "What to do with common plastic food containers",
+          headers: ["Container", "If clean and sound", "If damaged or soiled"],
+          rows: [
+            ["Rigid storage boxes with lids", "Keep, reuse or recycle where accepted", "General waste"],
+            ["Takeaway tubs", "Reuse for non-food storage or recycle when clean", "General waste if greasy"],
+            ["Lunch boxes and bento boxes", "Pass on or keep", "Recycle parts by material where possible; otherwise general waste"],
+            ["Black plastic trays", "Reuse", "Often not accepted in recycling; general waste"],
+            ["Containers with silicone seals or metal clips", "Keep or pass on", "Remove seals and clips; plastic body to recycling where accepted"],
+            ["Lids without containers", "Recycle clean lids where accepted", "General waste"],
+          ],
+        },
+      },
+      {
+        heading: "When plastic belongs in the bin",
+        paragraphs: [
+          "Containers that are cracked, brittle, warped, deeply stained, scratched inside or that hold persistent smells should not be used for food. If they are clean and the plastic type is accepted, they can still go to recycling; otherwise they go in general waste.",
+          "Do not burn plastic containers or put them in garden green waste. Lunch boxes with built-in ice packs or electric heating elements are mixed items: remove the electric part for e-waste, and put the rest in general waste.",
+        ],
+      },
+      {
+        heading: "Clearing the kitchen during a move",
+        paragraphs: [
+          "A move is the perfect moment to reset the container cupboard. Pack one matched set with lids, recycle clean spares, and leave the rest out of the moving boxes. Our guides to [old pots and pans](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-pots-and-pans-in-dubai) and [how to recycle in Dubai](https://www.dubaijunkcollection.com/blog/how-to-recycle-in-dubai) cover the rest of the kitchen.",
+          "Our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take bagged kitchen clutter along with larger items in one visit, anywhere from [Jumeirah Village Circle](https://www.dubaijunkcollection.com/service-areas/jumeirah-village-circle) to the villa communities.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I put takeaway containers in the recycling bin?",
+        answer:
+          "Clean, rigid plastic takeaway containers in an accepted plastic type often can be recycled. Greasy, food-soiled containers should be rinsed first or put in general waste, as they contaminate recycling. Foam and black plastic containers are frequently not accepted, so check your local bin's signs.",
+      },
+      {
+        question: "How long should plastic food containers be used?",
+        answer:
+          "There is no fixed date, but replace containers once they are cracked, warped, cloudy, scratched inside, stained or holding smells. Follow the manufacturer's guidance on microwave and dishwasher use, as heat speeds up wear. Thin takeaway containers are designed for limited use and should not be reused for reheating.",
+      },
+      {
+        question: "Are glass containers better than plastic?",
+        answer:
+          "Glass containers are durable, do not stain or hold smells, and handle reheating well, so many households switch to them for leftovers. They are heavier and can break, so plastic still suits lunch boxes and children. Glass storage containers usually go to general waste when broken, not bottle recycling.",
+      },
+      {
+        question: "What should I do with lids that have lost their containers?",
+        answer:
+          "Clean rigid plastic lids can go to recycling where that plastic type is accepted. Lids with silicone seals should have the seal removed first. Small lids and flexible ones often fall through sorting machines, so if your local bins do not accept them, put them in general waste.",
+      },
+      {
+        question: "Are plastic containers safe to reuse for hot food?",
+        answer:
+          "Only if the container is labelled as microwave-safe and heat-resistant, and it is in good condition. Thin takeaway containers are not designed for repeated reheating. Containers that are scratched, cloudy or warped from heat should be retired from food use and reused for non-food storage or disposed of.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-recycle-in-dubai",
+      "recycling-centres-in-dubai",
+      "how-to-dispose-of-old-pots-and-pans-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household collection" },
+    sources: [
+      {
+        href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
+        label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
+      },
+      {
+        href: "https://www.dm.gov.ae/help-and-support/",
+        label: "Dubai Municipality - Recycle centres and locations",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-an-office-pantry-in-dubai",
+    title: "How to Dispose of an Office Pantry in Dubai: Fridges, Coffee Machines, Water Dispensers and Fit-Out",
+    excerpt:
+      "Return leased coffee machines and water dispensers, empty and defrost fridges, sell or donate working appliances, and coordinate sink and cabinet removal with the fit-out handover.",
+    category: "Commercial & Office",
+    coverImage: blogB119Cover,
+    coverImageAlt:
+      "Stainless steel espresso machine with portafilter and water tank on a marble counter in a bright Dubai kitchen",
+    publishedAt: "2026-12-30",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Office Pantry", "Office Kitchen", "Office Relocation", "Commercial Clearance"],
+    seoTitle: "How to Dispose of an Office Pantry in Dubai | Office Guide",
+    seoDescription:
+      "How to dispose of an office pantry in Dubai: returning leased coffee machines and water dispensers, clearing fridges, selling appliances and fit-out removal.",
+    keyTakeaways: [
+      "Coffee machines, water dispensers and vending units in offices are often leased or supplied, so return them through the supplier first.",
+      "Empty, clean and defrost fridges and freezers at least a day before collection to avoid leaks and smells.",
+      "Working microwaves, kettles, fridges and dishwashers sell or donate easily; broken ones go to appliance and e-waste recycling.",
+      "Sinks, cabinets and built-in appliances are part of the fit-out and need plumbing and electrical disconnection before removal.",
+      "Food, drinks and cleaning chemicals must be cleared and handled separately from appliances and furniture.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an office pantry in Dubai?",
+        paragraphs: [
+          "To dispose of an office pantry in Dubai, return leased coffee machines, water dispensers and vending units to their suppliers first. Clear food and chemicals, defrost and clean fridges, sell or donate working appliances, and have sinks, cabinets and built-in appliances disconnected by plumbers and electricians before the fit-out is removed.",
+          "Almost every office in Dubai has a pantry or kitchenette: a fridge or two, a microwave, kettle, coffee machine, water dispenser, perhaps a dishwasher and a set of cabinets with a sink. When a company relocates, downsizes or returns a unit to shell condition, the pantry is a small space with a surprising number of different disposal routes.",
+        ],
+      },
+      {
+        heading: "Return leased and supplied equipment",
+        paragraphs: [
+          "Coffee machines in offices are commonly supplied by coffee companies on contracts linked to bean or capsule orders. Water dispensers are often provided by water suppliers on a subscription, and vending machines and snack fridges by vending operators. Check contracts, give notice, and arrange collection with each supplier before the clearance date.",
+          "Keep a list of supplier-owned items and label them clearly so movers and clearance crews leave them in place. Our guides to [coffee machines](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-coffee-machine-in-dubai), [water dispensers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-water-dispenser-dubai) and [vending machines](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-vending-machine-in-dubai) explain how to prepare each one.",
+        ],
+      },
+      {
+        heading: "Clearing food, drinks and cleaning products",
+        paragraphs: [
+          "Announce a pantry clear-out date to staff so personal food and mugs are taken home. Throw away out-of-date food, and offer sealed, in-date food and drinks to staff or a food donation programme that accepts them. Empty and rinse bottles and cans for recycling.",
+          "Cleaning products, dishwasher tablets and descalers should be used up, passed to the building's cleaning team or handled as household chemicals, never poured down the pantry sink in bulk. Fire blankets and extinguishers in the pantry usually belong to the building and stay in place.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Defrost fridges the day before",
+          text: "Switch off and empty fridges and freezers at least 24 hours before collection, prop the doors open and put towels underneath. Wet fridges leak in lifts and vehicles and can be refused by buyers.",
+        },
+      },
+      {
+        heading: "Selling, donating and recycling appliances",
+        paragraphs: [
+          "Working fridges, microwaves, kettles, toasters, dishwashers and coffee machines owned by the company can be sold to staff, sold through classifieds, or donated to charities and community organisations that accept appliances. Clean them, include manuals and cables, and test them before passing them on.",
+          "Broken appliances go to appliance and e-waste recycling. Fridges and freezers contain refrigerants and must be recycled through facilities that recover them, as explained in our [old fridge guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-fridge-in-dubai).",
+        ],
+        image: blogB66Cover,
+        imageAlt:
+          "Two uniformed crew members wheeling a large stainless steel fridge on a hand truck through a modern kitchen",
+        imageCaption:
+          "Fridges are defrosted, strapped upright and moved on hand trucks so they do not leak or damage floors.",
+        table: {
+          caption: "Office pantry items and the usual disposal route",
+          headers: ["Item", "Owner check", "Best route"],
+          rows: [
+            ["Coffee machine", "Often supplier-owned", "Return to supplier; sell or e-waste if owned"],
+            ["Water dispenser", "Usually supplier-owned", "Return dispenser and bottles to the water company"],
+            ["Fridge or freezer", "Company-owned or building-supplied", "Sell or donate; recycle with refrigerant recovery"],
+            ["Microwave, kettle, toaster", "Company-owned", "Sell, donate or e-waste recycling"],
+            ["Dishwasher and built-in oven", "Part of fit-out", "Plumber or electrician disconnects; sell or recycle"],
+            ["Sink and cabinets", "Part of fit-out", "Remove with fit-out; cabinets to timber recycling or disposal"],
+          ],
+        },
+      },
+      {
+        heading: "Removing sinks, cabinets and built-in appliances",
+        paragraphs: [
+          "Pantry cabinets, worktops, sinks, built-in dishwashers and under-counter fridges are usually part of the office fit-out. Check the lease to see whether they must be removed to return the unit to shell condition or left for the landlord. A plumber should isolate and cap water and drain connections, and an electrician should disconnect hard-wired appliances and sockets.",
+          "Once disconnected, cabinets can be dismantled, worktops lifted and appliances removed. Stone worktops must be carried on edge. Coordinate the timing with the rest of the office clearance described in our [office clearance guide](https://www.dubaijunkcollection.com/blog/how-to-clear-an-office-in-dubai).",
+        ],
+      },
+      {
+        heading: "Planning the pantry clearance",
+        paragraphs: [
+          "Plan the pantry last in an office move: staff still need coffee and water until the final days. Return supplier equipment, clear food, defrost fridges, then remove appliances and finally any fit-out. Book the service lift and loading bay with building management for appliances and cabinets.",
+          "If the company is moving rather than closing, decide early which appliances will go to the new office. Moving a good fridge, microwave and coffee machine is usually cheaper than buying new, but check that they fit the new pantry and that supplier contracts can be transferred to the new address.",
+          "Our [office junk removal team](https://www.dubaijunkcollection.com/services/office-junk-removal) can remove disconnected pantry appliances, cabinets, tables and chairs along with the rest of the office, keeping appliances for recycling, across [Business Bay](https://www.dubaijunkcollection.com/service-areas/business-bay) and all Dubai business districts. Send photos of the pantry on WhatsApp for a fixed quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Who removes the office water dispenser?",
+        answer:
+          "Usually the water supplier that provided it. Contact them to end the subscription and arrange collection of the dispenser, full and empty bottles, and any stands. Drain and dry the dispenser before collection, and keep the account details and last invoice handy.",
+      },
+      {
+        question: "Can office pantry food be donated?",
+        answer:
+          "Sealed, in-date packaged food and drinks can often be donated through food banks or community programmes that accept corporate donations, or shared with staff. Opened, perishable or out-of-date food should be thrown away. Check the receiving organisation's rules before arranging a collection.",
+      },
+      {
+        question: "Do we have to remove the pantry cabinets when we move out?",
+        answer:
+          "It depends on the lease. Some landlords require the unit returned to shell condition, which includes removing the pantry fit-out, while others prefer it left for the next tenant. Read the reinstatement clause and agree the handover condition with the landlord before booking removal.",
+      },
+      {
+        question: "How early should we plan the pantry clear-out?",
+        answer:
+          "Give suppliers notice as early as your contracts require, often several weeks for coffee and water agreements. Schedule food clearance and fridge defrosting in the final week, and book appliance and fit-out removal for after staff have moved, so the office can still function until the last day.",
+      },
+      {
+        question: "What should we do with pantry crockery, cutlery and mugs?",
+        answer:
+          "Offer them to staff first, then to charities, community groups or another office. Chipped mugs and broken crockery should be wrapped and put in general waste, not glass recycling. Stainless steel cutlery can go to metal recycling if it is not being reused.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-coffee-machine-in-dubai",
+      "how-to-dispose-of-water-dispenser-dubai",
+      "how-to-clear-an-office-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office clearance" },
     sources: [
       {
         href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",

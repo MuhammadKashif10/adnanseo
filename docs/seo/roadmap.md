@@ -1176,6 +1176,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B307 differs from B274 (garden fencing and privacy screens), B304 (above-ground pools) and B256 (pool pumps) through child drowning-risk checks before removal, landlord-fitted barrier ownership, lifting tensioned mesh panels and poles from deck sleeves, flush caps versus filled sleeves, and glass barrier contractor removal. B308 differs from the hazardous waste guide, B240 (hair styling tools) and B134 (dressing tables) through period-after-opening symbols, heat-shortened shelf life, scraping products into general waste instead of drains, flammable nail polish, removers, perfumes and aerosols, and cosmetic packaging recycling limits. B309 differs from B163 (office photocopiers), B235 (office plotters), B166 (laminators) and B172 (paper cutters) through leased production presses and managed print contracts, RIP and print server drives, commercial ink, solvent and plate chemical collection, rigging heavy offset presses and guillotine blade securing, and dealer export resale.
 
+### Track 101: Villa Majlis Tents, Kitchen Plastics & Office Pantries (Clusters 7, 14 & 6)
+*Continues the extra villa, household and commercial item batches outside the 30-day plan's scheduled topics, in the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in): rental checks, electrical disconnection, dry-canvas folding and frame scrap on outdoor majlis tents; lid matching, reuse, recycling codes and food-soiled contamination on plastic food containers; and supplier-owned coffee machines and water dispensers, fridge defrosting and fit-out disconnection on office pantries.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B310** | *How to Dispose of a Majlis Tent in Dubai: Canvas, Steel Frames, Carpets and Lighting* | `how to dispose of a majlis tent in dubai` | `outdoor tent removal dubai`, `winter tent disposal dubai`, `sell used majlis tent dubai` | Q | `/services/garden-waste-removal` |
+| **B311** | *How to Dispose of Plastic Food Containers in Dubai: Reuse, Recycling Codes and Stained Tubs* | `how to dispose of plastic food containers in dubai` | `recycle takeaway containers dubai`, `plastic recycling codes uae`, `kitchen declutter dubai` | Q | `/services/household-junk-removal` |
+| **B312** | *How to Dispose of an Office Pantry in Dubai: Fridges, Coffee Machines, Water Dispensers and Fit-Out* | `how to dispose of an office pantry in dubai` | `office kitchen removal dubai`, `office relocation appliances dubai`, `office fridge disposal dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B310 differs from B101 (gazebos), the old camping gear guide (desert camping tents) and B197 (majlis seating) through rented versus owned event tents, disconnecting tent lighting, fans and portable AC, drying canvas before folding, top-down steel frame dismantling, anchor and peg removal and garden restoration. B311 differs from the pots and pans guide, `how-to-recycle-in-dubai` and B294 (recycling centres) through lid matching, food-safety wear signs, reuse of spare tubs, recycling codes, food-soiled contamination and black plastic limits. B312 differs from B119 (coffee machines), the water dispenser guide, the old fridge guide and the office clearance guide by bringing the whole office kitchen together: supplier-owned coffee, water and vending equipment, staff food and chemical clear-out, fridge defrosting, appliance resale and fit-out sink and cabinet disconnection.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1275,3 +1286,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 95. **Batch 95 (Articles B301–B303):** Villa Fire Features, Kitchen Sharps & Grocery Store Fit-Outs — **100% Completed (3/3 Live)**.
 96. **Batch 96 (Articles B304–B306):** Villa Frame Pools, Household Toy Boxes & Automotive Workshops — **100% Completed (3/3 Live)**.
 97. **Batch 97 (Articles B307–B309):** Villa Pool Barriers, Household Cosmetics & Commercial Print Shops — **100% Completed (3/3 Live)**.
+98. **Batch 98 (Articles B310–B312):** Villa Majlis Tents, Kitchen Plastics & Office Pantries — **100% Completed (3/3 Live)**.
