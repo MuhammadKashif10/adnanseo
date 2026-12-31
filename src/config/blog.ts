@@ -421,6 +421,12 @@ import blogB229Body from "@/assets/blog-b229-network-switch-ewaste-body.webp";
 import blogB253Body from "@/assets/blog-b253-decking-boards-stack-body.webp";
 import blogB254Cover from "@/assets/blog-b254-camera-drone-disposal-cover.webp";
 import blogB254Body from "@/assets/blog-b254-drone-lipo-batteries-body.webp";
+import blogB313Cover from "@/assets/blog-b313-christmas-tree-disposal-nordmann-fir-cover.webp";
+import blogB313Body from "@/assets/blog-b313-christmas-tree-stand-needles-body.webp";
+import blogB314Cover from "@/assets/blog-b314-christmas-tree-removal-fraser-fir-cover.webp";
+import blogB314Body from "@/assets/blog-b314-christmas-tree-needles-floor-body.webp";
+import blogB315Cover from "@/assets/blog-b315-christmas-tree-pickup-fir-branches-cover.webp";
+import blogB315Body from "@/assets/blog-b315-christmas-tree-ready-for-pickup-body.webp";
 
 export type BlogAuthor = {
   name: string;
@@ -32397,9 +32403,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Real Christmas trees in Dubai are green waste. Strip every decoration, take the tree off its stand, and send it to a recycling drop-off or green-waste collection rather than the building bin.",
     category: "Eco & Recycling",
-    coverImage: blogB29Cover,
+    coverImage: blogB313Cover,
     coverImageAlt:
-      "Uniformed gardeners clearing cut greenery into a wheelbarrow on a villa lawn beside a pool in Dubai",
+      "Undecorated real Nordmann fir Christmas tree standing in a Dubai living room with grey curtains and a herringbone wooden floor",
     publishedAt: "2026-12-31",
     readingTime: "7 min read",
     author: defaultAuthor,
@@ -32465,11 +32471,11 @@ export const blogPosts: BlogPost[] = [
           "If you have a villa garden, a real tree can be reduced to green waste in about half an hour. Wearing gloves and long sleeves, cut the lower branches off with secateurs or loppers, then saw the trunk into short lengths. Bundle branches with garden twine so they stay together and are easy to lift.",
           "Put the bundles out with your regular green-waste collection, or add them to a garden clear-out. A few branches can also be used as mulch around shrubs, where the needles break down slowly. Our [garden waste guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-garden-waste-in-dubai) explains how other green waste is handled.",
         ],
-        image: blogB29Body,
+        image: blogB313Body,
         imageAlt:
-          "Loader and green shredding machine processing piles of branches and garden waste at a Dubai recycling yard",
+          "Base of a real Christmas tree in a black plastic tree stand, with dropped fir needles on paper and a light wooden floor",
         imageCaption:
-          "Clean trees are shredded and composted with other green waste rather than buried in landfill.",
+          "Empty the stand and take the tree out of it before recycling: stands, screws and paper cannot go to green waste.",
       },
       {
         heading: "Artificial trees and decorations",
@@ -32528,9 +32534,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Bag the tree before it moves, use the service lift, protect floors and lift interiors from needles and water, and plan where it goes before you start taking it down.",
     category: "Guides & Tips",
-    coverImage: blogB44Body,
+    coverImage: blogB314Cover,
     coverImageAlt:
-      "Crew wheeling trolleys of bagged household items and a wrapped item along a Dubai apartment corridor to the service lift",
+      "Undecorated real Fraser fir Christmas tree in a black stand beside cream curtains, with fallen needles around the base",
     publishedAt: "2026-12-31",
     readingTime: "7 min read",
     author: defaultAuthor,
@@ -32578,11 +32584,11 @@ export const blogPosts: BlogPost[] = [
           "Most Dubai towers expect bulky items to travel in the service lift, not the passenger lifts, and some ask residents to notify security or book a slot. Protect the lift floor with a sheet or cardboard, and keep doors and corridors clear while you move. Never put a tree down the garbage chute or leave it in a bin room or parking bay; it blocks chutes and is treated as dumping.",
           "In villas, carry the tree out through the nearest door to the garden or driveway, and avoid dragging it across marble or wooden floors. If the tree is going into green waste, cut it down outside, as described in our disposal guide.",
         ],
-        image: blogB33Body,
+        image: blogB314Body,
         imageAlt:
-          "Crew moving boxed items on a trolley from a truck in a tower's basement parking area",
+          "Lower branches of a real Christmas tree with fir needles scattered across a herringbone wooden floor in a Dubai apartment",
         imageCaption:
-          "Wrapped items move through service routes and basement loading areas, not passenger lifts or lobbies.",
+          "A drying tree sheds needles at every touch, so bag it before it moves through corridors and lifts.",
       },
       {
         heading: "Removing an artificial Christmas tree",
@@ -32655,9 +32661,9 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Compare Christmas tree pickup options in Dubai: retailer recycling drop-offs, app-based doorstep collection, villa green waste and private pickups, plus how to prepare the tree.",
     category: "Eco & Recycling",
-    coverImage: blogB89Cover,
+    coverImage: blogB315Cover,
     coverImageAlt:
-      "Uniformed gardeners gathering and bundling cut greenery on paving in a landscaped Dubai villa garden",
+      "Close view of the dense green branches of a real fir Christmas tree against cream curtains",
     publishedAt: "2026-12-31",
     readingTime: "7 min read",
     author: defaultAuthor,
@@ -32716,11 +32722,11 @@ export const blogPosts: BlogPost[] = [
           "Every scheme rejects trees with decorations still on them. Remove lights, ornaments, hooks, tinsel and the topper, take the tree off its stand, and remove any nails or screws from the trunk. Most schemes also ask for the tree to be unbagged at handover, so wrap it for carrying but be ready to remove the bag.",
           "Move the tree to the agreed collection point only on the day, and keep it clear of corridors, fire exits and lift lobbies. Our guide to [Christmas tree removal](https://www.dubaijunkcollection.com/blog/christmas-tree-removal-dubai) explains how to get it there without leaving needles everywhere.",
         ],
-        image: blogB89Body,
+        image: blogB315Body,
         imageAlt:
-          "Bundled greenery tied with rope lying on villa paving next to a pair of work gloves",
+          "Undecorated real Nordmann fir Christmas tree in a Dubai living room, cleared of lights and ornaments",
         imageCaption:
-          "Clean, tied bundles of branches are easy to collect and go straight to green-waste recycling.",
+          "Pickup schemes only accept trees cleared of every light, ornament and hook, like this undecorated fir.",
       },
       {
         heading: "Villa green waste and municipal collection",
