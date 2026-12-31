@@ -1094,3 +1094,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 552 | how to dispose of a majlis tent in dubai                  |   Q    | Blog Article (`/blog/how-to-dispose-of-a-majlis-tent-in-dubai`)                  |
 | 553 | how to dispose of plastic food containers in dubai        |   Q    | Blog Article (`/blog/how-to-dispose-of-plastic-food-containers-in-dubai`)        |
 | 554 | how to dispose of an office pantry in dubai               |   Q    | Blog Article (`/blog/how-to-dispose-of-an-office-pantry-in-dubai`)               |
+
+### New seasonal blog targets (Batch 99 — Christmas trees)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 555 | christmas tree disposal dubai                             |   Q    | Blog Article (`/blog/christmas-tree-disposal-dubai`)                             |
+| 556 | christmas tree removal dubai                              | Q / C  | Blog Article (`/blog/christmas-tree-removal-dubai`)                              |
+| 557 | christmas tree pickup dubai                               | Q / C  | Blog Article (`/blog/christmas-tree-pickup-dubai`)                               |

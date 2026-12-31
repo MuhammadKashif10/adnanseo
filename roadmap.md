@@ -1187,6 +1187,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B310 differs from B101 (gazebos), the old camping gear guide (desert camping tents) and B197 (majlis seating) through rented versus owned event tents, disconnecting tent lighting, fans and portable AC, drying canvas before folding, top-down steel frame dismantling, anchor and peg removal and garden restoration. B311 differs from the pots and pans guide, `how-to-recycle-in-dubai` and B294 (recycling centres) through lid matching, food-safety wear signs, reuse of spare tubs, recycling codes, food-soiled contamination and black plastic limits. B312 differs from B119 (coffee machines), the water dispenser guide, the old fridge guide and the office clearance guide by bringing the whole office kitchen together: supplier-owned coffee, water and vending equipment, staff food and chemical clear-out, fridge defrosting, appliance resale and fit-out sink and cabinet disconnection.
 
+### Track 102: Christmas Tree Disposal, Removal & Pickup (Seasonal cluster, Clusters 7, 13 & 14)
+*A seasonal three-article set requested for the post-Christmas window, targeting "christmas tree disposal", "christmas tree removal" and "christmas tree pickup". To limit overlap between such close terms, each article has a separate job: disposal covers what happens to a real tree and the full set of routes (green waste, decorations, artificial trees signposted to B111); removal covers getting a real or artificial tree out of an apartment or villa (bagging, needles, service lifts, building rules); pickup compares collection services (retailer drop-offs, recycling-app doorstep pickup, villa green waste, municipal bulky waste, private collection). All three cross-link and sit beside B111 (artificial trees).*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B313** | *Christmas Tree Disposal in Dubai: What to Do With a Real Tree After the Holidays* | `christmas tree disposal dubai` | `real christmas tree recycling dubai`, `how to dispose of a christmas tree dubai`, `christmas tree green waste dubai` | Q | `/services/garden-waste-removal` |
+| **B314** | *Christmas Tree Removal in Dubai: Getting Your Tree Out of an Apartment or Villa Without the Mess* | `christmas tree removal dubai` | `remove christmas tree apartment dubai`, `pine needles clean up`, `artificial tree removal dubai` | Q / C | `/services/household-junk-removal` |
+| **B315** | *Christmas Tree Pickup in Dubai: Free Drop-Offs, Doorstep Collection and When to Book* | `christmas tree pickup dubai` | `christmas tree collection dubai`, `christmas tree recycling drop off dubai`, `free christmas tree recycling uae` | Q / C | `/services/garden-waste-removal` |
+
+**Overlap check (content-rules section 16):** The three keywords are close, so cannibalisation risk is higher than usual. Mitigation: B313 answers "what do I do with a real tree" (green-waste rules, preparation, routes overview, villa cutting, artificial trees signposted); B314 answers "how do I get it out" (apartment and villa logistics, bagging, lifts, chute ban, artificial sections, clean-up, inspection); B315 answers "who will collect it" (service comparison table, scheme timing, costs, preparation for pickup, private booking). Each links to the other two and to B111 rather than repeating them. B111 remains the artificial-tree article. "Removal" and "pickup" carry partial commercial intent; they are written as informational guides with one CTA each and should be watched in Search Console for overlap with service pages.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1287,3 +1298,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 96. **Batch 96 (Articles B304–B306):** Villa Frame Pools, Household Toy Boxes & Automotive Workshops — **100% Completed (3/3 Live)**.
 97. **Batch 97 (Articles B307–B309):** Villa Pool Barriers, Household Cosmetics & Commercial Print Shops — **100% Completed (3/3 Live)**.
 98. **Batch 98 (Articles B310–B312):** Villa Majlis Tents, Kitchen Plastics & Office Pantries — **100% Completed (3/3 Live)**.
+99. **Batch 99 (Articles B313–B315):** Christmas Tree Disposal, Removal & Pickup (seasonal) — **100% Completed (3/3 Live)**.
