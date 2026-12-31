@@ -32416,7 +32416,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "A real Christmas tree is green waste: it can be shredded and composted if it is free of decorations, tinsel, lights and stands.",
       "Never push a tree into a building chute, bin room or roadside skip; it blocks chutes and is treated as dumping.",
-      "In recent seasons, several Dubai retailers and a recycling app have run free tree recycling schemes in early January.",
+      "In recent seasons, several Dubai retailers and a recycling app have run their own seasonal tree recycling schemes in early January.",
       "Villa residents can add a cut-down tree to green-waste collection, while apartment residents usually need a drop-off or pickup.",
       "Artificial trees are a different waste stream and cannot be composted.",
     ],
@@ -32450,7 +32450,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Your disposal options in Dubai",
         paragraphs: [
-          "Real tree disposal in Dubai usually comes down to four routes. In recent seasons, retailers such as ACE, Spinneys and Waitrose have run free Christmas tree recycling drop-offs in early January, and the ReLoop recycling app has offered doorstep pickup. Schemes and dates change each year, so check before you load the car.",
+          "Real tree disposal in Dubai usually comes down to four routes. In recent seasons, retailers such as ACE, Spinneys and Waitrose have run seasonal Christmas tree recycling drop-off points in early January, and the ReLoop recycling app has offered doorstep pickup. These schemes are run by those companies on their own terms, and dates change each year, so check before you load the car.",
           "Villa residents can usually cut a tree into smaller pieces for regular green-waste collection, and Dubai Municipality's bulky waste service can collect larger green waste from eligible properties. Our guide on [Christmas tree pickup](https://www.dubaijunkcollection.com/blog/christmas-tree-pickup-dubai) compares the collection options in more detail.",
         ],
         table: {
@@ -32481,7 +32481,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Artificial trees and decorations",
         paragraphs: [
           "Artificial trees are made of PVC needles on wire frames and cannot be composted. If they are in good condition, store them, give them away or sell them; if they are broken, they are general bulky waste, and pre-lit trees with built-in wiring need e-waste handling. Our guide on [how to dispose of an artificial Christmas tree](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-artificial-christmas-tree-in-dubai) covers this in detail.",
-          "Broken fairy lights go to e-waste recycling, glass baubles that have shattered should be wrapped and put in general waste, and tinsel cannot be recycled. If you are clearing the tree with other holiday clutter, our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect it and route the tree to green-waste recycling, across [Arabian Ranches](https://www.dubaijunkcollection.com/service-areas/arabian-ranches) and all Dubai communities.",
+          "Broken fairy lights go to e-waste recycling, glass baubles that have shattered should be wrapped and put in general waste, and tinsel cannot be recycled. If you are clearing the tree with other holiday clutter, our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect it as a paid, fixed-quote pickup and route the tree to green-waste recycling, across [Arabian Ranches](https://www.dubaijunkcollection.com/service-areas/arabian-ranches) and all Dubai communities.",
         ],
       },
     ],
@@ -32612,7 +32612,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Cleaning up and booking a removal",
         paragraphs: [
           "After the tree is out, vacuum floors, rugs and sofas, and check for water rings where the stand stood. Resin from real trees can mark floors; a little warm soapy water usually lifts it. If you are near the end of a tenancy, look carefully before the inspection, as needles and stains are easy to miss.",
-          "If you would rather not carry the tree yourself, or it is part of a bigger post-holiday clear-out, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take it away with boxes, packaging and unwanted items, sending real trees to green-waste recycling, across [Dubai Marina](https://www.dubaijunkcollection.com/service-areas/dubai-marina) and the rest of Dubai.",
+          "If you would rather not carry the tree yourself, or it is part of a bigger post-holiday clear-out, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can take it away as a paid, fixed-quote collection with boxes, packaging and unwanted items, sending real trees to green-waste recycling, across [Dubai Marina](https://www.dubaijunkcollection.com/service-areas/dubai-marina) and the rest of Dubai.",
         ],
       },
     ],
@@ -32657,9 +32657,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "christmas-tree-pickup-dubai",
-    title: "Christmas Tree Pickup in Dubai: Free Drop-Offs, Doorstep Collection and When to Book",
+    title: "Christmas Tree Pickup in Dubai: Collection Options, Drop-Off Points and When to Book",
     excerpt:
-      "Compare Christmas tree pickup options in Dubai: retailer recycling drop-offs, app-based doorstep collection, villa green waste and private pickups, plus how to prepare the tree.",
+      "Compare Christmas tree pickup options in Dubai: booked collection, retailer recycling drop-off points, app-based doorstep collection and villa green waste, plus how to prepare the tree.",
     category: "Eco & Recycling",
     coverImage: blogB315Cover,
     coverImageAlt:
@@ -32670,10 +32670,10 @@ export const blogPosts: BlogPost[] = [
     tags: ["Christmas Tree Pickup", "Tree Recycling", "Doorstep Collection", "Green Waste"],
     seoTitle: "Christmas Tree Pickup in Dubai: Drop-Offs & Collection",
     seoDescription:
-      "Christmas tree pickup in Dubai: free retailer recycling drop-offs, doorstep collection through recycling apps, villa green waste and private pickups compared.",
+      "Christmas tree pickup in Dubai: booked collection, retailer drop-off points, recycling apps, villa green waste and municipal collection compared.",
     keyTakeaways: [
       "Most tree recycling in Dubai happens in the first weeks of January, so book or drop off early.",
-      "Retailer drop-offs have often been free; doorstep pickups may be free or charged depending on the provider and season.",
+      "Dubai Junk Collection's Christmas tree pickup is a paid service with a fixed quote. Retailer drop-off points and app pickups are run by those third parties on their own terms.",
       "Every scheme needs a clean tree: no lights, ornaments, tinsel, stand or bag left inside the branches.",
       "Villa residents can often use green-waste collection once the tree is cut down.",
       "If the tree is part of a bigger clear-out, a private collection can take everything in one visit.",
@@ -32682,7 +32682,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Where can you get a Christmas tree picked up in Dubai?",
         paragraphs: [
-          "In Dubai, you can get a real Christmas tree picked up through recycling apps that offer doorstep collection, through Dubai Municipality's bulky waste service for eligible properties, or by booking a private junk or garden waste collection. If you have a car, retailer recycling drop-offs have often been free in early January.",
+          "In Dubai, you can get a real Christmas tree picked up through recycling apps that offer doorstep collection, through Dubai Municipality's bulky waste service for eligible properties, or by booking a paid collection from a junk or garden waste company. If you have a car, some retailers also run seasonal recycling drop-off points in early January.",
           "Not everyone can fit a two-metre tree into a hatchback, and apartment residents in towers rarely have a green-waste bin of their own. That is why pickup is the most searched-for part of Christmas tree disposal in Dubai each January. This guide compares the main options so you can choose the one that fits your home, schedule and budget.",
         ],
       },
@@ -32695,25 +32695,25 @@ export const blogPosts: BlogPost[] = [
           caption: "Christmas tree pickup and drop-off options in Dubai",
           headers: ["Option", "How it works", "Cost", "Good for"],
           rows: [
-            ["Retailer recycling drop-off", "Take the clean tree to a participating store during the scheme dates", "Often free in recent seasons", "Residents with a car"],
-            ["Recycling app doorstep pickup", "Book a collection slot through the app", "Free or a small fee, depending on the season", "Apartments and busy households"],
-            ["Grocery delivery company collection", "Some delivery firms have offered tree collection", "Usually charged", "Regular customers"],
+            ["Retailer recycling drop-off (third party)", "Take the clean tree to a participating store during the scheme dates", "Set by the retailer", "Residents with a car"],
+            ["Recycling app doorstep pickup (third party)", "Book a collection slot through the app", "Set by the app provider", "Apartments and busy households"],
+            ["Grocery delivery company collection (third party)", "Some delivery firms have offered tree collection", "Set by the company", "Regular customers"],
             ["Villa green-waste collection", "Cut the tree down and put it out with green waste", "Usually included", "Villas with garden collections"],
-            ["Dubai Municipality bulky waste service", "Book a collection for eligible properties", "Free for eligible properties", "Large green waste in eligible areas"],
-            ["Private junk or garden waste collection", "Booked pickup, often with other items", "Paid, fixed quote", "Deadlines and bigger clear-outs"],
+            ["Dubai Municipality bulky waste service", "Book a collection for eligible properties", "Set by Dubai Municipality; check eligibility", "Large green waste in eligible areas"],
+            ["Dubai Junk Collection pickup", "Booked collection, with other items if needed", "Paid, fixed quote", "Deadlines, apartments and bigger clear-outs"],
           ],
         },
         callout: {
           type: "info",
           title: "Check this season's scheme",
-          text: "In recent years, ACE, Spinneys and Waitrose have run free tree recycling drop-offs, and the ReLoop app has offered doorstep pickup. Participation, dates and terms change, so confirm with the provider before you travel or book.",
+          text: "In recent years, retailers such as ACE, Spinneys and Waitrose have run seasonal tree recycling drop-off points, and the ReLoop app has offered doorstep pickup. These schemes are run by those companies, not by Dubai Junk Collection, and their dates and terms change, so confirm with the provider before you travel or book.",
         },
       },
       {
         heading: "Retailer drop-offs and app-based pickups",
         paragraphs: [
           "Retailer schemes usually run for a few weeks after Christmas, at selected branches with a marked collection point. Some accept any real tree, whether or not you bought it there; others only take their own. Trees are passed to green-waste recyclers and turned into compost or fertiliser.",
-          "Doorstep pickup through recycling apps suits apartments: you book a slot, leave the prepared tree where agreed, and it is collected. Some seasons this has been free; in others a small fee applies. Book early, because slots fill up in the first week of January.",
+          "Doorstep pickup through recycling apps suits apartments: you book a slot, leave the prepared tree where agreed, and it is collected. Any charge and the booking terms are set by the app provider. Book early, because slots fill up in the first week of January.",
         ],
       },
       {
@@ -32736,18 +32736,18 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Booking a private pickup",
+        heading: "Booking a paid pickup with Dubai Junk Collection",
         paragraphs: [
-          "A private collection makes sense when you have a deadline, such as travel or a move, when the tree is part of a bigger post-holiday clear-out with boxes, packaging and old decorations, or when you want an artificial tree and its stand taken at the same time. Send a photo, the tree height and your floor or villa access details for a fixed quote.",
+          "A private collection makes sense when you have a deadline, such as travel or a move, when the tree is part of a bigger post-holiday clear-out with boxes, packaging and old decorations, or when you want an artificial tree and its stand taken at the same time. Our Christmas tree pickup is a paid service: send a photo, the tree height and your floor or villa access details for a fixed quote before you book.",
           "Our [garden waste removal team](https://www.dubaijunkcollection.com/services/garden-waste-removal) can collect real trees for green-waste recycling, along with other holiday clutter, across [Jumeirah](https://www.dubaijunkcollection.com/service-areas/jumeirah) and all Dubai communities. For what happens after collection, see our guide to [Christmas tree disposal](https://www.dubaijunkcollection.com/blog/christmas-tree-disposal-dubai).",
         ],
       },
     ],
     faqs: [
       {
-        question: "Is Christmas tree pickup free in Dubai?",
+        question: "Is Dubai Junk Collection's Christmas tree pickup free?",
         answer:
-          "Sometimes. Retailer drop-off schemes have often been free in recent seasons, and some app-based doorstep pickups have been free while others charge a small fee. Villa green-waste collection is usually included in community services. Private, on-demand pickups are paid. Check each provider's current terms.",
+          "No. Our Christmas tree pickup is a paid service, and we give you a fixed quote from a photo before you book. Retailer drop-off points, recycling apps and municipal services are run by those organisations on their own terms, so check their current conditions directly if you plan to use them.",
       },
       {
         question: "When do Christmas tree recycling schemes run in Dubai?",
