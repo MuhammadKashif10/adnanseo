@@ -1198,6 +1198,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** The three keywords are close, so cannibalisation risk is higher than usual. Mitigation: B313 answers "what do I do with a real tree" (green-waste rules, preparation, routes overview, villa cutting, artificial trees signposted); B314 answers "how do I get it out" (apartment and villa logistics, bagging, lifts, chute ban, artificial sections, clean-up, inspection); B315 answers "who will collect it" (service comparison table, scheme timing, costs, preparation for pickup, private booking). Each links to the other two and to B111 rather than repeating them. B111 remains the artificial-tree article. "Removal" and "pickup" carry partial commercial intent; they are written as informational guides with one CTA each and should be watched in Search Console for overlap with service pages.
 
+### Track 103: Wearables, Personal Watercraft & Warehouse Mezzanines (Clusters 5, 10 & 9)
+*Continues the extra item batches outside the 30-day plan's scheduled topics, in the plan's stronger format (about 1,200+ words, 6 sections, 1 table, 4+ FAQs, sources, 2 links in), with company collection described as a paid, fixed-quote service: unpairing, activation locks and sealed-battery e-waste on smartwatches and fitness trackers; resale, registration transfer, fuel, oil and battery removal and hull scrapping on jet skis; and lease and approval checks, services isolation, specialist top-down dismantling and steel resale on warehouse mezzanine floors.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B316** | *How to Dispose of Old Smartwatches and Fitness Trackers in Dubai: Data, Batteries and Resale* | `how to dispose of an old smartwatch in dubai` | `fitness tracker recycling dubai`, `sell used smartwatch dubai`, `smartwatch factory reset before selling` | Q | `/services/household-junk-removal` |
+| **B317** | *How to Dispose of a Jet Ski in Dubai: Registration, Fuel, Batteries and Resale* | `how to dispose of a jet ski in dubai` | `sell used jet ski dubai`, `jet ski scrap dubai`, `personal watercraft disposal dubai` | Q | `/services/mattress-bulky-item-removal` |
+| **B318** | *How to Dispose of a Warehouse Mezzanine Floor in Dubai: Permits, Dismantling and Steel Resale* | `how to dispose of a mezzanine floor in dubai` | `mezzanine floor removal dubai`, `sell used mezzanine dubai`, `warehouse reinstatement dubai` | Q | `/services/warehouse-commercial-junk-removal` |
+
+**Overlap check (content-rules section 16):** B316 differs from the mobile phones guide, B90 (data-safe electronics) and B299 (cables and chargers) through companion-app unpairing, wallet card and activation lock removal, children's GPS watch SIMs, strap reuse and sealed wearable battery handling. B317 differs from the old bicycle guide, B266 (car tyres) and the camping gear guide through watercraft resale data, registration transfer or cancellation, marine workshop fuel and oil draining, onboard extinguisher returns, fibreglass hull disposal and trailer scrap. B318 differs from the warehouse clearance guide, B297 (forklifts), B270 (wooden pallets) and B241 (office glass partitions) through mezzanine lease and approval checks, fire and sprinkler isolation, specialist top-down dismantling with method statements, modular steel resale and base plate slab make-good.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1299,3 +1310,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 97. **Batch 97 (Articles B307–B309):** Villa Pool Barriers, Household Cosmetics & Commercial Print Shops — **100% Completed (3/3 Live)**.
 98. **Batch 98 (Articles B310–B312):** Villa Majlis Tents, Kitchen Plastics & Office Pantries — **100% Completed (3/3 Live)**.
 99. **Batch 99 (Articles B313–B315):** Christmas Tree Disposal, Removal & Pickup (seasonal) — **100% Completed (3/3 Live)**.
+100. **Batch 100 (Articles B316–B318):** Wearables, Personal Watercraft & Warehouse Mezzanines — **100% Completed (3/3 Live)**.

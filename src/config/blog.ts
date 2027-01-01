@@ -4747,7 +4747,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The hidden environmental hazards of hot garage storage in the UAE",
         paragraphs: [
-          "Unlike residential interiors with continuous district cooling, most Dubai villa garages lack dedicated air conditioning. Summer temperatures inside closed garages frequently climb above 48°C, transforming benign household storage into genuine safety hazards:",
+          "Unlike residential interiors with continuous district cooling, most Dubai villa garages lack dedicated air conditioning. Summer temperatures inside closed garages frequently climb above 48°C, transforming benign household storage into genuine safety hazards: Larger items such as jet skis need fuel, oil and batteries removed first; see our guide on [how to dispose of a jet ski](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-jet-ski-in-dubai).",
         ],
         bulletPoints: [
           "Chemical Degradation: Leftover tins of solvent-based paints, deck stains, motor oils, and chemical weedkillers oxidize rapidly in high ambient heat, releasing volatile organic compounds (VOCs) and generating foul odors.",
@@ -7563,7 +7563,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Start with the reinstatement clause, not the stock",
         paragraphs: [
-          "The lease, not the amount of junk, defines the finish line. Industrial tenancies in Dubai generally require the unit returned in the condition it was handed over, and the landlord or the free zone authority runs an inspection before a deposit is released or a lease is formally closed. Ask for that handover checklist in writing at least a month out, because it is the only reliable list of what counts as yours to undo.",
+          "The lease, not the amount of junk, defines the finish line. Industrial tenancies in Dubai generally require the unit returned in the condition it was handed over, and the landlord or the free zone authority runs an inspection before a deposit is released or a lease is formally closed. Ask for that handover checklist in writing at least a month out, because it is the only reliable list of what counts as yours to undo. If the unit has a mezzanine, our guide on [removing a warehouse mezzanine floor](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-warehouse-mezzanine-floor-in-dubai) explains the approvals and dismantling sequence.",
           "If you still have the inbound condition report and photographs from the day you took the unit, put them in the handover file now. Slab stains, shutter dents and existing anchor holes are the usual arguments, and a dated photograph settles them in a sentence.",
         ],
         bulletPoints: [
@@ -11857,7 +11857,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Why a factory reset is not enough for retired hardware",
         paragraphs: [
           "Many users believe that clicking 'Format Drive' or initiating a factory reset completely erases stored files. In reality, standard operating system formatting merely removes directory file pointers, leaving the underlying raw data intact across magnetic sectors or flash blocks. Anyone equipped with free recovery software can reconstruct sensitive financial records, customer databases, personal passwords, and identification scans in minutes.",
-          "Solid-state drives (SSDs) and NVMe cards present an even greater sanitization challenge due to wear-leveling algorithms. Flash controllers distribute write cycles across reserve memory cells that software wipes cannot touch. Without cryptographic crypto-erasure commands or physical destruction, residual data remains embedded in the NAND chips.",
+          "Solid-state drives (SSDs) and NVMe cards present an even greater sanitization challenge due to wear-leveling algorithms. Flash controllers distribute write cycles across reserve memory cells that software wipes cannot touch. Without cryptographic crypto-erasure commands or physical destruction, residual data remains embedded in the NAND chips. Wearables hold health and payment data too, as explained in our guide on [disposing of old smartwatches and fitness trackers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-smartwatches-and-fitness-trackers-in-dubai).",
         ],
         table: {
           caption: "Data sanitization methods: security level, media suitability, and compliance",
@@ -13910,7 +13910,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Before anything else: your number, OTPs and two-factor codes",
         paragraphs: [
           "In the UAE, a phone number is tied to a lot more than calls. Banks send one-time passwords to it, government and utility accounts use it for login, and authenticator apps may live only on that handset. Before an old phone is reset, make sure each of those is working on your new device.",
-          "If you are keeping your number, move the SIM or transfer the eSIM to the new phone through your operator and confirm you can receive an OTP. Transfer authenticator apps using their own export or account-sync options, and move WhatsApp and other messaging apps with their built-in transfer tools. Only then reset the old phone.",
+          "If you are keeping your number, move the SIM or transfer the eSIM to the new phone through your operator and confirm you can receive an OTP. Transfer authenticator apps using their own export or account-sync options, and move WhatsApp and other messaging apps with their built-in transfer tools. Only then reset the old phone. Paired smartwatches and fitness trackers need the same care; see our guide on [old smartwatches and fitness trackers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-smartwatches-and-fitness-trackers-in-dubai).",
         ],
         callout: {
           type: "warning",
@@ -14365,7 +14365,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Deal with fuel and batteries first",
         paragraphs: [
           "Small butane cartridges for camping stoves, screw-on gas canisters and lighter fluid are the dangerous part of any camping clear-out. Never puncture or crush a canister, never put one in a household bin, and never send one down a tower chute, where compaction can rupture it. Even a canister that feels empty can hold residual gas. Keep them upright in a shaded, ventilated spot and use a hazardous waste route; our [household hazardous waste guide](https://dubaijunkcollection.com/blog/hazardous-waste-disposal-dubai) explains how. Larger barbecue gas cylinders are covered in the [barbecue disposal guide](https://dubaijunkcollection.com/blog/how-to-dispose-of-old-barbecue-dubai).",
-          "Rechargeable lanterns, head torches, fans, power banks and portable power stations all contain batteries, usually lithium. Remove loose batteries, tape the terminals and set aside anything swollen or heat-damaged without charging it. These go through an [electronics recycling route](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai), not general waste.",
+          "Rechargeable lanterns, head torches, fans, power banks and portable power stations all contain batteries, usually lithium. Remove loose batteries, tape the terminals and set aside anything swollen or heat-damaged without charging it. These go through an [electronics recycling route](https://dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai), not general waste. Bigger water sports equipment is covered in our [jet ski disposal guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-jet-ski-in-dubai).",
         ],
         callout: {
           type: "warning",
@@ -30327,7 +30327,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Check hire and lease agreements first",
         paragraphs: [
           "Forklifts and powered pallet trucks are frequently rented on short-term hire or long-term lease, often with servicing included. These belong to the supplier and must be returned under the contract, usually with an inspection for damage and missing parts. Check asset registers and supplier invoices before advertising any machine for sale.",
-          "Owned equipment can be sold, but make sure any finance has been settled and that the machine's paperwork, service records and keys are together. Buyers pay more for trucks with documented servicing and recent inspections.",
+          "Owned equipment can be sold, but make sure any finance has been settled and that the machine's paperwork, service records and keys are together. Buyers pay more for trucks with documented servicing and recent inspections. Forklifts are often needed until the end to lower mezzanine steel; see our [warehouse mezzanine guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-warehouse-mezzanine-floor-in-dubai).",
         ],
       },
       {
@@ -32788,6 +32788,406 @@ export const blogPosts: BlogPost[] = [
       {
         href: "https://gulfnews.com/uae/where-do-the-xmas-trees-in-uae-disappear-after-the-christmas-festivities-1.100232162",
         label: "Gulf News - Where do Christmas trees in the UAE go after the festivities?",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-old-smartwatches-and-fitness-trackers-in-dubai",
+    title: "How to Dispose of Old Smartwatches and Fitness Trackers in Dubai: Data, Batteries and Resale",
+    excerpt:
+      "Unpair and reset the watch, remove it from your account, sell or pass on working models with their chargers, and take the rest to e-waste recycling because of the sealed battery.",
+    category: "Eco & Recycling",
+    coverImage: blogB45Cover,
+    coverImageAlt:
+      "Man at a home desk with phones, a laptop and small electronics laid out and boxed for recycling",
+    publishedAt: "2027-01-01",
+    readingTime: "6 min read",
+    author: defaultAuthor,
+    tags: ["Smartwatch Disposal", "Fitness Trackers", "E-Waste", "Data Security"],
+    seoTitle: "How to Dispose of Old Smartwatches in Dubai | Guide",
+    seoDescription:
+      "How to dispose of old smartwatches and fitness trackers in Dubai: unpairing and resetting, removing activation locks, resale, and e-waste recycling.",
+    keyTakeaways: [
+      "Unpair the watch from your phone and factory reset it so health data, payment cards and messages are removed.",
+      "Remove activation or account locks, or the next owner cannot set the device up.",
+      "Working smartwatches sell or pass on easily with their original charger and straps.",
+      "Watches and trackers contain sealed lithium batteries, so broken ones go to e-waste recycling, never the household bin.",
+      "Leather, silicone and metal straps can often be reused or sold separately.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an old smartwatch in Dubai?",
+        paragraphs: [
+          "To dispose of an old smartwatch or fitness tracker in Dubai, back up your data, unpair it, remove it from your account and factory reset it. Sell or pass on working devices with their charger, and take broken ones to e-waste recycling, because the sealed lithium battery must not go in household bins.",
+          "Smartwatches and fitness trackers are replaced often in Dubai, where many residents upgrade phones and wearables every year or two, and running and gym culture means trackers wear out quickly. Old devices tend to collect in drawers with tangled charging cables, even though they still hold personal data and a battery that needs proper recycling.",
+        ],
+      },
+      {
+        heading: "Back up, unpair and reset first",
+        paragraphs: [
+          "A smartwatch can hold more personal information than you might expect: health and fitness history, heart rate and sleep data, messages and notifications, contacts, location history and sometimes contactless payment cards. Back up anything you want to keep through the companion app, then unpair the watch from your phone using the app rather than simply deleting it from Bluetooth settings.",
+          "Unpairing through the app usually removes payment cards and activation locks, and many models also offer a factory reset in the watch's own settings. Remove the device from your manufacturer account, and check that it no longer appears in the list of devices linked to your account.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Activation locks stop resale",
+          text: "Many smartwatches are locked to the owner's account. If you sell or give away a watch without removing it from your account, the new owner may not be able to use it, and recyclers may not be able to process it.",
+        },
+      },
+      {
+        heading: "Selling, trading in or passing on",
+        paragraphs: [
+          "Recent smartwatches from major brands hold their value well and can be sold through classifieds, traded in with some retailers, or given to family members. Include the original charger, spare straps and box if you have them, and describe the battery condition honestly; a watch that only lasts a few hours is worth less.",
+          "Basic fitness trackers and older models are worth less but are still useful to children, older relatives or anyone starting to exercise. Clean the watch and straps thoroughly before passing them on. If you are giving a watch to a family member, set it up with them so they can pair it to their own phone and account straight away, rather than leaving it in a drawer unused.",
+        ],
+      },
+      {
+        heading: "Why wearables are e-waste",
+        paragraphs: [
+          "Smartwatches and trackers contain small lithium-ion batteries, circuit boards, sensors and screens, packed into sealed cases. If they are crushed in a waste truck or compactor, a damaged battery can overheat and start a fire. That is why they belong in e-waste or battery collection, not household bins.",
+          "Do not try to open the case to remove the battery; wearables are sealed and the battery is often glued in. Hand in the whole device. A watch that is swollen, cracked or gets hot without charging should be kept on a non-flammable surface away from heat until you can drop it off.",
+        ],
+        image: blogB61Body,
+        imageAlt:
+          "Resident handing a crate of small electronics to an attendant at a Dubai e-waste and recycling drop-off centre",
+        imageCaption:
+          "Wearables are handed in whole at e-waste drop-off points so the sealed battery is never opened at home.",
+        table: {
+          caption: "What to do with each part of a smartwatch or fitness tracker",
+          headers: ["Part", "If still good", "Otherwise"],
+          rows: [
+            ["Watch or tracker", "Reset, then sell, trade in or pass on", "E-waste recycling, whole"],
+            ["Charger and cable", "Keep with the device for resale", "E-waste recycling"],
+            ["Silicone or fabric strap", "Reuse or pass on", "General waste"],
+            ["Leather strap", "Reuse or sell", "General waste"],
+            ["Metal bracelet", "Reuse or sell", "Metal recycling where accepted"],
+            ["Box and manuals", "Keep for resale", "Paper and cardboard recycling"],
+          ],
+        },
+      },
+      {
+        heading: "Where to take old wearables in Dubai",
+        paragraphs: [
+          "Old smartwatches and trackers can go to e-waste drop-off points, Dubai Municipality recycling centres that accept e-waste, and some electronics retailers' take-back or trade-in programmes. Bundle the device with its charger in a small bag, and keep it separate from general waste.",
+          "Our guides on [where to recycle electronics in Dubai](https://www.dubaijunkcollection.com/blog/where-to-recycle-electronics-in-dubai), [battery recycling](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) and [old mobile phones](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-mobile-phones-in-dubai) cover related devices, and our [data-safe electronics guide](https://www.dubaijunkcollection.com/blog/data-safe-electronics-disposal-dubai) explains data removal in more depth.",
+        ],
+      },
+      {
+        heading: "Clearing a drawer of old gadgets",
+        paragraphs: [
+          "Wearables usually turn up with old phones, earbuds, chargers and cables. Sort them together: reset and sell what still works, and box the rest for e-waste. Our guide to [old cables and chargers](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-cables-and-chargers-in-dubai) helps with the tangle.",
+          "If the gadgets are part of a larger clear-out, our [household junk removal team](https://www.dubaijunkcollection.com/services/household-junk-removal) can collect them with other items as a paid, fixed-quote collection, keeping e-waste separate for recycling, across [Dubai Marina](https://www.dubaijunkcollection.com/service-areas/dubai-marina) and the rest of Dubai. Please reset devices before collection.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I remove my payment cards from an old smartwatch?",
+        answer:
+          "Open the companion app or wallet app on your phone and remove each card from the watch, then unpair the watch through the app. Unpairing usually removes cards automatically, but it is worth checking. You can also contact your bank to confirm the device token has been removed.",
+      },
+      {
+        question: "Can I replace the battery in a smartwatch?",
+        answer:
+          "Some manufacturers and authorised service centres offer battery replacement for certain models, usually for a fee. Cheaper trackers are rarely worth repairing. If the replacement costs close to the price of a new device, recycling the old one is usually the better choice.",
+      },
+      {
+        question: "Are children's GPS watches handled the same way?",
+        answer:
+          "Yes. Children's smartwatches often have a SIM card and location history, so remove the SIM, cancel the mobile plan, remove the watch from the parent app and reset it before passing it on or recycling it. Then take it to e-waste collection.",
+      },
+      {
+        question: "Can I put an old fitness tracker in the bin if it is tiny?",
+        answer:
+          "No. Even small trackers contain lithium batteries and electronics, so they belong in e-waste or battery collection. Small devices are easy to add to a bag of other small electronics and drop off at the next recycling point you pass.",
+      },
+      {
+        question: "What should I do with old wireless earbuds?",
+        answer:
+          "Wireless earbuds and their charging cases also contain small lithium batteries. Unpair them from your devices and accounts, then sell or pass on working sets or take broken ones to e-waste or battery collection. Replacement tips and cases can sometimes be sold separately.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-old-mobile-phones-in-dubai",
+      "data-safe-electronics-disposal-dubai",
+      "where-to-recycle-electronics-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book household collection" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/help-and-support/",
+        label: "Dubai Municipality - Recycle centres and locations",
+      },
+      {
+        href: "https://dmpmedia.dm.gov.ae/uploads/2026/06/5-Battery-Recyling.pdf",
+        label: "Dubai Municipality - Technical guidelines on battery recycling",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-jet-ski-in-dubai",
+    title: "How to Dispose of a Jet Ski in Dubai: Registration, Fuel, Batteries and Resale",
+    excerpt:
+      "Sell or trade in a working jet ski first, transfer or cancel its registration, drain fuel and oil, remove the battery, and send the hull, engine and trailer to the right recycling routes.",
+    category: "Guides & Tips",
+    coverImage: blogB35Cover,
+    coverImageAlt:
+      "Tidy villa garage in Dubai with bicycles on wall racks, shelving and two parked cars beside an open door",
+    publishedAt: "2027-01-01",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Jet Ski Disposal", "Personal Watercraft", "Marine Equipment", "Garage Clearance"],
+    seoTitle: "How to Dispose of a Jet Ski in Dubai | Watercraft Guide",
+    seoDescription:
+      "How to dispose of a jet ski in Dubai: selling or trading in, transferring or cancelling registration, draining fuel, battery removal and scrapping the hull.",
+    keyTakeaways: [
+      "A working jet ski has resale value, so sell it, trade it in or offer it to marine dealers before thinking about scrap.",
+      "Transfer or cancel the craft's registration with the relevant authority so you are not linked to it after it leaves.",
+      "Fuel, engine oil and the battery must be removed and handled as hazardous materials before the hull is moved or scrapped.",
+      "Fibreglass hulls are hard to recycle; engines, metal parts and trailers have scrap value.",
+      "Trailers, covers, life jackets and accessories can often be sold separately.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a jet ski in Dubai?",
+        paragraphs: [
+          "To dispose of a jet ski in Dubai, try selling or trading it in first, then transfer or cancel its registration with the relevant maritime authority. Drain the fuel and oil, remove and recycle the battery, and send the engine and metal parts for scrap, with the fibreglass hull going to licensed disposal.",
+          "Jet skis are popular with residents of waterfront communities such as the Palm, Jumeirah Islands, Dubai Marina and Dubai Creek Harbour, and with families who trailer them to beaches and marinas. After years of salt water and sun, engines wear out, hulls crack and owners upgrade or move abroad, leaving a heavy machine in a garage, driveway or marina storage that needs more than a normal collection.",
+        ],
+      },
+      {
+        heading: "Selling, trading in or passing it on",
+        paragraphs: [
+          "Working jet skis from established brands are in demand in Dubai, especially before the winter boating season. Marine dealers, service centres and private buyers look for well-maintained craft with service records. List the make, model, year, engine hours and any recent servicing, and include the trailer and accessories if you are selling them together.",
+          "A jet ski that needs repair may still sell to mechanics or enthusiasts who want parts. Get a service centre to assess it first if you are unsure; a fault that looks serious can sometimes be a straightforward fix.",
+        ],
+      },
+      {
+        heading: "Registration and paperwork",
+        paragraphs: [
+          "Personal watercraft in Dubai must be registered, and owners are responsible for their craft until the registration is transferred or cancelled. When you sell, complete the ownership transfer through the relevant maritime authority's procedures. If the craft is being scrapped, ask the authority how to cancel the registration and keep the paperwork for your records.",
+          "Rules and procedures can change, so check the current requirements with the authority before the jet ski leaves your hands, and never hand over a registered craft without completing the paperwork.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Do not abandon a jet ski",
+          text: "Leaving an unwanted jet ski at a marina, on a beach, in a car park or on open land is illegal dumping and can leave the registered owner liable. Sell it, transfer it or scrap it properly.",
+        },
+      },
+      {
+        heading: "Fuel, oil and the battery",
+        paragraphs: [
+          "Before a jet ski is moved for scrap, the fuel tank and engine oil should be drained by a marine workshop into approved containers, and the battery removed. Old fuel and oil are hazardous and must never be poured onto sand, into the sea or down drains. A marine service centre or licensed waste collector can take them.",
+          "Jet ski batteries are usually sealed lead-acid or lithium batteries and belong in battery recycling; our [battery recycling guide](https://www.dubaijunkcollection.com/blog/where-to-recycle-batteries-in-dubai) explains the routes. Fire extinguishers carried on board should be returned or serviced through a fire safety company, not thrown away.",
+        ],
+        image: blogB140Body,
+        imageAlt:
+          "Gloved hands placing sealed batteries into a divided protective crate for safe transport",
+        imageCaption:
+          "Batteries, fuel and oil are removed and handled separately before the hull and engine are scrapped.",
+      },
+      {
+        heading: "Scrapping the hull, engine and trailer",
+        paragraphs: [
+          "A jet ski is mostly a fibreglass or composite hull with an engine, pump and metal fittings. Once fluids and the battery are out, the engine and metal parts have scrap value. Fibreglass hulls are difficult to recycle and usually go to licensed disposal, cut into sections if needed to move them.",
+          "Trailers are steel or galvanised frames with tyres and lights. Working trailers sell easily; damaged ones go to scrap metal, with tyres sent to tyre recycling as described in our [car tyres guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-car-tyres-in-dubai).",
+        ],
+        table: {
+          caption: "What happens to each part of a jet ski",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Complete working jet ski", "Mixed", "Sell, trade in or pass on with paperwork"],
+            ["Engine and pump", "Aluminium, steel", "Parts resale or scrap metal after fluids are drained"],
+            ["Hull", "Fibreglass or composite", "Licensed disposal, cut into sections if needed"],
+            ["Fuel and engine oil", "Hazardous liquids", "Marine workshop or licensed waste collector"],
+            ["Battery", "Lead-acid or lithium", "Battery recycling"],
+            ["Trailer", "Galvanised steel, tyres, lights", "Sell; otherwise scrap metal, tyres to tyre recycling"],
+            ["Covers and life jackets", "Fabric, foam", "Sell or reuse if sound; otherwise general waste"],
+          ],
+        },
+      },
+      {
+        heading: "Clearing a jet ski from a garage or villa",
+        paragraphs: [
+          "Jet skis often sit in villa garages alongside bikes, camping gear and tools. Clear them in one go: sell the craft or send it to a marine workshop for fluid removal, then clear the rest of the garage. Our [garage clearance guide](https://www.dubaijunkcollection.com/blog/garage-clearance-dubai) and [camping gear guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-old-camping-gear-in-dubai) cover the other items.",
+          "Once fuel, oil and the battery have been removed, our [bulky item removal team](https://www.dubaijunkcollection.com/services/mattress-bulky-item-removal) can collect the hull, covers and accessories as a paid, fixed-quote collection, across [Jumeirah Islands](https://www.dubaijunkcollection.com/service-areas/jumeirah-islands) and all Dubai communities. Send photos and the craft's size on WhatsApp for a quote.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is a used jet ski worth in Dubai?",
+        answer:
+          "It depends on the brand, model, year, engine hours, condition and whether a trailer is included. Well-maintained craft with service records sell best. Get valuations from a marine dealer and compare similar listings before setting a price, and be honest about any faults.",
+      },
+      {
+        question: "Can a jet ski with a blown engine be sold?",
+        answer:
+          "Often, yes. Mechanics, dealers and enthusiasts buy non-running jet skis for parts or rebuilding, especially popular models. Describe the fault clearly, include the paperwork, and expect a lower price. This is usually better than scrapping a craft that still has valuable parts.",
+      },
+      {
+        question: "Who drains the fuel and oil from a jet ski?",
+        answer:
+          "A marine service centre or workshop can drain fuel and oil safely into approved containers and dispose of them through licensed routes. Do not drain fuel yourself onto the ground or into household containers, as fuel vapour is a fire risk and spills contaminate soil and water.",
+      },
+      {
+        question: "What should I do with old life jackets and wetsuits?",
+        answer:
+          "Life jackets in good condition can be passed on to other water sports users, clubs or schools, but those that are faded, torn or have damaged buckles should not be reused for safety. Wetsuits can sometimes be reused for crafts or sold. Damaged items go in general waste.",
+      },
+      {
+        question: "Can a marine dealer take my old jet ski as a trade-in?",
+        answer:
+          "Many marine dealers accept trade-ins when you buy a new or used craft, and some buy outright. Trade-in values are usually lower than a private sale but save time and paperwork. Ask the dealer whether they handle the registration transfer and what condition checks they carry out.",
+      },
+    ],
+    relatedSlugs: [
+      "garage-clearance-dubai",
+      "how-to-dispose-of-old-camping-gear-in-dubai",
+      "where-to-recycle-batteries-in-dubai",
+    ],
+    serviceLink: { href: "/services/mattress-bulky-item-removal", label: "Book bulky item removal" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-a-warehouse-mezzanine-floor-in-dubai",
+    title: "How to Dispose of a Warehouse Mezzanine Floor in Dubai: Permits, Dismantling and Steel Resale",
+    excerpt:
+      "Check landlord and permit requirements, clear and isolate the mezzanine, have a specialist contractor dismantle it from the top down, and sell or scrap the steel while decking and fittings go to the right routes.",
+    category: "Commercial & Office",
+    coverImage: warehouseImg,
+    coverImageAlt:
+      "Dubai warehouse interior with racking, stacks of wooden pallets and a worker moving goods on a pallet truck",
+    publishedAt: "2027-01-01",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Mezzanine Floor Removal", "Warehouse Clearance", "Steel Recycling", "Lease Handover"],
+    seoTitle: "How to Dispose of a Warehouse Mezzanine in Dubai | Guide",
+    seoDescription:
+      "How to dispose of a warehouse mezzanine floor in Dubai: landlord and permit checks, specialist dismantling, and resale or recycling of steel and decking.",
+    keyTakeaways: [
+      "A mezzanine is a structure, so removal should be planned with the landlord and carried out by a specialist contractor with any required approvals.",
+      "Clear everything off the mezzanine and isolate lighting, sprinklers, power and data before dismantling starts.",
+      "Dismantle from the top down: handrails and staircases, then decking, then beams and columns.",
+      "Modular steel mezzanines have resale value; damaged steel is scrap, and chipboard decking goes to timber recycling or disposal.",
+      "Column base plates and floor anchors must be removed and the slab made good before handover.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of a warehouse mezzanine floor in Dubai?",
+        paragraphs: [
+          "To dispose of a warehouse mezzanine floor in Dubai, confirm the landlord's requirements and any approvals, clear the mezzanine, and have electricians and fire contractors isolate lighting, power and sprinklers. A specialist contractor then dismantles it from the top down, and the steel is sold or scrapped while decking goes to recycling or disposal.",
+          "Mezzanine floors add storage, offices or packing areas to warehouses in Al Quoz, Dubai Investment Park, Jebel Ali and Dubai Industrial City. When a tenant leaves, downsizes or reorganises, the lease often requires the mezzanine to be removed and the unit returned to its original condition. Because a mezzanine is a load-bearing structure connected to fire systems and services, it needs more planning than ordinary warehouse clearance.",
+        ],
+      },
+      {
+        heading: "Check the lease, landlord and approvals",
+        paragraphs: [
+          "Start with the lease. Some landlords want mezzanines removed at the end of the tenancy; others may agree to keep them for the next tenant. Agree the outcome in writing. If the mezzanine was installed with approvals from the landlord, free zone or relevant authority, removal may also need approval or notification, particularly where fire protection, sprinklers or escape routes are affected.",
+          "Ask the original installer or a structural specialist for the mezzanine's drawings and load information if available. These help the dismantling contractor plan the sequence safely and identify any parts fixed to the building structure.",
+        ],
+      },
+      {
+        heading: "Clearing and isolating the mezzanine",
+        paragraphs: [
+          "Remove all stock, racking, office furniture and equipment from the mezzanine and the area beneath it first. Then have an electrician isolate and disconnect lighting, sockets and data, and a fire safety contractor deal with sprinklers, detectors and emergency lighting so fire protection for the rest of the building stays in place.",
+          "Office partitions, ceilings and air conditioning built on the mezzanine should be removed before the structure itself. Our guides to [office glass partitions](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-office-glass-partitions-in-dubai) and [office cubicles](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-office-cubicles-in-dubai) cover those fit-out items.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Dismantling is specialist work",
+          text: "Mezzanine dismantling involves working at height and removing load-bearing steel. It should be carried out by a competent contractor with a method statement, fall protection, exclusion zones and suitable lifting equipment, never by general warehouse staff.",
+        },
+      },
+      {
+        heading: "Dismantling from the top down",
+        paragraphs: [
+          "Contractors usually remove handrails, gates, staircases and pallet gates first, then lift the decking boards or panels, then unbolt secondary and primary beams, and finally take down columns. Each stage keeps the remaining structure stable, and components are lowered with forklifts, scissor lifts or cranes rather than dropped.",
+          "Label and bundle components by type if the mezzanine is being sold, keeping bolts and brackets in marked bags. Once the columns are out, base plates and floor anchors are removed and the slab is repaired or ground flush as the landlord requires.",
+        ],
+        image: blogB30Body,
+        imageAlt:
+          "Excavator and trucks sorting broken concrete and scrap into separate piles at a Dubai recycling yard",
+        imageCaption:
+          "Steel, decking and concrete from the slab repairs are separated so each goes to resale, scrap or the right recycling facility.",
+      },
+      {
+        heading: "Resale, scrap and decking",
+        paragraphs: [
+          "Modular bolted mezzanines from established suppliers can often be sold and reinstalled elsewhere, either to the supplier, to a used-equipment dealer or to another business. Welded or damaged structures are usually scrapped. Structural steel has good scrap value and can offset part of the removal cost.",
+          "Decking is often chipboard or plywood panels, sometimes with steel or mesh decking. Sound panels can be reused; damaged chipboard goes to timber recycling or licensed disposal. The table below summarises the usual routes.",
+        ],
+        table: {
+          caption: "What happens to each part of a warehouse mezzanine",
+          headers: ["Part", "Typical material", "Best route"],
+          rows: [
+            ["Columns and beams", "Structural steel", "Resale if modular and sound; otherwise scrap metal"],
+            ["Decking panels", "Chipboard, plywood or steel mesh", "Reuse if sound; timber recycling or disposal; steel to scrap"],
+            ["Staircases and handrails", "Steel", "Resale with the mezzanine or scrap metal"],
+            ["Pallet gates and barriers", "Steel", "Resale or scrap metal"],
+            ["Lighting and electrical", "Fittings, cable", "Reuse or e-waste recycling"],
+            ["Sprinkler and fire components", "Steel pipe, devices", "Handled by the fire safety contractor"],
+          ],
+        },
+      },
+      {
+        heading: "Planning the warehouse handover",
+        paragraphs: [
+          "Sequence the mezzanine removal within the wider warehouse exit: stock and equipment out, racking and mezzanine next, then floor repairs and cleaning. Keep a forklift and operator available until the last steel is loaded. Our [warehouse clearance guide](https://www.dubaijunkcollection.com/blog/how-to-clear-a-warehouse-in-dubai) and [pallet jacks and forklifts guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai) explain the rest of the process.",
+          "Once the specialist contractor has dismantled the structure, our [commercial and warehouse clearance team](https://www.dubaijunkcollection.com/services/warehouse-commercial-junk-removal) can remove decking, fit-out waste, furniture and general waste as a paid, fixed-quote clearance, across [Dubai Investment Park](https://www.dubaijunkcollection.com/service-areas/dubai-investment-park) and all Dubai industrial areas.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a mezzanine floor be moved to a new warehouse?",
+        answer:
+          "Often, if it is a modular bolted system in good condition and suits the new building's height and floor loading. The new installation should be designed and checked by a competent engineer and approved where required. Moving a mezzanine without proper design and approval is a serious safety risk.",
+      },
+      {
+        question: "How long does it take to remove a warehouse mezzanine?",
+        answer:
+          "A small storage mezzanine can often be dismantled in a few days once services are isolated. Large mezzanines with offices, staircases and fire systems can take a week or more, especially if parts are being catalogued for resale. The contractor's method statement will set out the programme.",
+      },
+      {
+        question: "Do we need to repair the floor after removing a mezzanine?",
+        answer:
+          "Usually, yes. Column base plates are fixed with anchors drilled into the slab, and removing them leaves holes and marks. Landlords commonly require anchors to be removed or ground flush and holes filled. Check the lease and agree the finish with the landlord before the final inspection.",
+      },
+      {
+        question: "Is the scrap value enough to cover removal costs?",
+        answer:
+          "Sometimes it offsets a good part of the cost, especially for large steel mezzanines or those that can be resold. It rarely covers everything once labour, lifting equipment, services isolation and floor repairs are included. Ask contractors to show the scrap or resale credit separately in their quotes.",
+      },
+      {
+        question: "Who handles the sprinklers and fire alarms under a mezzanine?",
+        answer:
+          "A licensed fire safety contractor should modify, cap or remove sprinkler heads, pipework, detectors and emergency lighting linked to the mezzanine, so the rest of the building stays protected. Coordinate this with the landlord and facilities team before dismantling starts, and keep the contractor's completion records.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-clear-a-warehouse-in-dubai",
+      "how-to-dispose-of-pallet-jacks-and-forklifts-in-dubai",
+      "how-to-dispose-of-wooden-pallets-in-dubai",
+    ],
+    serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book warehouse clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
       },
     ],
   },

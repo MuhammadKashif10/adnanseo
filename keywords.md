@@ -1102,3 +1102,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 555 | christmas tree disposal dubai                             |   Q    | Blog Article (`/blog/christmas-tree-disposal-dubai`)                             |
 | 556 | christmas tree removal dubai                              | Q / C  | Blog Article (`/blog/christmas-tree-removal-dubai`)                              |
 | 557 | christmas tree pickup dubai                               | Q / C  | Blog Article (`/blog/christmas-tree-pickup-dubai`)                               |
+
+### New question-intent blog targets (Batch 100)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 558 | how to dispose of an old smartwatch in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-old-smartwatches-and-fitness-trackers-in-dubai`) |
+| 559 | how to dispose of a jet ski in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-a-jet-ski-in-dubai`)                      |
+| 560 | how to dispose of a mezzanine floor in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-warehouse-mezzanine-floor-in-dubai`)    |
