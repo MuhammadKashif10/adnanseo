@@ -1110,3 +1110,11 @@ Rows 94, 202 and 210 above are now mapped to the Day 2 articles.
 | 558 | how to dispose of an old smartwatch in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-old-smartwatches-and-fitness-trackers-in-dubai`) |
 | 559 | how to dispose of a jet ski in dubai                      |   Q    | Blog Article (`/blog/how-to-dispose-of-a-jet-ski-in-dubai`)                      |
 | 560 | how to dispose of a mezzanine floor in dubai              |   Q    | Blog Article (`/blog/how-to-dispose-of-a-warehouse-mezzanine-floor-in-dubai`)    |
+
+### New question-intent blog targets (Batch 101)
+
+|  #  | Keyword                                                   | Intent | Recommended Page                                                                 |
+| :-: | :-------------------------------------------------------- | :----: | :------------------------------------------------------------------------------- |
+| 561 | how to dispose of cardboard boxes in dubai                |   Q    | Blog Article (`/blog/how-to-dispose-of-cardboard-boxes-in-dubai`)                |
+| 562 | reupholster or replace sofa dubai                         |   Q    | Blog Article (`/blog/reupholster-or-replace-old-sofa-dubai`)                     |
+| 563 | how to dispose of an office credenza in dubai             |   Q    | Blog Article (`/blog/how-to-dispose-of-an-office-credenza-in-dubai`)             |

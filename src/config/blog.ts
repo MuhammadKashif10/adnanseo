@@ -427,6 +427,12 @@ import blogB314Cover from "@/assets/blog-b314-christmas-tree-removal-fraser-fir-
 import blogB314Body from "@/assets/blog-b314-christmas-tree-needles-floor-body.webp";
 import blogB315Cover from "@/assets/blog-b315-christmas-tree-pickup-fir-branches-cover.webp";
 import blogB315Body from "@/assets/blog-b315-christmas-tree-ready-for-pickup-body.webp";
+import blogB319Cover from "@/assets/blog-b319-cardboard-boxes-villa-bins-cover.webp";
+import blogB319Body from "@/assets/blog-b319-cardboard-box-pile-warehouse-body.webp";
+import blogB320Cover from "@/assets/blog-b320-worn-fabric-sofa-patio-cover.webp";
+import blogB320Body from "@/assets/blog-b320-sofa-cushions-removed-body.webp";
+import blogB321Cover from "@/assets/blog-b321-office-credenza-sliding-doors-cover.webp";
+import blogB321Body from "@/assets/blog-b321-meeting-room-credenza-body.webp";
 
 export type BlogAuthor = {
   name: string;
@@ -3208,7 +3214,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Start with the condition of the sofa, not the price",
         paragraphs: [
-          "Before you message anyone, sit on it, look underneath it, and smell it. That thirty-second check tells you which route is realistically available.",
+          "Before you message anyone, sit on it, look underneath it, and smell it. That thirty-second check tells you which route is realistically available. If the frame is solid and only the fabric is tired, first read [whether to reupholster or replace an old sofa](https://www.dubaijunkcollection.com/blog/reupholster-or-replace-old-sofa-dubai).",
         ],
         bulletPoints: [
           "Resale grade: frame solid, cushions holding shape, upholstery clean, no pet damage. Branded pieces move quickly on local classifieds, but expect buyers to want it gone this weekend and to expect you to help carry it to their pickup vehicle.",
@@ -4972,7 +4978,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Junk removal after moving in Dubai: clearing the post-relocation chaos",
         paragraphs: [
           "To handle junk removal after moving in Dubai smoothly, residents should flatten corrugated cartons immediately upon unpacking, bag bubble wrap and polystyrene molding separately, identify furniture pieces that clash with the new floor plan, and schedule a dedicated bulk collection team to clear all packing waste directly from the property.",
-          "The excitement of stepping into your new Dubai residence often fades quickly when surrounded by 60 cardboard moving boxes, armfuls of tangled bubble wrap, discarded packing blankets, and furniture you suddenly realize doesn't fit the new layout. Leaving this debris in corridors or on balconies is not only stressful—it violates municipal and building safety regulations.",
+          "The excitement of stepping into your new Dubai residence often fades quickly when surrounded by 60 cardboard moving boxes, armfuls of tangled bubble wrap, discarded packing blankets, and furniture you suddenly realize doesn't fit the new layout. Leaving this debris in corridors or on balconies is not only stressful—it violates municipal and building safety regulations. If boxes are all you have left, our guide on [how to dispose of cardboard boxes](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-cardboard-boxes-in-dubai) covers flattening, labels and bulk piles.",
         ],
       },
       {
@@ -5472,7 +5478,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Use five factors, not the original purchase price",
         paragraphs: [
-          "What you paid is useful context, but it does not decide today's best route. Buyers and recipients judge current condition, style, dimensions, completeness, and the effort required to collect. Your own decision also depends on how much time and coordination you can spend before the space must be clear.",
+          "What you paid is useful context, but it does not decide today's best route. Buyers and recipients judge current condition, style, dimensions, completeness, and the effort required to collect. Your own decision also depends on how much time and coordination you can spend before the space must be clear. For a worn sofa with a good frame, compare the cost of recovering it in our [reupholster or replace guide](https://www.dubaijunkcollection.com/blog/reupholster-or-replace-old-sofa-dubai).",
         ],
         table: {
           caption: "Furniture exit-route decision matrix",
@@ -12216,7 +12222,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of an old filing cabinet in Dubai?",
         paragraphs: [
           "Empty it completely and send confidential paper for certified shredding first. Open any locked drawers with the key or a locksmith, then remove the drawers or tape them shut. Move the cabinet upright on a strapped trolley through a booked service lift. Sound steel cabinets can be resold or donated; damaged units go to metal recycling rather than general waste.",
-          "Filing cabinets tend to be the last thing standing in an office move. Desks get dismantled, chairs get stacked, and the cabinets stay put because nobody is sure what is still inside or who has the keys. Dealing with them properly means handling two separate jobs in the right order: the information in the drawers, then the steel box around it.",
+          "Filing cabinets tend to be the last thing standing in an office move. Desks get dismantled, chairs get stacked, and the cabinets stay put because nobody is sure what is still inside or who has the keys. Dealing with them properly means handling two separate jobs in the right order: the information in the drawers, then the steel box around it. Low sliding-door units are handled differently; see our guide on [disposing of an office credenza](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-credenza-in-dubai).",
         ],
       },
       {
@@ -17009,7 +17015,7 @@ export const blogPosts: BlogPost[] = [
         heading: "How do you dispose of a conference table in Dubai?",
         paragraphs: [
           "To dispose of a conference table in Dubai, confirm ownership, clear records and accessories, and have facilities isolate integrated power and data. Photograph its module order, support each top before undoing frames, bag the matched fixings, protect fragile surfaces, and book a service-lift and loading-bay route for reuse or office collection.",
-          "A boardroom table is rarely just a larger desk. Long tops flex, stone or glass inserts concentrate weight, cable troughs conceal live connections and modular frames only stay stable in the intended sequence. The safe job starts with the room's asset and electrical records, then moves to tools and trolleys.",
+          "A boardroom table is rarely just a larger desk. Long tops flex, stone or glass inserts concentrate weight, cable troughs conceal live connections and modular frames only stay stable in the intended sequence. The safe job starts with the room's asset and electrical records, then moves to tools and trolleys. The matching storage along the wall is covered in our [office credenza guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-credenza-in-dubai).",
         ],
       },
       {
@@ -29945,7 +29951,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Dubai Municipality's Smart Sustainability Oases are free, solar-powered recycling centres placed in residential areas and public spaces. They accept a wide range of recyclable materials—reports list around 18 types, including paper, cardboard, plastics, metal packaging, glass, used clothes, rubber, leather, wood, electronic waste and batteries. They suit residents bringing a car-boot load of sorted recycling.",
           "Dubai Municipality's help page lists recycle centres at locations including Mirdif Park, Quranic Park, Al Rashidiya Park, Nadd Al Hamar Park, Al Karama Park, Al Satwa Park, Al Manara Centre, Umm Suqeim Park, Al Barsha 2 Pond Park, Al Tawar Centre, Muhaisnah 1 Park, Al Nahda 2 Pond Park and Hatta Centre. Confirm the current list and accepted materials before you go.",
-          "Many communities and buildings also have recycling bins or colour-coded bins for packaging. Use them only for the materials shown on the bin, and keep clothes, electronics, batteries and bulky items out: these jam sorting lines and contaminate the load. If you are unsure, our guide to [where junk goes after removal](https://www.dubaijunkcollection.com/blog/where-does-junk-go-after-removal-dubai) shows how mixed waste is sorted.",
+          "Many communities and buildings also have recycling bins or colour-coded bins for packaging. Use them only for the materials shown on the bin, and keep clothes, electronics, batteries and bulky items out: these jam sorting lines and contaminate the load. If you are unsure, our guide to [where junk goes after removal](https://www.dubaijunkcollection.com/blog/where-does-junk-go-after-removal-dubai) shows how mixed waste is sorted. Delivery cartons are the most common item; see our guide to [disposing of cardboard boxes in Dubai](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-cardboard-boxes-in-dubai).",
         ],
         callout: {
           type: "info",
@@ -33180,6 +33186,397 @@ export const blogPosts: BlogPost[] = [
       "how-to-dispose-of-wooden-pallets-in-dubai",
     ],
     serviceLink: { href: "/services/warehouse-commercial-junk-removal", label: "Book warehouse clearance" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",
+        label: "Dubai Municipality - Waste duty-of-care guideline",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-cardboard-boxes-in-dubai",
+    title: "How to Dispose of Cardboard Boxes in Dubai: Deliveries, Stock Cartons and Bulk Piles",
+    excerpt:
+      "Empty, flatten and keep cardboard dry, pull out the foam and plastic, remove address labels, and match the size of the pile to a recycling bin, a drop-off or a booked collection.",
+    category: "Eco & Recycling",
+    coverImage: blogB319Cover,
+    coverImageAlt:
+      "Empty furniture delivery boxes, white foam sheets and plastic wrap piled beside a green bin outside a Dubai villa",
+    publishedAt: "2027-01-02",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Cardboard Recycling", "Delivery Boxes", "Packaging Waste", "Business Cardboard"],
+    seoTitle: "How to Dispose of Cardboard Boxes in Dubai | Guide",
+    seoDescription:
+      "How to dispose of cardboard boxes in Dubai: flattening, separating foam and plastic, removing address labels, and handling bulk piles from shops and offices.",
+    keyTakeaways: [
+      "Flattening comes first: most of the space a pile of boxes takes up is air.",
+      "Dry, clean cardboard is recyclable. Wet, greasy or food-soaked cardboard usually is not.",
+      "Foam blocks, bubble wrap and plastic bags are separate materials and should come out of the box.",
+      "Delivery labels can show your name, phone number and address, so peel off or black out each one.",
+      "Shops, offices and warehouses need a regular cardboard route, not a pile against the back wall.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of cardboard boxes in Dubai?",
+        paragraphs: [
+          "To dispose of cardboard boxes in Dubai, empty them, take out foam and plastic, remove address labels and flatten each box. Put small amounts in a paper and cardboard recycling bin, take a car load to a municipal recycling centre, and book a collection for bulky piles. Keep everything dry until it goes.",
+          "Online shopping has made this a weekly job for many homes. One flat-pack desk or children's chair arrives in a carton larger than the villa's wheelie bin, and three deliveries in a week can bury the bin area. The cardboard is easy to recycle. The trouble starts when whole boxes, still full of foam and film, are left standing next to the bins.",
+        ],
+      },
+      {
+        heading: "Flatten and sort before you carry anything",
+        paragraphs: [
+          "Run a box cutter along the taped seams, cutting away from your body, and fold the box along its original creases. Cut very large cartons into panels about the length of your arm so they stack and tie neatly. Thick double-wall cartons are easier to fold if you score the crease first.",
+          "As each box opens, drop the foam, the plastic film and the paper into separate piles. Tape and a few staples are normally tolerated by paper recyclers, so there is no need to pick off every strip, but heavy wooden battens, metal strapping and large plastic handles should come off.",
+        ],
+        table: {
+          caption: "What comes out of a delivery box and where it goes",
+          headers: ["Material", "How to recognise it", "What to do with it"],
+          rows: [
+            ["Corrugated cardboard", "Wavy layer between two flat sheets", "Flatten, keep dry, recycle"],
+            ["Thin product cartons", "Single layer, often printed in colour", "Flatten and recycle with the cardboard"],
+            ["White foam blocks", "Light, breaks into small beads", "Keep whole; reuse, or general waste if no local point takes it"],
+            ["Bubble wrap and film", "Soft, stretchy plastic", "Reuse for storage; recycle only where soft plastic is listed"],
+            ["Moulded paper trays", "Grey, like an egg box", "Recycle with the cardboard"],
+            ["Plywood or timber crate", "Solid sheets, nails or screws", "Reuse, or send as timber rather than cardboard"],
+          ],
+        },
+      },
+      {
+        heading: "Remove labels and check for anything left inside",
+        paragraphs: [
+          "Courier labels commonly carry a full name, mobile number, villa or apartment number and sometimes the order value. A stack of boxes by a shared bin shows all of that to anyone who walks past. Peel the label, cut out the panel, or cover it with a thick marker. Invoices taped to the outside need the same treatment.",
+          "Check inside before flattening too. Assembly screws, warranty cards, spare keys and chargers are often tucked under a cardboard flap. If the item might go back, keep its box until the return period has ended.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Keep one or two good boxes",
+          text: "The original carton is worth keeping for a television, monitor or anything else fragile you expect to move within a year. Store it flat, with its foam in a labelled bag. The rest are only taking up space.",
+        },
+      },
+      {
+        heading: "Match the route to the size of the pile",
+        paragraphs: [
+          "For a few boxes, use the paper and cardboard bin in your building or community if it has one. For a car load, take the flattened stack to a municipal recycling centre; our guide to [recycling centres in Dubai](https://www.dubaijunkcollection.com/blog/recycling-centres-in-dubai) explains what goes where. Reusable boxes can be offered to a neighbour who is about to move.",
+          "Do not push cartons into a garbage chute, where they wedge, or leave them in a corridor, stairwell or car park, where they become a fire-safety problem. If the boxes come from a house move, along with furniture that did not fit, our guide to [junk removal after moving](https://www.dubaijunkcollection.com/blog/junk-removal-after-moving-dubai) covers that larger clear-out.",
+        ],
+      },
+      {
+        heading: "Cardboard from shops, offices and warehouses",
+        paragraphs: [
+          "An equipment rollout or a stock delivery can produce hundreds of cartons in a day. Thrown loose against a wall, they spread, collect dust and get wet, and somebody then has to break them down by hand. Flattening at the point of unpacking is much quicker: give one person a cutter and a pallet, and stack panels in one direction as the cartons are emptied.",
+          "Regular volumes suit a standing arrangement with a paper recycler, who will want to know the weekly amount, whether it is loose, bundled or baled, and how a vehicle reaches it. Clean baled cardboard is a traded material, so ask about its value as well as the collection terms. Plywood lids and crates from the same delivery should be stacked separately; our [wooden pallets guide](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-wooden-pallets-in-dubai) covers timber.",
+          "Before equipment boxes leave, check whether serial-number labels are needed for the asset register or a warranty claim. Photograph them in batches, then let the cartons go.",
+        ],
+        image: blogB319Body,
+        imageAlt:
+          "Large loose heap of empty brown equipment cartons against a grey wall, with a plywood crate panel in front",
+        imageCaption:
+          "Loose cartons from one equipment delivery. Flattened and stacked, the same cardboard would take up a fraction of the space.",
+      },
+      {
+        heading: "When a booked collection makes sense",
+        paragraphs: [
+          "A collection is worth paying for when the pile will not fit in a car, when foam, film and timber are mixed through it, or when building management has given you a deadline. Flatten what you can, because a smaller load is a smaller job, and keep the stack under cover.",
+          "Our [household junk removal service](https://www.dubaijunkcollection.com/services/household-junk-removal) is a paid, fixed-quote collection for cardboard, packaging and any old furniture the new delivery replaced, in [Mudon](https://www.dubaijunkcollection.com/service-areas/mudon) and across Dubai. Send a photo of the whole pile with something beside it for scale, and say whether it is at ground level.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can wet cardboard be recycled?",
+        answer:
+          "Usually not. Water weakens the paper fibres and a wet stack quickly turns mouldy, which can spoil dry cardboard around it. If boxes are only slightly damp, spread them out in the sun until fully dry before recycling. Soaked, mouldy or sprinkler-drenched cardboard should go into general waste.",
+      },
+      {
+        question: "Are pizza boxes and food cartons recyclable?",
+        answer:
+          "Only the clean parts. Tear off the lid if it is dry and free of grease and recycle that, then put the oily base in general waste. Food cartons with a plastic or foil lining are mixed materials, so recycle them only where the collection point specifically lists them.",
+      },
+      {
+        question: "Do cardboard boxes attract pests?",
+        answer:
+          "They can. Cockroaches and other insects shelter in the corrugated layer, particularly in warm, humid storerooms and balconies. Avoid long-term storage in delivery cartons, keep any you need off the floor, and switch to lidded plastic tubs for clothes, papers and food.",
+      },
+      {
+        question: "How should flattened cardboard be tied?",
+        answer:
+          "Stack panels of a similar size, then tie the bundle both ways with string or strong tape, like a parcel. Keep each bundle light enough for one person to lift with one hand. Avoid putting flattened cardboard in plastic bags, which makes it harder to sort.",
+      },
+    ],
+    relatedSlugs: [
+      "recycling-centres-in-dubai",
+      "junk-removal-after-moving-dubai",
+      "how-to-dispose-of-wooden-pallets-in-dubai",
+    ],
+    serviceLink: { href: "/services/household-junk-removal", label: "Book a cardboard and packaging collection" },
+    sources: [
+      {
+        href: "https://www.dm.gov.ae/dubai-municipality-designs-recyclable-materials-collection-center-using-cargo-shipping-containers/",
+        label: "Dubai Municipality - Recyclable materials collection centres",
+      },
+      {
+        href: "https://gulfnews.com/living-in-uae/housing/how-to-recycle-plastic-glass-paper-and-household-waste-in-the-uae-1.1633180697362",
+        label: "Gulf News - How to recycle plastic, glass, paper and household waste in the UAE",
+      },
+    ],
+  },
+  {
+    slug: "reupholster-or-replace-old-sofa-dubai",
+    title: "Should You Reupholster or Replace an Old Sofa in Dubai? A Practical Frame-First Test",
+    excerpt:
+      "Frayed arms and flat cushions can be fixed; a cracked frame usually is not worth it. Use this five-minute check to decide whether to recover, repair or let the sofa go.",
+    category: "Guides & Tips",
+    coverImage: blogB320Cover,
+    coverImageAlt:
+      "Grey three-seat fabric sofa with sagging seat cushions and a frayed arm on a tiled villa patio in Dubai",
+    publishedAt: "2027-01-02",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Sofa Reupholstery", "Old Sofa", "Furniture Repair", "Sofa Replacement"],
+    seoTitle: "Reupholster or Replace an Old Sofa in Dubai? How to Decide",
+    seoDescription:
+      "Should you reupholster or replace an old sofa in Dubai? Check the frame, springs, foam and fabric, compare quotes fairly, and know when to let it go.",
+    keyTakeaways: [
+      "Judge the frame first. Fabric and foam can be renewed, but a cracked or twisted frame rarely justifies the work.",
+      "Flat cushions alone do not mean a new sofa: new foam in the existing covers is the smallest repair.",
+      "Compare a full reupholstery quote with a new sofa of the same build quality, not with the cheapest one on sale.",
+      "Mould, a persistent smell or an insect infestation are reasons to stop and dispose of it.",
+      "If it is going, keep it dry and indoors until collection; a few weeks on a patio can end its chance of reuse.",
+    ],
+    sections: [
+      {
+        heading: "Should you reupholster or replace an old sofa in Dubai?",
+        paragraphs: [
+          "Reupholster an old sofa in Dubai if the frame is solid, the size still suits your home and a comparable new one would cost clearly more. Replace it if the frame twists, the springs have collapsed, or there is mould, smell or insects. If only the seats are flat, try new cushion foam first.",
+          "A tired sofa often looks worse than it is. Threads hang off one arm, the seats have slumped and the colour has faded, so it is pushed out to the patio while everyone decides. Most of that is surface wear. What matters is underneath, and you can check it in about five minutes.",
+        ],
+      },
+      {
+        heading: "The five-minute frame test",
+        paragraphs: [
+          "Take the seat cushions off and work through these checks in order. Stop if the frame fails, because nothing you do to the fabric will fix it.",
+        ],
+        bulletPoints: [
+          "Lift one front corner by about a hand's width. The other front leg should rise almost at once. If it stays on the floor, the frame is flexing.",
+          "Push each arm outwards and inwards. Movement or a cracking sound points to a loose or broken joint.",
+          "Press along the seat deck with your palm. It should feel even, with no hollow spots, sharp edges or loose clips.",
+          "Turn the sofa forward and look underneath for split timber, sagging webbing, rust marks and insect droppings.",
+          "Smell the deck and the inside of a cushion cover. A musty smell means damp has reached the filling.",
+        ],
+        image: blogB320Body,
+        imageAlt:
+          "Grey fabric sofa with its three seat cushions lifted out and propped against the back, showing the pale seat deck",
+        imageCaption:
+          "With the cushions out, the seat deck shows what the fabric hides: hollow spots, stains and loose springs.",
+      },
+      {
+        heading: "Match the problem to the smallest repair",
+        paragraphs: [
+          "Full reupholstery strips the sofa back and covers it again. Many sofas need far less than that, so identify the actual fault before asking for prices.",
+        ],
+        table: {
+          caption: "Common sofa problems and the sensible response",
+          headers: ["What you see", "Likely cause", "Sensible response"],
+          rows: [
+            ["Flat or sloping seats, good fabric", "Worn cushion foam", "Replace the foam and keep the covers"],
+            ["Split seam or small tear", "Thread failure", "Local repair by an upholsterer"],
+            ["Frayed arm or front edge", "Rubbing, or a cat", "Re-cover that panel, or full recover if the fabric cannot be matched"],
+            ["One dip in the seat deck", "Loose spring or webbing", "Repair while the base is open"],
+            ["Fading and thinning all over", "Sun and age", "Full reupholstery if the frame passes"],
+            ["Frame twists or cracks", "Broken joint or timber", "Replace, unless it is valuable or sentimental"],
+            ["Mould, smell or insects", "Damp or infestation", "Dispose of it; do not bring it back indoors"],
+          ],
+        },
+      },
+      {
+        heading: "How to compare the cost fairly",
+        paragraphs: [
+          "Reupholstery is mostly labour and fabric, so a three-seater with loose cushions, piping and a pattern to match takes more of both than a plain two-seater. Ask for a written quote that separates fabric, foam, frame or spring repairs, and pickup and return. Send photos of the front, back, underside and worst damage, with measurements.",
+          "Then compare like with like. Set the quote against a new sofa with a similar frame, size and fabric, including delivery and the cost of removing the old one. A well-built older sofa often wins that comparison. A light flat-pack sofa with a chipboard frame usually does not, because the work costs more than the piece is worth.",
+          "Ask how long the workshop will have it, too. If you are handing back a villa in two weeks, a repair that finishes after the move is not really an option.",
+        ],
+      },
+      {
+        heading: "Choosing fabric for Dubai homes",
+        paragraphs: [
+          "Strong sunlight through floor-to-ceiling glass fades fabric quickly, so ask about light fastness as well as colour. Check the rub rating for a family sofa, and choose a removable, washable cover if you have children or pets. Loose, open weaves snag on claws and buckles, and the arms usually go first.",
+          "Indoor upholstery is not made for a patio, even a covered one. Humidity gets into the foam and the sun weakens the thread. If you want the old sofa outside, have it rebuilt with outdoor fabric and quick-dry foam, or buy proper [garden furniture](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-garden-furniture-in-dubai) instead.",
+        ],
+        callout: {
+          type: "tip",
+          title: "Test the fabric at home",
+          text: "Ask for a large sample and leave it on the sofa for a few days. Look at it in daylight and at night, rub it with a damp white cloth, and let the cat find it before you order several metres.",
+        },
+      },
+      {
+        heading: "If the answer is to let it go",
+        paragraphs: [
+          "A sofa with a sound frame and worn fabric can still be useful to someone willing to recover it. Say so plainly in the listing, show the damage and give the dimensions. Our guide on [selling versus donating furniture](https://www.dubaijunkcollection.com/blog/sell-vs-donate-old-furniture-dubai) helps with that choice; charities generally turn down torn or stained upholstery.",
+          "When reuse is off the table, our guide on [where to dispose of an old sofa](https://www.dubaijunkcollection.com/blog/where-to-dispose-old-sofa-in-dubai) sets out the routes. Our [furniture removal team](https://www.dubaijunkcollection.com/services/furniture-removal) can also carry it out as a paid, fixed-quote collection in [Dubai Hills Estate](https://www.dubaijunkcollection.com/service-areas/dubai-hills-estate) and across Dubai. Send the same photos you took for the frame test.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a leather sofa be recovered in fabric?",
+        answer:
+          "Yes, if the frame and padding suit it. The upholsterer removes the leather and may add a layer of wadding so the new fabric sits smoothly. Ask to see a finished example, because leather sofas are often cut differently. Peeling imitation leather cannot be repaired well and is normally replaced completely.",
+      },
+      {
+        question: "Can I replace sofa cushion foam myself?",
+        answer:
+          "Often, if the covers have zips. Measure the old foam rather than the cover, note its thickness, and ask the supplier for a firmness suited to seating. A thin wrap of wadding fills the corners. Covers that are sewn shut are better left to an upholsterer.",
+      },
+      {
+        question: "Is it worth reupholstering a sofa bed or recliner?",
+        answer:
+          "Check the mechanism before the fabric. If it opens, locks and closes smoothly, recovering may make sense, though the work is slower around moving parts. If the mechanism is bent, rusted or has no spare parts available, new fabric will not extend its useful life.",
+      },
+      {
+        question: "Can I put a slipcover on it instead?",
+        answer:
+          "A fitted slipcover is a reasonable short-term answer for faded or stained fabric on a comfortable sofa, especially in a rental. It hides the surface but does nothing for flat foam, weak springs or a loose frame, and it should never be used to cover up mould.",
+      },
+    ],
+    relatedSlugs: [
+      "where-to-dispose-old-sofa-in-dubai",
+      "sell-vs-donate-old-furniture-dubai",
+      "how-to-dispose-of-an-armchair-in-dubai",
+    ],
+    serviceLink: { href: "/services/furniture-removal", label: "Book a sofa collection" },
+    sources: [
+      {
+        href: "https://gulfnews.com/friday/art-people/what-happens-to-used-furniture-in-the-uae-1.2302039",
+        label: "Gulf News - What happens to used furniture in the UAE",
+      },
+      {
+        href: "https://u.ae/en/information-and-services/environment-and-energy/waste-management",
+        label: "UAE Government - Waste management overview",
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispose-of-an-office-credenza-in-dubai",
+    title: "How to Dispose of an Office Credenza in Dubai: Sliding Doors, Lost Keys and Hidden Cables",
+    excerpt:
+      "Clear the top, empty and unlock both sides, disconnect the screen and floor-box cables, take off the sliding doors, and decide on resale before the office handover date.",
+    category: "Commercial & Office",
+    coverImage: blogB321Cover,
+    coverImageAlt:
+      "Light wood office credenza with two sliding doors, keys in the lock and a television and remote control on top",
+    publishedAt: "2027-01-02",
+    readingTime: "7 min read",
+    author: defaultAuthor,
+    tags: ["Office Credenza", "Office Storage", "Meeting Room Furniture", "Office Clearance"],
+    seoTitle: "How to Dispose of an Office Credenza in Dubai | Guide",
+    seoDescription:
+      "How to dispose of an office credenza in Dubai: clearing contents and cables, opening locked sliding doors, dismantling, resale, and removal before handover.",
+    keyTakeaways: [
+      "Check behind both sliding doors: one side always hides the other, so files and equipment are easy to miss.",
+      "Anything on top, such as a screen, desk phone or paper trimmer, needs its own owner and its own route.",
+      "Cables may run through the back panel to a wall or floor box; disconnect them before the unit moves.",
+      "Lift the sliding doors out first. They swing and drop when the cabinet is tilted.",
+      "Matching tables, chairs and storage are easier to sell as one meeting-room set.",
+    ],
+    sections: [
+      {
+        heading: "How do you dispose of an office credenza in Dubai?",
+        paragraphs: [
+          "To dispose of an office credenza in Dubai, clear everything off the top, open both sliding doors and empty each side, then disconnect any cables running through the back. Remove the doors and shelves, label the keys, and offer a sound unit for reuse. Send a damaged one with a booked office furniture collection.",
+          "A credenza is the long, low cabinet along the wall of a meeting room or manager's office. Nobody thinks about it during a move, because it is not a desk and not quite a filing cabinet. So it becomes the place where things are left: the spare remote, the paper trimmer, a box of old brochures and a bundle of cables that nobody will claim.",
+        ],
+      },
+      {
+        heading: "Clear the top and find an owner for each item",
+        paragraphs: [
+          "Start with what is standing on it. A television or monitor belongs to IT or facilities, a desk phone may belong to the telecom provider, and a guillotine-style paper trimmer has an exposed blade that must be locked down before anyone lifts it. Decide each one separately instead of treating the whole surface as junk.",
+          "Our guides to [office desk phones](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-office-desk-phones-in-dubai) and [office paper cutters](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-an-office-paper-cutter-in-dubai) cover the two that cause most trouble. Keep remotes, stands and power leads with the screen they belong to, in a labelled bag.",
+        ],
+      },
+      {
+        heading: "Open both sides, even if the key is missing",
+        paragraphs: [
+          "Sliding doors overlap, so only half the cabinet is visible at a time. Slide everything left, empty that side, then slide everything right and check again, including the back corners and under loose shelves. Look for contracts, visitor logs, company stamps, access cards and hard drives, and hand them to the person responsible.",
+          "If it is locked and the key has gone, look for a number stamped on the lock face. Office furniture suppliers can often match a key from it. A locksmith is the next step. Forcing the door usually splits the laminate around the lock, which ends any chance of resale.",
+        ],
+        callout: {
+          type: "warning",
+          title: "Paper is not part of the furniture",
+          text: "Never send a credenza out with files inside. Staff records, passport copies and customer paperwork should go to secure shredding, with a record kept of what was destroyed and when.",
+        },
+      },
+      {
+        heading: "Disconnect cables and floor boxes",
+        paragraphs: [
+          "Meeting-room credenzas often hide the connections for the screen and conference equipment. Look for a hole in the back panel, and follow each cable to its socket, wall plate or floor box before pulling anything. Have IT confirm that network and video cables are no longer in use. Hard-wired power needs an electrician.",
+          "Close and secure floor-box lids once the plugs are out. An open box in a carpeted floor is a trip hazard for the people carrying furniture over it, and a missing lid is easily noticed at handover. Photograph the area after clearing so there is no argument later about who damaged what.",
+        ],
+        image: blogB321Body,
+        imageAlt:
+          "Dubai meeting room with a long light wood table, black chairs and a matching credenza holding a screen against the far wall",
+        imageCaption:
+          "Matching table, chairs and credenza: sort the cables and personal items first, then offer the room as one set.",
+      },
+      {
+        heading: "Take it apart without wrecking it",
+        paragraphs: [
+          "Most sliding doors lift up into the top track and then swing out at the bottom. Take them off first, and wrap them face to face. Remove shelves and bag the pins. Many credenzas can then be carried whole by two people, but measure the meeting-room door and the lift before deciding.",
+          "Laminated chipboard is heavy and weak at the corners. Lift from the base, not from the top, and never drag it, because the feet tear out. Units joined in a row are usually bolted through the side panels, with the bolts hidden behind a door or shelf.",
+        ],
+        table: {
+          caption: "What to do with a credenza by condition",
+          headers: ["Condition", "Best route", "What to have ready"],
+          rows: [
+            ["Clean, doors run, keys present", "Resale or transfer to another office", "Dimensions, photos and keys"],
+            ["Sound but no key", "Resale with the fault stated, or a new lock", "Lock number, if there is one"],
+            ["Part of a matching room set", "Sell with the table and chairs", "A count of each item"],
+            ["Swollen base or broken track", "Collection for disposal", "Floor, lift size and access times"],
+            ["Landlord's or fitted joinery", "Leave until ownership is agreed", "Lease inventory or fit-out drawing"],
+          ],
+        },
+      },
+      {
+        heading: "Plan it around the office handover",
+        paragraphs: [
+          "Check the lease inventory before removing anything that looks built in. Then set a date when unsold furniture switches from resale to removal, and book the service lift and loading bay for that day. Our guides to [conference tables](https://www.dubaijunkcollection.com/blog/how-to-dispose-of-a-conference-table-in-dubai) and [clearing an office](https://www.dubaijunkcollection.com/blog/how-to-clear-an-office-in-dubai) cover the rest of the room.",
+          "Our [office junk removal service](https://www.dubaijunkcollection.com/services/office-junk-removal) is a paid, fixed-quote collection for credenzas, tables, chairs and storage in [Business Bay](https://www.dubaijunkcollection.com/service-areas/business-bay) and across Dubai. Send a photo of each room, the floor number and the building's permitted moving hours.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a credenza and a sideboard?",
+        answer:
+          "They are close relatives. In an office, a credenza is usually a low storage unit matched to a desk or meeting table, often with sliding doors, locks and cable openings. A sideboard is normally dining-room furniture for crockery and linen, with hinged doors or drawers and no cable access.",
+      },
+      {
+        question: "Can an office credenza be used at home?",
+        answer:
+          "Yes. The low height works well under a television or in a home office, and the cable opening is useful there. Measure the depth, since office units can be deeper than they look, and confirm that the doors, locks and shelves are complete before you take it.",
+      },
+      {
+        question: "Can staff take unwanted office furniture home?",
+        answer:
+          "They can if the company approves it. Check first that the item is not leased or landlord-owned, record who is taking it, and set a collection deadline. A short written release protects both sides and lets finance remove the item from the asset register.",
+      },
+      {
+        question: "Is a laminate credenza recyclable?",
+        answer:
+          "Only partly. The handles, tracks, locks and metal legs can go with scrap metal. Laminated chipboard contains resin and a plastic surface layer, so many timber recyclers will not accept it, and damaged panels usually go to licensed disposal. Reusing a sound unit is the better result.",
+      },
+    ],
+    relatedSlugs: [
+      "how-to-dispose-of-a-conference-table-in-dubai",
+      "how-to-dispose-of-old-filing-cabinets-in-dubai",
+      "how-to-clear-an-office-in-dubai",
+    ],
+    serviceLink: { href: "/services/office-junk-removal", label: "Book office furniture removal" },
     sources: [
       {
         href: "https://www.dm.gov.ae/wp-content/uploads/2021/09/Technical-Guidelines-no.4-Duty-of-Care.pdf",

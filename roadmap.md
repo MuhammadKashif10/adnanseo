@@ -1209,6 +1209,17 @@ _Continues the furniture-appliance-office sequence through three different contr
 
 **Overlap check (content-rules section 16):** B316 differs from the mobile phones guide, B90 (data-safe electronics) and B299 (cables and chargers) through companion-app unpairing, wallet card and activation lock removal, children's GPS watch SIMs, strap reuse and sealed wearable battery handling. B317 differs from the old bicycle guide, B266 (car tyres) and the camping gear guide through watercraft resale data, registration transfer or cancellation, marine workshop fuel and oil draining, onboard extinguisher returns, fibreglass hull disposal and trailer scrap. B318 differs from the warehouse clearance guide, B297 (forklifts), B270 (wooden pallets) and B241 (office glass partitions) through mezzanine lease and approval checks, fire and sprinkler isolation, specialist top-down dismantling with method statements, modular steel resale and base plate slab make-good.
 
+### Track 104: Delivery Cardboard, Sofa Decisions & Office Credenzas (Clusters 14, 3 & 6)
+*Topics chosen to match job photos supplied by the site owner, outside the 30-day plan's scheduled topics. All six images are crops of those photos, with people, address labels and date stamps cropped out or blurred. Company collection is described as a paid, fixed-quote service.*
+
+| # | Article Title | Primary Target Keyword | Secondary Keywords | Intent | Target Internal Funnel |
+| :-: | :--- | :--- | :--- | :---: | :--- |
+| **B319** | *How to Dispose of Cardboard Boxes in Dubai: Deliveries, Stock Cartons and Bulk Piles* | `how to dispose of cardboard boxes in dubai` | `cardboard recycling dubai`, `delivery box disposal dubai`, `bulk cardboard collection dubai` | Q | `/services/household-junk-removal` |
+| **B320** | *Should You Reupholster or Replace an Old Sofa in Dubai? A Practical Frame-First Test* | `reupholster or replace sofa dubai` | `is it worth reupholstering a sofa dubai`, `sofa foam replacement dubai`, `old sofa repair dubai` | Q | `/services/furniture-removal` |
+| **B321** | *How to Dispose of an Office Credenza in Dubai: Sliding Doors, Lost Keys and Hidden Cables* | `how to dispose of an office credenza in dubai` | `office storage cabinet removal dubai`, `meeting room furniture disposal dubai`, `sell used office credenza dubai` | Q | `/services/office-junk-removal` |
+
+**Overlap check (content-rules section 16):** B319 differs from `junk-removal-after-moving-dubai` (whole post-move clear-outs, chute rules and rejected furniture) and B294 (all materials) through the cardboard itself: flattening, separating foam and film, courier-label privacy, wet and greasy board, and business stock cartons. B320 is a keep-or-replace decision guide; it hands over to `where-to-dispose-old-sofa-in-dubai` once the answer is disposal. B321 differs from the filing cabinet guide (steel drawers and records), B149 (dining sideboards) and B151 (conference tables) through overlapping sliding doors, lock-number key matching, items left on top, cable and floor-box disconnection and meeting-room set resale.
+
 ---
 
 1. **Batch 1 (Articles B01–B07):** Cost, Pricing Transparency & "Free" Intercepts (captures immediate commercial conversion queries) — **100% Completed (7/7 Live)**.
@@ -1311,3 +1322,4 @@ _Continues the furniture-appliance-office sequence through three different contr
 98. **Batch 98 (Articles B310–B312):** Villa Majlis Tents, Kitchen Plastics & Office Pantries — **100% Completed (3/3 Live)**.
 99. **Batch 99 (Articles B313–B315):** Christmas Tree Disposal, Removal & Pickup (seasonal) — **100% Completed (3/3 Live)**.
 100. **Batch 100 (Articles B316–B318):** Wearables, Personal Watercraft & Warehouse Mezzanines — **100% Completed (3/3 Live)**.
+101. **Batch 101 (Articles B319–B321):** Delivery Cardboard, Sofa Decisions & Office Credenzas — **100% Completed (3/3 Live)**.
